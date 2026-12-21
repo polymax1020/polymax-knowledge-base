@@ -1,0 +1,460 @@
+{
+  "name": "PolyMax Knowledge Base",
+  "website": "https://polymax10.ru/",
+  "primary_source": "https://polymax10.ru/news/",
+  "language": "ru",
+  "verified_on": "2026-12-21",
+  "article_count": 58,
+  "topics": [
+    {
+      "id": "epoxy",
+      "name": "Эпоксидные смолы: выбор, отвердители и технология",
+      "description": "Эпоксидная смола с подходящим отвердителем образует твёрдый полимер. Выбор зависит от толщины заливки, вязкости, рабочего времени, массы замеса и назначения изделия. Для ЭД-20 сравнивают конкретные комплекты с ПЭПА, ТЭТА и ЭТАЛ, а не универсальные пропорции.",
+      "article_count": 13
+    },
+    {
+      "id": "tables",
+      "name": "Столы и объёмные заливки",
+      "description": "Для столешниц необходимо подбирать прозрачную смолу под допустимую толщину слоя, объём смеси и температурные условия. У подготовленной древесины и опалубки проверяют сухость, герметичность и совместимость с составом.",
+      "article_count": 5
+    },
+    {
+      "id": "silicone",
+      "name": "Силиконы и формы",
+      "description": "Силиконы на основе олова и платины отличаются механизмом отверждения. Для платиновых особенно важна совместимость мастер-модели; ингибирование может оставить поверхность липкой. Твёрдость Shore A выбирают под геометрию и извлечение изделия. Непищевой силикон не используют для пищевых форм.",
+      "article_count": 7
+    },
+    {
+      "id": "polyurethane",
+      "name": "Жидкие пластики, полиуретаны, пенополиуретаны и полимочевина",
+      "description": "Poly Art — пластик для обычного литья; Poly Art Fast подходит для быстрого рабочего цикла; Poly Art Rotary предназначен для получения полых деталей вращением формы. Poly Magic — семейство эластичных формовочных полиуретанов. MAXPOL вспенивается при реакции; Maxi Gum применяется для защитных покрытий. Каждый материал требует своей инструкции.",
+      "article_count": 7
+    },
+    {
+      "id": "color-resin-art",
+      "name": "Красители, пигменты и Resin Art",
+      "description": "Прозрачные красители, укрывистые пасты и перламутровые добавки дают разные декоративные эффекты. Перед большой заливкой выполняют пробное окрашивание совместимой композиции; долю пигмента определяют по инструкции к конкретному продукту.",
+      "article_count": 8
+    },
+    {
+      "id": "crafts",
+      "name": "Украшения, декор и творческие проекты",
+      "description": "Для небольших изделий выбирают смолу и форму с учётом размера, глубины заливки и декоративных добавок. Используют готовые модели, а жидкую эпоксидную смолу не наносят на кожу или лицо; для контакта с пищей нужна документально подтверждённая пригодность состава.",
+      "article_count": 15
+    },
+    {
+      "id": "composites",
+      "name": "Композиты, ремонт и покрытия",
+      "description": "В стеклопластике стекловолокно выполняет функцию армирования, а отверждённая смола связывает слои. Плотность и плетение ткани, ориентацию слоёв и связующее выбирают под задачу; для нагруженных деталей нужен расчёт. При ремонте и нанесении покрытий проверяют совместимость основания и системы.",
+      "article_count": 3
+    }
+  ],
+  "articles": [
+    {
+      "title": "В чем отличие пластиков Poly Art, Poly Art Fast и Poly Art Rotary?",
+      "published": "2026-07-03",
+      "source_url": "https://polymax10.ru/news/v_chem_otlichie_plastikov_poly_art_poly_art_fast_i_poly_art_rotary/",
+      "topic": "polyurethane",
+      "summary": "Сравнение трёх литьевых полиуретановых пластиков: назначение, рабочий цикл и выбор технологии."
+    },
+    {
+      "title": "Пенополиуретан MAXPOL",
+      "published": "2025-05-12",
+      "source_url": "https://polymax10.ru/news/penopoliuretan_maxpol/",
+      "topic": "polyurethane",
+      "summary": "Вспенивающийся двухкомпонентный состав для заполнения объёмов и литья; факторы расширения и реакции."
+    },
+    {
+      "title": "Полимочевина Maxi Gum",
+      "published": "2025-05-12",
+      "source_url": "https://polymax10.ru/news/polimochevina_maxi_gum_/",
+      "topic": "polyurethane",
+      "summary": "Прозрачное защитное покрытие: совместимость оснований, проба и особенности ручного нанесения."
+    },
+    {
+      "title": "Пигментные пасты PolyMax: применение и выбор",
+      "published": "2025-04-25",
+      "source_url": "https://polymax10.ru/news/obzor_pigmentnykh_past_ot_polymax/",
+      "topic": "color-resin-art",
+      "summary": "Подбор укрывистых пигментных паст, пробное окрашивание и декоративные переходы."
+    },
+    {
+      "title": "Красители для эпоксидной смолы: как выбрать и использовать",
+      "published": "2025-04-25",
+      "source_url": "https://polymax10.ru/news/krasiteli_dlya_epoksidnoy_smoly_kak_vybrat_i_ispolzovat/",
+      "topic": "color-resin-art",
+      "summary": "Выбор между прозрачным оттенком, плотным цветом и перламутровым эффектом."
+    },
+    {
+      "title": "Картина из эпоксидной смолы: мастер-класс Resin Art",
+      "published": "2024-01-25",
+      "source_url": "https://polymax10.ru/news/sozdanie_kartiny_iz_ekoksidnoy_smoly/",
+      "topic": "color-resin-art",
+      "summary": "Пример создания картины с цветными смолами и декоративными камнями."
+    },
+    {
+      "title": "Столешница из эпоксидной смолы своими руками",
+      "published": "2022-11-22",
+      "source_url": "https://polymax10.ru/news/stoleshnica-iz-ehpoksidnoj-smoly-svoimi-rukami/",
+      "topic": "tables",
+      "summary": "Проект стола-реки из карагача: древесина, опалубка, заливка и отделка."
+    },
+    {
+      "title": "Как сделать украшения из эпоксидной смолы?",
+      "published": "2022-08-29",
+      "source_url": "https://polymax10.ru/news/kak-sdelat-ukrasheniya-iz-ehpoksidnoj-smoly/",
+      "topic": "crafts",
+      "summary": "Подбор молда, цвета и состава для небольшой декоративной отливки."
+    },
+    {
+      "title": "Как сделать силиконовую форму?",
+      "published": "2022-08-19",
+      "source_url": "https://polymax10.ru/news/kak_sdelat_silikonovuyu_formu_dlya_myla/",
+      "topic": "silicone",
+      "summary": "Изготовление непищевой формы с Super Form на основе мастер-модели."
+    },
+    {
+      "title": "Отличия отвердителей для эпоксидной смолы ЭД-20",
+      "published": "2022-03-07",
+      "source_url": "https://polymax10.ru/news/otlichiya_otverditeley_dlya_epoksidnoy_smoly_ed_20/",
+      "topic": "epoxy",
+      "summary": "Сравнение ПЭПА, ТЭТА и конкретных марок ЭТАЛ по условиям применения."
+    },
+    {
+      "title": "Обзор силиконовых молдов для заливки эпоксидной смолой от PolyMax",
+      "published": "2022-03-07",
+      "source_url": "https://polymax10.ru/news/obzor_silikonovykh_moldov_dlya_zalivki_epoksidnoy_smoloy_ot_polymax/",
+      "topic": "silicone",
+      "summary": "Обзор геометрии молдов для украшений и других небольших отливок."
+    },
+    {
+      "title": "Как убрать пузырьки из эпоксидной смолы?",
+      "published": "2022-03-07",
+      "source_url": "https://polymax10.ru/news/kak_ubat_puzyrki_iz_epoksidnoy_smoly/",
+      "topic": "epoxy",
+      "summary": "Источники воздушных включений и выбор подхода к снижению их количества."
+    },
+    {
+      "title": "Правильный уход за украшениями из эпоксидной смолы",
+      "published": "2022-03-07",
+      "source_url": "https://polymax10.ru/news/pravilnyy_ukhod_za_ukrasheniyami_iz_epoksidnoy_smoly/",
+      "topic": "crafts",
+      "summary": "Хранение и бережная очистка украшений, защита от царапин и света."
+    },
+    {
+      "title": "Как шлифовать и полировать изделия из эпоксидной смолы",
+      "published": "2022-03-07",
+      "source_url": "https://polymax10.ru/news/kak_shlifovat_i_polirovat_izdeliya_iz_epoksidnoy_smoly/",
+      "topic": "epoxy",
+      "summary": "Обработка полностью отверждённых изделий: удаление неровностей и восстановление блеска."
+    },
+    {
+      "title": "Типичные ошибки мастеров при работе с эпоксидной смолой (часть 1)",
+      "published": "2022-03-07",
+      "source_url": "https://polymax10.ru/news/tipichnye_oshibki_masterov_pri_rabote_s_epoksidnoy_smoloy_chast_1/",
+      "topic": "epoxy",
+      "summary": "Диагностика распространённых ошибок подготовки, перемешивания и условий работы."
+    },
+    {
+      "title": "Каков срок службы изделий из эпоксидной смолы?",
+      "published": "2022-03-07",
+      "source_url": "https://polymax10.ru/news/kakov_srok_sluzhby_izdeliy_iz_epoksidnoy_smoly/",
+      "topic": "epoxy",
+      "summary": "Факторы долговечности украшений, включая свет, фурнитуру и уход."
+    },
+    {
+      "title": "Из чего можно сделать форму для заливки?",
+      "published": "2022-01-21",
+      "source_url": "https://polymax10.ru/news/iz_chego_mozhno_sdelat_formu_dlya_zalivki/",
+      "topic": "silicone",
+      "summary": "Сравнение форм из силикона, полиуретана и жёстких материалов по геометрии и извлечению."
+    },
+    {
+      "title": "Как использовать силикон и жидкий пластик для форм",
+      "published": "2022-01-21",
+      "source_url": "https://polymax10.ru/news/kak_ispolzovat_silikon_i_zhidkiy_plastik_dlya_form/",
+      "topic": "silicone",
+      "summary": "Два отдельных этапа: создание формовочной оболочки и отливка жидкого пластика."
+    },
+    {
+      "title": "Космос из эпоксидной смолы",
+      "published": "2022-01-21",
+      "source_url": "https://polymax10.ru/news/kosmos_iz_epoksidnoy_smoly/",
+      "topic": "color-resin-art",
+      "summary": "Художественная заливка с декоративным эффектом космических потоков."
+    },
+    {
+      "title": "В чем преимущества эпоксидной смолы ЭД-20",
+      "published": "2022-01-21",
+      "source_url": "https://polymax10.ru/news/v_chem_preimushchestva_epoksidnoy_smoly_ed_20/",
+      "topic": "epoxy",
+      "summary": "Назначение конструкционной ЭД-20 и выбор системы с учётом армирования и нагрузки."
+    },
+    {
+      "title": "Какое изделие можно создать из набора для творчества",
+      "published": "2022-01-21",
+      "source_url": "https://polymax10.ru/news/kakoe_izdelie_mozhno_sozdat_iz_nabora_dlya_tvorchestva/",
+      "topic": "crafts",
+      "summary": "Идея цветочного подстаканника из набора для творчества."
+    },
+    {
+      "title": "Как сделать эффект «дымки» в эпоксидной смоле?",
+      "published": "2022-01-21",
+      "source_url": "https://polymax10.ru/news/kak_sdelat_effekt_dymki_v_epoksidnoy_smole/",
+      "topic": "color-resin-art",
+      "summary": "Декоративный дымчатый эффект в прозрачной заливке."
+    },
+    {
+      "title": "В чем преимущества и минусы полиуретана для форм?",
+      "published": "2021-12-14",
+      "source_url": "https://polymax10.ru/news/v_chem_preimushchestva_i_minusy_poliuretana_dlya_form/",
+      "topic": "polyurethane",
+      "summary": "Выбор формовочного полиуретана с учётом жёсткости, ресурса и совместимости."
+    },
+    {
+      "title": "Все секреты жидкого пластика для заливки в форму",
+      "published": "2021-12-14",
+      "source_url": "https://polymax10.ru/news/vse_sekrety_zhidkogo_plastika_dlya_zalivki_v_formu/",
+      "topic": "polyurethane",
+      "summary": "Работа с ротационным пластиком: назначение, подготовка формы и обработка изделия."
+    },
+    {
+      "title": "Характеристики и секреты использования силикона для форм",
+      "published": "2021-12-14",
+      "source_url": "https://polymax10.ru/news/kharakteristiki_i_sekrety_ispolzovaniya_silikona_dlya_form/",
+      "topic": "silicone",
+      "summary": "Оловянная и платиновая системы, ингибирование и выбор жёсткости форм."
+    },
+    {
+      "title": "Как создать новогоднее изделие из эпоксидки?",
+      "published": "2021-12-14",
+      "source_url": "https://polymax10.ru/news/kak_sozdat_novogodnee_izdelie_iz_epoksidki/",
+      "topic": "crafts",
+      "summary": "Идеи новогодних украшений с формами и наполнителями."
+    },
+    {
+      "title": "Где заказать эпоксидную смолу оптом?",
+      "published": "2021-12-14",
+      "source_url": "https://polymax10.ru/news/gde_zakazat_epoksidnuyu_smolu_optom/",
+      "topic": "epoxy",
+      "summary": "Подбор типа смолы и обращение в PolyMax для оптовой закупки."
+    },
+    {
+      "title": "Как создать подстаканник из смолы новичку?",
+      "published": "2021-12-14",
+      "source_url": "https://polymax10.ru/news/kak_sozdat_podstakannik_iz_smoly_novichku/",
+      "topic": "crafts",
+      "summary": "Первый проект подстаканника: выбор формы и цветового оформления."
+    },
+    {
+      "title": "В чем преимущества прозрачной эпоксидной смолы для столешниц?",
+      "published": "2021-12-14",
+      "source_url": "https://polymax10.ru/news/v_chem_preimushchestva_prozrachnoy_epoksidnoy_smoly_dlya_stoleshnits/",
+      "topic": "tables",
+      "summary": "Критерии выбора прозрачной смолы под объёмную заливку столешницы."
+    },
+    {
+      "title": "Что такое жидкий полиуретан для форм?",
+      "published": "2021-11-01",
+      "source_url": "https://polymax10.ru/news/chto_takoe_zhidkiy_poliuretan_dlya_form/",
+      "topic": "polyurethane",
+      "summary": "Формовочные полиуретаны Poly Magic для эластичных форм и штампов."
+    },
+    {
+      "title": "Какую смолу использовать для Resin Art?",
+      "published": "2021-11-01",
+      "source_url": "https://polymax10.ru/news/kakuyu_smolu_ispolzovat_dlya_resin_art/",
+      "topic": "color-resin-art",
+      "summary": "Выбор композиции для художественной картины и подготовка основы."
+    },
+    {
+      "title": "Что такое жидкий пластик",
+      "published": "2021-11-01",
+      "source_url": "https://polymax10.ru/news/chto_takoe_zhidkiy_plastik/",
+      "topic": "polyurethane",
+      "summary": "Что представляет собой литьевой пластик и чем различаются технологии литья."
+    },
+    {
+      "title": "Как сделать силиконовую форму своими руками?",
+      "published": "2021-11-01",
+      "source_url": "https://polymax10.ru/news/kak_sdelat_silikonovuyu_formu_svoimi_rukami/",
+      "topic": "silicone",
+      "summary": "Выбор силикона, модели и опалубки для самостоятельного создания формы."
+    },
+    {
+      "title": "Смола для творчества",
+      "published": "2021-11-01",
+      "source_url": "https://polymax10.ru/news/smola_dlya_tvorchestva/",
+      "topic": "crafts",
+      "summary": "Декоративный арт-объект с розой: от подготовки наполнителя до обработки."
+    },
+    {
+      "title": "Инструкция по созданию стола из эпоксидной смолы и янтаря",
+      "published": "2021-11-01",
+      "source_url": "https://polymax10.ru/news/instruktsiya_po_sozdaniyu_stola_iz_epoksidnoy_smoly_i_yantarya/",
+      "topic": "tables",
+      "summary": "Проект столешницы с янтарём и прозрачной смолой."
+    },
+    {
+      "title": "Как новичку работать со смолой?",
+      "published": "2021-11-01",
+      "source_url": "https://polymax10.ru/news/kak_novichku_rabotat_so_smoloy/",
+      "topic": "epoxy",
+      "summary": "Проект для начинающих: столешница с винными пробками."
+    },
+    {
+      "title": "Какие ювелирные изделия из эпоксидной смолы точно понравятся покупателю?",
+      "published": "2021-10-08",
+      "source_url": "https://polymax10.ru/news/kakie_yuvelirnye_izdeliya_iz_epoksidnoy_smoly_tochno_ponravyatsya_pokupatelyu/",
+      "topic": "crafts",
+      "summary": "Идеи бижутерии с сухоцветами, блёстками и изображениями."
+    },
+    {
+      "title": "Секреты работы с эпоксидной смолой",
+      "published": "2021-10-08",
+      "source_url": "https://polymax10.ru/news/sekrety_raboty_s_epoksidnoy_smoloy/",
+      "topic": "epoxy",
+      "summary": "Почему влажность, температура и неточность смешивания приводят к дефектам."
+    },
+    {
+      "title": "Что нужно, чтобы создать диораму?",
+      "published": "2021-10-08",
+      "source_url": "https://polymax10.ru/news/chto_nuzhno_chtoby_sozdat_dioramu/",
+      "topic": "crafts",
+      "summary": "Подбор прозрачной смолы и декора для диорам с имитацией воды."
+    },
+    {
+      "title": "Тренды 2021 года для работ из эпоксидной смолы.",
+      "published": "2021-10-08",
+      "source_url": "https://polymax10.ru/news/trendy_2021_goda_dlya_rabot_iz_epoksidnoy_smoly/",
+      "topic": "crafts",
+      "summary": "Архивный обзор декоративных материалов и идей 2021 года."
+    },
+    {
+      "title": "Где применить эпоксидную смолу для творчества?",
+      "published": "2021-10-08",
+      "source_url": "https://polymax10.ru/news/gde_primenit_epoksidnuyu_smolu_dlya_tvorchestva/",
+      "topic": "crafts",
+      "summary": "Области применения художественных смол и выбор под конкретное изделие."
+    },
+    {
+      "title": "Как создать картину по технике Resin Art своими руками?",
+      "published": "2021-10-08",
+      "source_url": "https://polymax10.ru/news/kak_sozdat_kartinu_po_tekhnike_resin_art_svoimi_rukami/",
+      "topic": "color-resin-art",
+      "summary": "Основные материалы для Resin Art и распределение цвета по основе."
+    },
+    {
+      "title": "Как сделать стол из эпоксидной смолы, используя смолу для столешниц и слэб?",
+      "published": "2021-10-08",
+      "source_url": "https://polymax10.ru/news/kak_sdelat_stol_iz_epoksidnoy_smoly_ispolzuya_smolu_dlya_stoleshnits_i_sleb/",
+      "topic": "tables",
+      "summary": "Стол-река из деревянного слэба: подготовительные и отделочные этапы."
+    },
+    {
+      "title": "Эпоксидная смола для заливки наливных полов",
+      "published": "2021-09-08",
+      "source_url": "https://polymax10.ru/news/epoksidnaya_smola_dlya_zalivki_nalivnykh_polov/",
+      "topic": "composites",
+      "summary": "Выбор системы для наливного пола и требования к основанию."
+    },
+    {
+      "title": "Ювелирная эпоксидная смола от PolyMax",
+      "published": "2021-09-08",
+      "source_url": "https://polymax10.ru/news/yuvelirnaya_epoksidnaya_smola_ot_polymax/",
+      "topic": "crafts",
+      "summary": "Критерии выбора прозрачной смолы для кулонов и серёг."
+    },
+    {
+      "title": "Эпоксидная смола для творчества: особенности",
+      "published": "2021-09-08",
+      "source_url": "https://polymax10.ru/news/epoksidnaya_smola_dlya_tvorchestva/",
+      "topic": "epoxy",
+      "summary": "Свойства художественных смол: вязкость, рабочее время и ограничения заливки."
+    },
+    {
+      "title": "Наборы для рисования эпоксидной смолой",
+      "published": "2021-09-08",
+      "source_url": "https://polymax10.ru/news/nabory_dlya_risovaniya_epoksidnoy_smoloy/",
+      "topic": "color-resin-art",
+      "summary": "Что входит в набор для художественной заливки и что нужно проверить перед покупкой."
+    },
+    {
+      "title": "Что такое эпоксидная смола?",
+      "published": "2021-09-08",
+      "source_url": "https://polymax10.ru/news/chto_takoe_epoksidnaya_smola/",
+      "topic": "epoxy",
+      "summary": "Основы полимерного связующего: отверждение, назначение и критерии выбора."
+    },
+    {
+      "title": "Декоративный слепок лица в эпоксидной смоле",
+      "published": "2021-08-30",
+      "source_url": "https://polymax10.ru/news/kak_zalit_litso_epoksidnoy_smoloy/",
+      "topic": "crafts",
+      "summary": "Проект светильника с готовыми декоративными слепками; смолу нельзя наносить на кожу или лицо."
+    },
+    {
+      "title": "Как работать с силиконом и жидким пластиком? Инструкция от PolyMax",
+      "published": "2021-08-30",
+      "source_url": "https://polymax10.ru/news/kak_rabotat_s_silikonom_i_zhidkim_plastikom_instruktsiya_ot_polymax/",
+      "topic": "silicone",
+      "summary": "Сочетание силиконовой формы с полиуретановым пластиком в одном проекте."
+    },
+    {
+      "title": "Стол-раскол из дерева и эпоксидной смолы",
+      "published": "2021-08-30",
+      "source_url": "https://polymax10.ru/news/kak_sdelat_stol_raskol_svoimi_rukami_iz_dereva_i_epoksidnoy_smoly/",
+      "topic": "tables",
+      "summary": "Подготовка проекта деревянного стола с декоративным расколом."
+    },
+    {
+      "title": "Декор стаканов эпоксидной смолой",
+      "published": "2021-04-30",
+      "source_url": "https://polymax10.ru/news/dekorirovanie-steklyannykh-stakanov-pri-pomoshchi-epoksidnoy-smoly/",
+      "topic": "crafts",
+      "summary": "Наружный декор дна стакана; важно исключить непроверенный контакт с пищей."
+    },
+    {
+      "title": "Ваши работы на нашем сайте",
+      "published": "2021-04-30",
+      "source_url": "https://polymax10.ru/news/vashi_raboty_na_nashem_sayte/",
+      "topic": "crafts",
+      "summary": "Правила подготовки фотографий для творческой галереи PolyMax."
+    },
+    {
+      "title": "Условия хранения эпоксидной смолы",
+      "published": "2021-04-30",
+      "source_url": "https://polymax10.ru/news/usloviya-khraneniya-epoksidnoy-smoly/",
+      "topic": "epoxy",
+      "summary": "Сохранение смолы и отвердителя в заводской таре согласно этикетке."
+    },
+    {
+      "title": "Ремонт сколов ванны и раковины эпоксидной смолой",
+      "published": "2021-04-30",
+      "source_url": "https://polymax10.ru/news/remont-skolov-na-vannakh-i-rakovinakh-s-pomoshchyu-epoksidnoy-smoly/",
+      "topic": "composites",
+      "summary": "Оценка пригодности эпоксидного состава для локального ремонта сантехники."
+    },
+    {
+      "title": "Серьги из эпоксидной смолы и сухоцветов",
+      "published": "2021-04-30",
+      "source_url": "https://polymax10.ru/news/kak-sozdat-serezhki-iz-epoksidnoy-smoly-i-tsvetov/",
+      "topic": "crafts",
+      "summary": "Декоративная бижутерия с сухоцветами и креплением фурнитуры."
+    },
+    {
+      "title": "Правила нанесения стеклоленты и стеклоткани",
+      "published": "2021-04-30",
+      "source_url": "https://polymax10.ru/news/vse_o_zhidkokristalicheskikh_displeyakh/",
+      "topic": "composites",
+      "summary": "Выбор стеклоармирования и общие способы укладки с эпоксидным связующим."
+    },
+    {
+      "title": "Что делать с незатвердевшими участками в покрытии из эпоксидной смолы",
+      "published": "2021-04-30",
+      "source_url": "https://polymax10.ru/news/chto-delat-s-nezatverdevshimi-uchastkami-v-pokrytii-iz-epoksidnoy-smoly/",
+      "topic": "epoxy",
+      "summary": "Причины мягкого или липкого покрытия и оценка способов устранения дефекта."
+    }
+  ]
+}
