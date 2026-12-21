@@ -1,0 +1,185 @@
+{
+  "category": "Полимочевина",
+  "date": "2026-12-21",
+  "count": 5,
+  "families": [
+    {
+      "id": "polyurea-074",
+      "name": "Maxi Gum",
+      "category": "Полимочевина",
+      "variants": [
+        {
+          "title": "Прозрачная полимочевина Maxi Gum 164 г",
+          "source_url": "https://polymax10.ru/catalog/polimochivina/2751/",
+          "package_or_size_as_named": [
+            {
+              "value": "164",
+              "unit": "г",
+              "as_in_title": "164 г"
+            }
+          ]
+        },
+        {
+          "title": "Прозрачная полимочевина Maxi Gum 1,64 кг",
+          "source_url": "https://polymax10.ru/catalog/polimochivina/923/",
+          "package_or_size_as_named": [
+            {
+              "value": "1.64",
+              "unit": "кг",
+              "as_in_title": "1,64 кг"
+            }
+          ]
+        },
+        {
+          "title": "Прозрачная полимочевина Maxi Gum 8,2 кг",
+          "source_url": "https://polymax10.ru/catalog/polimochivina/895/",
+          "package_or_size_as_named": [
+            {
+              "value": "8.2",
+              "unit": "кг",
+              "as_in_title": "8,2 кг"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "polyurea-075",
+      "name": "Maxi Gum NEO",
+      "category": "Полимочевина",
+      "variants": [
+        {
+          "title": "Полимочевина MAXI GUM NEO 2 кг",
+          "source_url": "https://polymax10.ru/catalog/polimochivina/924/",
+          "package_or_size_as_named": [
+            {
+              "value": "2",
+              "unit": "кг",
+              "as_in_title": "2 кг"
+            }
+          ]
+        },
+        {
+          "title": "Полимочевина MAXI GUM NEO 10 кг",
+          "source_url": "https://polymax10.ru/catalog/polimochivina/984/",
+          "package_or_size_as_named": [
+            {
+              "value": "10",
+              "unit": "кг",
+              "as_in_title": "10 кг"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "products": [
+    {
+      "title": "Прозрачная полимочевина Maxi Gum 8,2 кг",
+      "source_url": "https://polymax10.ru/catalog/polimochivina/895/",
+      "category": "Полимочевина",
+      "category_path": [
+        "Полимочевина"
+      ],
+      "description": "Maxi Gum — полимочевина для защитных покрытий.",
+      "package_or_size_as_named": [
+        {
+          "value": "8.2",
+          "unit": "кг",
+          "as_in_title": "8,2 кг"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/b7b/kkjmjzr3k3vhmnbzzax5jsb3lccpycb0.webp",
+      "sku_as_listed": "Maxi Gum 8.2",
+      "model_as_named": "Maxi Gum",
+      "source_description_excerpt": "Подготовьте сухую обезжиренную поверхность и инструмент заранее.",
+      "family_id": "polyurea-074",
+      "family_name": "Maxi Gum"
+    },
+    {
+      "title": "Прозрачная полимочевина Maxi Gum 1,64 кг",
+      "source_url": "https://polymax10.ru/catalog/polimochivina/923/",
+      "category": "Полимочевина",
+      "category_path": [
+        "Полимочевина"
+      ],
+      "description": "Maxi Gum — полимочевина для защитных покрытий.",
+      "package_or_size_as_named": [
+        {
+          "value": "1.64",
+          "unit": "кг",
+          "as_in_title": "1,64 кг"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/ae3/q3ya5njnwq2l3ywtshq15miyd92h5nxl.webp",
+      "sku_as_listed": "Maxi Gum 1.64",
+      "model_as_named": "Maxi Gum",
+      "source_description_excerpt": "Подготовьте сухую обезжиренную поверхность и инструмент заранее.",
+      "family_id": "polyurea-074",
+      "family_name": "Maxi Gum"
+    },
+    {
+      "title": "Полимочевина MAXI GUM NEO 2 кг",
+      "source_url": "https://polymax10.ru/catalog/polimochivina/924/",
+      "category": "Полимочевина",
+      "category_path": [
+        "Полимочевина"
+      ],
+      "description": "MAXI GUM NEO — отдельная марка полимочевины; режимы Maxi Gum нельзя переносить на неё.",
+      "package_or_size_as_named": [
+        {
+          "value": "2",
+          "unit": "кг",
+          "as_in_title": "2 кг"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/802/nf0s1dlt3lt0uw8jqccbs00cjco0am3n.webp",
+      "sku_as_listed": "MAXI GUM NEO 2",
+      "model_as_named": "MAXI GUM NEO",
+      "family_id": "polyurea-075",
+      "family_name": "Maxi Gum NEO"
+    },
+    {
+      "title": "Полимочевина MAXI GUM NEO 10 кг",
+      "source_url": "https://polymax10.ru/catalog/polimochivina/984/",
+      "category": "Полимочевина",
+      "category_path": [
+        "Полимочевина"
+      ],
+      "description": "MAXI GUM NEO — отдельная марка полимочевины; режимы Maxi Gum нельзя переносить на неё.",
+      "package_or_size_as_named": [
+        {
+          "value": "10",
+          "unit": "кг",
+          "as_in_title": "10 кг"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/722/7axgfdsyul22p0gfhvbgzaj4i62e782k.webp",
+      "sku_as_listed": "MAXI GUM NEO 10",
+      "model_as_named": "MAXI GUM NEO",
+      "family_id": "polyurea-075",
+      "family_name": "Maxi Gum NEO"
+    },
+    {
+      "title": "Прозрачная полимочевина Maxi Gum 164 г",
+      "source_url": "https://polymax10.ru/catalog/polimochivina/2751/",
+      "category": "Полимочевина",
+      "category_path": [
+        "Полимочевина"
+      ],
+      "description": "Maxi Gum — полимочевина для защитных покрытий.",
+      "package_or_size_as_named": [
+        {
+          "value": "164",
+          "unit": "г",
+          "as_in_title": "164 г"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/fe7/cn7d9ygsz1bm28uu1cqew33jmzmb9ymd.webp",
+      "sku_as_listed": "Maxi Gum 164",
+      "source_description_excerpt": "Подготовьте сухую обезжиренную поверхность и инструмент заранее.",
+      "family_id": "polyurea-074",
+      "family_name": "Maxi Gum"
+    }
+  ]
+}

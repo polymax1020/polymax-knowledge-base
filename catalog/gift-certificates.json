@@ -1,0 +1,30 @@
+{
+  "category": "Подарочные сертификаты",
+  "date": "2026-12-21",
+  "count": 2,
+  "families": [],
+  "products": [
+    {
+      "title": "Электронный сертификат на 1000 руб.",
+      "source_url": "https://polymax10.ru/catalog/podarochnye-sertifikaty/1040/",
+      "category": "Подарочные сертификаты",
+      "category_path": [
+        "Подарочные сертификаты"
+      ],
+      "description": "Подарочный сертификат PolyMax. Актуальные условия на сайте.",
+      "package_or_size_as_named": [],
+      "image_url": "https://polymax10.ru/upload/iblock/e0d/e0db6098ff1e05b75da7bed80c5df3e2.png"
+    },
+    {
+      "title": "Сертификат на покупки 2000 руб.",
+      "source_url": "https://polymax10.ru/catalog/podarochnye-sertifikaty/1885/",
+      "category": "Подарочные сертификаты",
+      "category_path": [
+        "Подарочные сертификаты"
+      ],
+      "description": "Подарочный сертификат PolyMax. Актуальные условия на сайте.",
+      "package_or_size_as_named": [],
+      "image_url": "https://polymax10.ru/upload/iblock/524/524c7f626ef83f7a2e2948ca8b68e7c6.jpg"
+    }
+  ]
+}

@@ -1,0 +1,4012 @@
+{
+  "category": "Эпоксидная смола",
+  "date": "2026-12-21",
+  "count": 113,
+  "families": [
+    {
+      "id": "epoxy-resins-095",
+      "name": "Dream Optic",
+      "category": "Эпоксидная смола",
+      "variants": [
+        {
+          "title": "Прозрачная эпоксидная смола Dream Optic 68 гр. модифицированная",
+          "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/3036/",
+          "package_or_size_as_named": [
+            {
+              "value": "68",
+              "unit": "г",
+              "as_in_title": "68 гр."
+            }
+          ]
+        },
+        {
+          "title": "Прозрачная эпоксидная смола Dream Optic 150 гр. модифицированная",
+          "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/yuvelirnaya-epoksidnaya-smola/1047/",
+          "package_or_size_as_named": [
+            {
+              "value": "150",
+              "unit": "г",
+              "as_in_title": "150 гр."
+            }
+          ]
+        },
+        {
+          "title": "Прозрачная эпоксидная смола Dream Optic 300 гр. модифицированная",
+          "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/yuvelirnaya-epoksidnaya-smola/2929/",
+          "package_or_size_as_named": [
+            {
+              "value": "300",
+              "unit": "г",
+              "as_in_title": "300 гр."
+            }
+          ]
+        },
+        {
+          "title": "Прозрачная эпоксидная смола Dream Optic 750 гр. модифицированная",
+          "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/yuvelirnaya-epoksidnaya-smola/1048/",
+          "package_or_size_as_named": [
+            {
+              "value": "750",
+              "unit": "г",
+              "as_in_title": "750 гр."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "epoxy-resins-096",
+      "name": "Epoxy Resin",
+      "category": "Эпоксидная смола",
+      "variants": [
+        {
+          "title": "Прозрачная средневязкая эпоксидная смола Epoxy Resin 750 г",
+          "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/3122/",
+          "package_or_size_as_named": [
+            {
+              "value": "750",
+              "unit": "г",
+              "as_in_title": "750 г"
+            }
+          ]
+        },
+        {
+          "title": "Прозрачная средневязкая эпоксидная смола Epoxy Resin 1,5 кг",
+          "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/3123/",
+          "package_or_size_as_named": [
+            {
+              "value": "1.5",
+              "unit": "кг",
+              "as_in_title": "1,5 кг"
+            }
+          ]
+        },
+        {
+          "title": "Прозрачная средневязкая эпоксидная смола Epoxy Resin 4,5 кг",
+          "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/3124/",
+          "package_or_size_as_named": [
+            {
+              "value": "4.5",
+              "unit": "кг",
+              "as_in_title": "4,5 кг"
+            }
+          ]
+        },
+        {
+          "title": "Прозрачная средневязкая эпоксидная смола Epoxy Resin 15 кг",
+          "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/3125/",
+          "package_or_size_as_named": [
+            {
+              "value": "15",
+              "unit": "кг",
+              "as_in_title": "15 кг"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "epoxy-resins-097",
+      "name": "Epoxy River",
+      "category": "Эпоксидная смола",
+      "variants": [
+        {
+          "title": "Прозрачная эпоксидная смола Epoxy River 65 г",
+          "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/3083/",
+          "package_or_size_as_named": [
+            {
+              "value": "65",
+              "unit": "г",
+              "as_in_title": "65 г"
+            }
+          ]
+        },
+        {
+          "title": "Прозрачная эпоксидная смола Epoxy River 130 г",
+          "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/3084/",
+          "package_or_size_as_named": [
+            {
+              "value": "130",
+              "unit": "г",
+              "as_in_title": "130 г"
+            }
+          ]
+        },
+        {
+          "title": "Прозрачная эпоксидная смола Epoxy River 260 г",
+          "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/3085/",
+          "package_or_size_as_named": [
+            {
+              "value": "260",
+              "unit": "г",
+              "as_in_title": "260 г"
+            }
+          ]
+        },
+        {
+          "title": "Прозрачная эпоксидная смола Epoxy River 735 г",
+          "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/3086/",
+          "package_or_size_as_named": [
+            {
+              "value": "735",
+              "unit": "г",
+              "as_in_title": "735 г"
+            }
+          ]
+        },
+        {
+          "title": "Прозрачная эпоксидная смола Epoxy River 1 кг",
+          "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/smola-dlya-zalivki-stoleshnic/3087/",
+          "package_or_size_as_named": [
+            {
+              "value": "1",
+              "unit": "кг",
+              "as_in_title": "1 кг"
+            }
+          ]
+        },
+        {
+          "title": "Прозрачная эпоксидная смола Epoxy River 3.9 кг",
+          "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/3088/",
+          "package_or_size_as_named": [
+            {
+              "value": "3.9",
+              "unit": "кг",
+              "as_in_title": "3.9 кг"
+            }
+          ]
+        },
+        {
+          "title": "Прозрачная эпоксидная смола Epoxy River 7.8 кг",
+          "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/3089/",
+          "package_or_size_as_named": [
+            {
+              "value": "7.8",
+              "unit": "кг",
+              "as_in_title": "7.8 кг"
+            }
+          ]
+        },
+        {
+          "title": "Прозрачная эпоксидная смола Epoxy River 19.5 кг",
+          "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/3090/",
+          "package_or_size_as_named": [
+            {
+              "value": "19.5",
+              "unit": "кг",
+              "as_in_title": "19.5 кг"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "epoxy-resins-098",
+      "name": "Gold Glass",
+      "category": "Эпоксидная смола",
+      "variants": [
+        {
+          "title": "Эпоксидная смола прозрачная для заливок Gold Glass 1,35 кг",
+          "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/smola-dlya-zalivki-stoleshnic/630/",
+          "package_or_size_as_named": [
+            {
+              "value": "1.35",
+              "unit": "кг",
+              "as_in_title": "1,35 кг"
+            }
+          ]
+        },
+        {
+          "title": "Прозрачная эпоксидная смола для заливок Gold Glass 4 кг",
+          "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/smola-dlya-zalivki-stoleshnic/645/",
+          "package_or_size_as_named": [
+            {
+              "value": "4",
+              "unit": "кг",
+              "as_in_title": "4 кг"
+            }
+          ]
+        },
+        {
+          "title": "Прозрачная эпоксидная смола для заливок Gold Glass 13,5 кг",
+          "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/1812/",
+          "package_or_size_as_named": [
+            {
+              "value": "13.5",
+              "unit": "кг",
+              "as_in_title": "13,5 кг"
+            }
+          ]
+        },
+        {
+          "title": "Эпоксидная смола для объемных заливок Gold Glass 30 кг",
+          "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/smola-dlya-zalivki-stoleshnic/703/",
+          "package_or_size_as_named": [
+            {
+              "value": "30",
+              "unit": "кг",
+              "as_in_title": "30 кг"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "epoxy-resins-099",
+      "name": "Gold Glass Plus",
+      "category": "Эпоксидная смола",
+      "variants": [
+        {
+          "title": "Прозрачная эпоксидная смола Gold Glass Plus 1.35 кг до 6 см",
+          "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/smola-dlya-zalivki-stoleshnic/2931/",
+          "package_or_size_as_named": [
+            {
+              "value": "1.35",
+              "unit": "кг",
+              "as_in_title": "1.35 кг"
+            }
+          ]
+        },
+        {
+          "title": "Прозрачная эпоксидная смола Gold Glass Plus 5.4 кг до 6 см",
+          "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/smola-dlya-zalivki-stoleshnic/557/",
+          "package_or_size_as_named": [
+            {
+              "value": "5.4",
+              "unit": "кг",
+              "as_in_title": "5.4 кг"
+            }
+          ]
+        },
+        {
+          "title": "Прозрачная эпоксидная смола Gold Glass Plus 20 кг до 6 см",
+          "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/smola-dlya-zalivki-stoleshnic/776/",
+          "package_or_size_as_named": [
+            {
+              "value": "20",
+              "unit": "кг",
+              "as_in_title": "20 кг"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "epoxy-resins-100",
+      "name": "KER-828 — ПЭПА",
+      "category": "Эпоксидная смола",
+      "variants": [
+        {
+          "title": "Эпоксидная смола KER-828 (500 г.) с отвердителем ПЭПА (50 г.)",
+          "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/smola-dlya-lodok1/3074/",
+          "package_or_size_as_named": [
+            {
+              "value": "500",
+              "unit": "г",
+              "as_in_title": "500 г."
+            },
+            {
+              "value": "50",
+              "unit": "г",
+              "as_in_title": "50 г."
+            }
+          ]
+        },
+        {
+          "title": "Эпоксидная смола KER-828 (1 кг.) с отвердителем ПЭПА (100 г.)",
+          "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/smola-dlya-lodok1/3075/",
+          "package_or_size_as_named": [
+            {
+              "value": "1",
+              "unit": "кг",
+              "as_in_title": "1 кг"
+            },
+            {
+              "value": "100",
+              "unit": "г",
+              "as_in_title": "100 г."
+            }
+          ]
+        },
+        {
+          "title": "Эпоксидная смола KER-828 (3 кг.) с отвердителем ПЭПА (300 г.)",
+          "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/smola-dlya-metalla-plastika/3076/",
+          "package_or_size_as_named": [
+            {
+              "value": "3",
+              "unit": "кг",
+              "as_in_title": "3 кг"
+            },
+            {
+              "value": "300",
+              "unit": "г",
+              "as_in_title": "300 г."
+            }
+          ]
+        },
+        {
+          "title": "Эпоксидная смола KER-828 (5 кг.) с отвердителем ПЭПА (500 г.)",
+          "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/smola-dlya-metalla-plastika/3077/",
+          "package_or_size_as_named": [
+            {
+              "value": "5",
+              "unit": "кг",
+              "as_in_title": "5 кг"
+            },
+            {
+              "value": "500",
+              "unit": "г",
+              "as_in_title": "500 г."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "epoxy-resins-101",
+      "name": "KER-828 — ТЭТА",
+      "category": "Эпоксидная смола",
+      "variants": [
+        {
+          "title": "Эпоксидная смола KER-828 (500 г.) с отвердителем ТЭТА (50 г.)",
+          "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/smola-dlya-lodok1/3078/",
+          "package_or_size_as_named": [
+            {
+              "value": "500",
+              "unit": "г",
+              "as_in_title": "500 г."
+            },
+            {
+              "value": "50",
+              "unit": "г",
+              "as_in_title": "50 г."
+            }
+          ]
+        },
+        {
+          "title": "Эпоксидная смола KER-828 (1 кг.) с отвердителем ТЭТА (100 г.)",
+          "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/smola-dlya-lodok1/3079/",
+          "package_or_size_as_named": [
+            {
+              "value": "1",
+              "unit": "кг",
+              "as_in_title": "1 кг"
+            },
+            {
+              "value": "100",
+              "unit": "г",
+              "as_in_title": "100 г."
+            }
+          ]
+        },
+        {
+          "title": "Эпоксидная смола KER-828 (3 кг.) с отвердителем ТЭТА (300 г.)",
+          "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/smola-dlya-lodok1/3080/",
+          "package_or_size_as_named": [
+            {
+              "value": "3",
+              "unit": "кг",
+              "as_in_title": "3 кг"
+            },
+            {
+              "value": "300",
+              "unit": "г",
+              "as_in_title": "300 г."
+            }
+          ]
+        },
+        {
+          "title": "Эпоксидная смола KER-828 (5 кг.) с отвердителем ТЭТА (500 г.)",
+          "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/smola-dlya-lodok1/3081/",
+          "package_or_size_as_named": [
+            {
+              "value": "5",
+              "unit": "кг",
+              "as_in_title": "5 кг"
+            },
+            {
+              "value": "500",
+              "unit": "г",
+              "as_in_title": "500 г."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "epoxy-resins-102",
+      "name": "MAI",
+      "category": "Эпоксидная смола",
+      "variants": [
+        {
+          "title": "Эпоксидная смола для наливного пола и стен MAI (1,3 кг)",
+          "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/epoksidnaya-smola-dlya-nalivnyh-polov/3162/",
+          "package_or_size_as_named": [
+            {
+              "value": "1.3",
+              "unit": "кг",
+              "as_in_title": "1,3 кг"
+            }
+          ]
+        },
+        {
+          "title": "Эпоксидная смола для наливного пола и стен MAI (6,5 кг)",
+          "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/epoksidnaya-smola-dlya-nalivnyh-polov/1806/",
+          "package_or_size_as_named": [
+            {
+              "value": "6.5",
+              "unit": "кг",
+              "as_in_title": "6,5 кг"
+            }
+          ]
+        },
+        {
+          "title": "Эпоксидная смола для наливного пола и стен MAI (13 кг)",
+          "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/epoksidnaya-smola-dlya-nalivnyh-polov/1869/",
+          "package_or_size_as_named": [
+            {
+              "value": "13",
+              "unit": "кг",
+              "as_in_title": "13 кг"
+            }
+          ]
+        },
+        {
+          "title": "Эпоксидная смола для наливного пола и стен MAI (30 кг)",
+          "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/epoksidnaya-smola-dlya-nalivnyh-polov/1864/",
+          "package_or_size_as_named": [
+            {
+              "value": "30",
+              "unit": "кг",
+              "as_in_title": "30 кг"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "epoxy-resins-103",
+      "name": "Magestic",
+      "category": "Эпоксидная смола",
+      "variants": [
+        {
+          "title": "Прозрачная смола для заливки столешниц Magestic 1 кг",
+          "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/3069/",
+          "package_or_size_as_named": [
+            {
+              "value": "1",
+              "unit": "кг",
+              "as_in_title": "1 кг"
+            }
+          ]
+        },
+        {
+          "title": "Прозрачная смола для заливки столешниц Magestic 1,25 кг",
+          "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/1041/",
+          "package_or_size_as_named": [
+            {
+              "value": "1.25",
+              "unit": "кг",
+              "as_in_title": "1,25 кг"
+            }
+          ]
+        },
+        {
+          "title": "Прозрачная смола для заливки столешниц Magestic 3,75 кг",
+          "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/smola-dlya-zalivki-stoleshnic/1878/",
+          "package_or_size_as_named": [
+            {
+              "value": "3.75",
+              "unit": "кг",
+              "as_in_title": "3,75 кг"
+            }
+          ]
+        },
+        {
+          "title": "Прозрачная смола для заливки столешниц Magestic 7,5 кг",
+          "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/smola-dlya-zalivki-stoleshnic/1879/",
+          "package_or_size_as_named": [
+            {
+              "value": "7.5",
+              "unit": "кг",
+              "as_in_title": "7,5 кг"
+            }
+          ]
+        },
+        {
+          "title": "Прозрачная смола для заливки столешниц Magestic 15 кг",
+          "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/smola-dlya-zalivki-stoleshnic/1880/",
+          "package_or_size_as_named": [
+            {
+              "value": "15",
+              "unit": "кг",
+              "as_in_title": "15 кг"
+            }
+          ]
+        },
+        {
+          "title": "Прозрачная смола для заливки столешниц Magestic 25 кг",
+          "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/smola-dlya-zalivki-stoleshnic/1881/",
+          "package_or_size_as_named": [
+            {
+              "value": "25",
+              "unit": "кг",
+              "as_in_title": "25 кг"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "epoxy-resins-104",
+      "name": "Poly Glass",
+      "category": "Эпоксидная смола",
+      "variants": [
+        {
+          "title": "Эпоксидная смола Poly Glass 68 гр. прозрачная",
+          "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/3038/",
+          "package_or_size_as_named": [
+            {
+              "value": "68",
+              "unit": "г",
+              "as_in_title": "68 гр."
+            }
+          ]
+        },
+        {
+          "title": "Эпоксидная смола Poly Glass 135 гр. прозрачная",
+          "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/yuvelirnaya-epoksidnaya-smola/629/",
+          "package_or_size_as_named": [
+            {
+              "value": "135",
+              "unit": "г",
+              "as_in_title": "135 гр."
+            }
+          ]
+        },
+        {
+          "title": "Эпоксидная смола Poly Glass 270 гр. прозрачная",
+          "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/yuvelirnaya-epoksidnaya-smola/2927/",
+          "package_or_size_as_named": [
+            {
+              "value": "270",
+              "unit": "г",
+              "as_in_title": "270 гр."
+            }
+          ]
+        },
+        {
+          "title": "Эпоксидная смола Poly Glass 580 гр. прозрачная",
+          "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/yuvelirnaya-epoksidnaya-smola/655/",
+          "package_or_size_as_named": [
+            {
+              "value": "580",
+              "unit": "г",
+              "as_in_title": "580 гр."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "epoxy-resins-105",
+      "name": "YD-128 — ПЭПА",
+      "category": "Эпоксидная смола",
+      "variants": [
+        {
+          "title": "Эпоксидная смола YD-128 (500 гр) + отвердитель ПЭПА 50 гр",
+          "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/epoksidnaya-smola-yd-128-s-otverditelem/1776/",
+          "package_or_size_as_named": [
+            {
+              "value": "500",
+              "unit": "г",
+              "as_in_title": "500 гр"
+            },
+            {
+              "value": "50",
+              "unit": "г",
+              "as_in_title": "50 гр"
+            }
+          ]
+        },
+        {
+          "title": "Эпоксидная смола YD-128 (1 кг) + отвердитель ПЭПА 100 гр",
+          "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/epoksidnaya-smola-yd-128-s-otverditelem/1780/",
+          "package_or_size_as_named": [
+            {
+              "value": "1",
+              "unit": "кг",
+              "as_in_title": "1 кг"
+            },
+            {
+              "value": "100",
+              "unit": "г",
+              "as_in_title": "100 гр"
+            }
+          ]
+        },
+        {
+          "title": "Эпоксидная смола YD-128 (3 кг) + отвердитель ПЭПА 300 гр",
+          "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/epoksidnaya-smola-yd-128-s-otverditelem/959/",
+          "package_or_size_as_named": [
+            {
+              "value": "3",
+              "unit": "кг",
+              "as_in_title": "3 кг"
+            },
+            {
+              "value": "300",
+              "unit": "г",
+              "as_in_title": "300 гр"
+            }
+          ]
+        },
+        {
+          "title": "Эпоксидная смола YD-128 (5 кг) + отвердитель ПЭПА 500 гр",
+          "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/epoksidnaya-smola-yd-128-s-otverditelem/989/",
+          "package_or_size_as_named": [
+            {
+              "value": "5",
+              "unit": "кг",
+              "as_in_title": "5 кг"
+            },
+            {
+              "value": "500",
+              "unit": "г",
+              "as_in_title": "500 гр"
+            }
+          ]
+        },
+        {
+          "title": "Эпоксидная смола YD-128 (10 кг) + отвердитель ПЭПА 1 кг",
+          "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/1872/",
+          "package_or_size_as_named": [
+            {
+              "value": "10",
+              "unit": "кг",
+              "as_in_title": "10 кг"
+            },
+            {
+              "value": "1",
+              "unit": "кг",
+              "as_in_title": "1 кг"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "epoxy-resins-106",
+      "name": "YD-128 — ТЭТА",
+      "category": "Эпоксидная смола",
+      "variants": [
+        {
+          "title": "Эпоксидная смола YD-128 (500 гр) с отвердителем ТЭТА (50 гр)",
+          "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/epoksidnaya-smola-yd-128-s-otverditelem/614/",
+          "package_or_size_as_named": [
+            {
+              "value": "500",
+              "unit": "г",
+              "as_in_title": "500 гр"
+            },
+            {
+              "value": "50",
+              "unit": "г",
+              "as_in_title": "50 гр"
+            }
+          ]
+        },
+        {
+          "title": "Эпоксидная смола YD-128 (1 кг) с отвердителем ТЭТА (100 гр)",
+          "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/epoksidnaya-smola-yd-128-s-otverditelem/1775/",
+          "package_or_size_as_named": [
+            {
+              "value": "1",
+              "unit": "кг",
+              "as_in_title": "1 кг"
+            },
+            {
+              "value": "100",
+              "unit": "г",
+              "as_in_title": "100 гр"
+            }
+          ]
+        },
+        {
+          "title": "Эпоксидная смола YD-128 (3 кг.) с отвердителем ТЭТА 300 гр.",
+          "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/epoksidnaya-smola-yd-128-s-otverditelem/1857/",
+          "package_or_size_as_named": [
+            {
+              "value": "3",
+              "unit": "кг",
+              "as_in_title": "3 кг"
+            },
+            {
+              "value": "300",
+              "unit": "г",
+              "as_in_title": "300 гр."
+            }
+          ]
+        },
+        {
+          "title": "Эпоксидная смола YD-128 (5 кг) + отвердитель ТЭТА 500 гр",
+          "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/epoksidnaya-smola-yd-128-s-otverditelem/1773/",
+          "package_or_size_as_named": [
+            {
+              "value": "5",
+              "unit": "кг",
+              "as_in_title": "5 кг"
+            },
+            {
+              "value": "500",
+              "unit": "г",
+              "as_in_title": "500 гр"
+            }
+          ]
+        },
+        {
+          "title": "Эпоксидная смола YD-128 (10 кг.) с отвердителем ТЭТА (1 кг.)",
+          "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/epoksidnaya-smola-yd-128-s-otverditelem/1781/",
+          "package_or_size_as_named": [
+            {
+              "value": "10",
+              "unit": "кг",
+              "as_in_title": "10 кг"
+            },
+            {
+              "value": "1",
+              "unit": "кг",
+              "as_in_title": "1 кг"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "epoxy-resins-107",
+      "name": "YD-128 — ЭТАЛ-45",
+      "category": "Эпоксидная смола",
+      "variants": [
+        {
+          "title": "Эпоксидная смола YD-128 (500 г.) с отвердителем ЭТАЛ-45 (250 г.)",
+          "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/epoksidnaya-smola-yd-128-s-otverditelem/819/",
+          "package_or_size_as_named": [
+            {
+              "value": "500",
+              "unit": "г",
+              "as_in_title": "500 г."
+            },
+            {
+              "value": "250",
+              "unit": "г",
+              "as_in_title": "250 г."
+            }
+          ]
+        },
+        {
+          "title": "Эпоксидная смола YD-128 (1 кг) + отвердитель ЭТАЛ45 (500 гр)",
+          "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/epoksidnaya-smola-yd-128-s-otverditelem/1779/",
+          "package_or_size_as_named": [
+            {
+              "value": "1",
+              "unit": "кг",
+              "as_in_title": "1 кг"
+            },
+            {
+              "value": "500",
+              "unit": "г",
+              "as_in_title": "500 гр"
+            }
+          ]
+        },
+        {
+          "title": "Эпоксидная смола YD-128 (3 кг) + отвердитель ЭТАЛ45 (1,5 кг)",
+          "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/epoksidnaya-smola-yd-128-s-otverditelem/1778/",
+          "package_or_size_as_named": [
+            {
+              "value": "3",
+              "unit": "кг",
+              "as_in_title": "3 кг"
+            },
+            {
+              "value": "1.5",
+              "unit": "кг",
+              "as_in_title": "1,5 кг"
+            }
+          ]
+        },
+        {
+          "title": "Эпоксидная смола YD-128 (5 кг) + отвердитель ЭТАЛ45 (2,5 кг)",
+          "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/epoksidnaya-smola-yd-128-s-otverditelem/1782/",
+          "package_or_size_as_named": [
+            {
+              "value": "5",
+              "unit": "кг",
+              "as_in_title": "5 кг"
+            },
+            {
+              "value": "2.5",
+              "unit": "кг",
+              "as_in_title": "2,5 кг"
+            }
+          ]
+        },
+        {
+          "title": "Эпоксидная смола YD-128 (10 кг) + отвердитель ЭТАЛ45 (5 кг)",
+          "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/epoksidnaya-smola-yd-128-s-otverditelem/600/",
+          "package_or_size_as_named": [
+            {
+              "value": "10",
+              "unit": "кг",
+              "as_in_title": "10 кг"
+            },
+            {
+              "value": "5",
+              "unit": "кг",
+              "as_in_title": "5 кг"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "epoxy-resins-108",
+      "name": "YD-128 — без отвердителя",
+      "category": "Эпоксидная смола",
+      "variants": [
+        {
+          "title": "Эпоксидная смола YD-128 (500 г)",
+          "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/3132/",
+          "package_or_size_as_named": [
+            {
+              "value": "500",
+              "unit": "г",
+              "as_in_title": "500 г"
+            }
+          ]
+        },
+        {
+          "title": "Эпоксидная смола YD-128 (1 кг)",
+          "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/3133/",
+          "package_or_size_as_named": [
+            {
+              "value": "1",
+              "unit": "кг",
+              "as_in_title": "1 кг"
+            }
+          ]
+        },
+        {
+          "title": "Эпоксидная смола YD-128 (3 кг)",
+          "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/3134/",
+          "package_or_size_as_named": [
+            {
+              "value": "3",
+              "unit": "кг",
+              "as_in_title": "3 кг"
+            }
+          ]
+        },
+        {
+          "title": "Эпоксидная смола YD-128 (5 кг)",
+          "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/3135/",
+          "package_or_size_as_named": [
+            {
+              "value": "5",
+              "unit": "кг",
+              "as_in_title": "5 кг"
+            }
+          ]
+        },
+        {
+          "title": "Эпоксидная смола YD-128 (10 кг)",
+          "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/3136/",
+          "package_or_size_as_named": [
+            {
+              "value": "10",
+              "unit": "кг",
+              "as_in_title": "10 кг"
+            }
+          ]
+        },
+        {
+          "title": "Эпоксидная смола YD-128 (50 кг)",
+          "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/bez-otverditelya/1874/",
+          "package_or_size_as_named": [
+            {
+              "value": "50",
+              "unit": "кг",
+              "as_in_title": "50 кг"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "epoxy-resins-109",
+      "name": "ЭД-20 — ПЭПА",
+      "category": "Эпоксидная смола",
+      "variants": [
+        {
+          "title": "Эпоксидная смола ЭД-20(100 гр) с отвердителем ПЭПА (10 гр)",
+          "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/3119/",
+          "package_or_size_as_named": [
+            {
+              "value": "100",
+              "unit": "г",
+              "as_in_title": "100 гр"
+            },
+            {
+              "value": "10",
+              "unit": "г",
+              "as_in_title": "10 гр"
+            }
+          ]
+        },
+        {
+          "title": "Эпоксидная смола ЭД-20(500 гр) с отвердителем ПЭПА (50 гр)",
+          "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/smola-dlya-avto-i-tyuninga/1858/",
+          "package_or_size_as_named": [
+            {
+              "value": "500",
+              "unit": "г",
+              "as_in_title": "500 гр"
+            },
+            {
+              "value": "50",
+              "unit": "г",
+              "as_in_title": "50 гр"
+            }
+          ]
+        },
+        {
+          "title": "Эпоксидная смола Эд-20(1 кг) с отвердителем ПЭПА (100 гр)",
+          "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/smola-dlya-avto-i-tyuninga/1785/",
+          "package_or_size_as_named": [
+            {
+              "value": "1",
+              "unit": "кг",
+              "as_in_title": "1 кг"
+            },
+            {
+              "value": "100",
+              "unit": "г",
+              "as_in_title": "100 гр"
+            }
+          ]
+        },
+        {
+          "title": "Эпоксидная смола ЭД-20(2,5 кг.) с отвердителем ПЭПА (250 гр)",
+          "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/615/",
+          "package_or_size_as_named": [
+            {
+              "value": "2.5",
+              "unit": "кг",
+              "as_in_title": "2,5 кг"
+            },
+            {
+              "value": "250",
+              "unit": "г",
+              "as_in_title": "250 гр"
+            }
+          ]
+        },
+        {
+          "title": "Эпоксидная смола ЭД-20(5 кг.) с отвердителем ПЭПА (500 гр)",
+          "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/smola-dlya-avto-i-tyuninga/1795/",
+          "package_or_size_as_named": [
+            {
+              "value": "5",
+              "unit": "кг",
+              "as_in_title": "5 кг"
+            },
+            {
+              "value": "500",
+              "unit": "г",
+              "as_in_title": "500 гр"
+            }
+          ]
+        },
+        {
+          "title": "Эпоксидная смола ЭД-20(10 кг.) с отвердителем ПЭПА (1 кг)",
+          "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/1793/",
+          "package_or_size_as_named": [
+            {
+              "value": "10",
+              "unit": "кг",
+              "as_in_title": "10 кг"
+            },
+            {
+              "value": "1",
+              "unit": "кг",
+              "as_in_title": "1 кг"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "epoxy-resins-110",
+      "name": "ЭД-20 — ТЭТА",
+      "category": "Эпоксидная смола",
+      "variants": [
+        {
+          "title": "Эпоксидная смола ЭД-20(100 г.) с отвердителем ТЭТА (10 г)",
+          "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/3121/",
+          "package_or_size_as_named": [
+            {
+              "value": "100",
+              "unit": "г",
+              "as_in_title": "100 г."
+            },
+            {
+              "value": "10",
+              "unit": "г",
+              "as_in_title": "10 г"
+            }
+          ]
+        },
+        {
+          "title": "Эпоксидная смола ЭД-20(500 гр) с отвердителем ТЭТА (50 гр)",
+          "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/smola-dlya-avto-i-tyuninga/1852/",
+          "package_or_size_as_named": [
+            {
+              "value": "500",
+              "unit": "г",
+              "as_in_title": "500 гр"
+            },
+            {
+              "value": "50",
+              "unit": "г",
+              "as_in_title": "50 гр"
+            }
+          ]
+        },
+        {
+          "title": "Эпоксидная смола ЭД-20(1 кг.) с отвердителем ТЭТА (100 гр)",
+          "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/smola-dlya-avto-i-tyuninga/741/",
+          "package_or_size_as_named": [
+            {
+              "value": "1",
+              "unit": "кг",
+              "as_in_title": "1 кг"
+            },
+            {
+              "value": "100",
+              "unit": "г",
+              "as_in_title": "100 гр"
+            }
+          ]
+        },
+        {
+          "title": "Эпоксидная смола ЭД-20(2,5 кг.) с отвердителем ТЭТА (250 гр)",
+          "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/smola-dlya-avto-i-tyuninga/1792/",
+          "package_or_size_as_named": [
+            {
+              "value": "2.5",
+              "unit": "кг",
+              "as_in_title": "2,5 кг"
+            },
+            {
+              "value": "250",
+              "unit": "г",
+              "as_in_title": "250 гр"
+            }
+          ]
+        },
+        {
+          "title": "Эпоксидная смола ЭД-20(5 кг.) с отвердителем ТЭТА (500 гр)",
+          "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/smola-dlya-avto-i-tyuninga/1796/",
+          "package_or_size_as_named": [
+            {
+              "value": "5",
+              "unit": "кг",
+              "as_in_title": "5 кг"
+            },
+            {
+              "value": "500",
+              "unit": "г",
+              "as_in_title": "500 гр"
+            }
+          ]
+        },
+        {
+          "title": "Эпоксидная смола ЭД-20(10 кг.) с отвердителем ТЭТА (1 кг)",
+          "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/smola-dlya-avto-i-tyuninga/652/",
+          "package_or_size_as_named": [
+            {
+              "value": "10",
+              "unit": "кг",
+              "as_in_title": "10 кг"
+            },
+            {
+              "value": "1",
+              "unit": "кг",
+              "as_in_title": "1 кг"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "epoxy-resins-111",
+      "name": "ЭД-20 — ЭТАЛ",
+      "category": "Эпоксидная смола",
+      "variants": [
+        {
+          "title": "Эпоксидная смола Эд-20(500 г) с отвердителем ЭТАЛ (250 г)",
+          "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/epoksidnaya-smola-s-otverditelem-etal-45m/1809/",
+          "package_or_size_as_named": [
+            {
+              "value": "500",
+              "unit": "г",
+              "as_in_title": "500 г"
+            },
+            {
+              "value": "250",
+              "unit": "г",
+              "as_in_title": "250 г"
+            }
+          ]
+        },
+        {
+          "title": "Эпоксидная смола Эд-20(1 кг) с отвердителем ЭТАЛ (500 г)",
+          "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/epoksidnaya-smola-s-otverditelem-etal-45m/1790/",
+          "package_or_size_as_named": [
+            {
+              "value": "1",
+              "unit": "кг",
+              "as_in_title": "1 кг"
+            },
+            {
+              "value": "500",
+              "unit": "г",
+              "as_in_title": "500 г"
+            }
+          ]
+        },
+        {
+          "title": "Эпоксидная смола Эд-20(2,5 кг) с отвердителем ЭТАЛ (1,25 кг)",
+          "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/epoksidnaya-smola-s-otverditelem-etal-45m/1784/",
+          "package_or_size_as_named": [
+            {
+              "value": "2.5",
+              "unit": "кг",
+              "as_in_title": "2,5 кг"
+            },
+            {
+              "value": "1.25",
+              "unit": "кг",
+              "as_in_title": "1,25 кг"
+            }
+          ]
+        },
+        {
+          "title": "Эпоксидная смола ЭД-20 (5 кг) + отвердитель ЭТАЛ (2,5 кг)",
+          "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/konstrukcionnaya/1791/",
+          "package_or_size_as_named": [
+            {
+              "value": "5",
+              "unit": "кг",
+              "as_in_title": "5 кг"
+            },
+            {
+              "value": "2.5",
+              "unit": "кг",
+              "as_in_title": "2,5 кг"
+            }
+          ]
+        },
+        {
+          "title": "Эпоксидная смола ЭД-20 (10 кг) + отвердитель ЭТАЛ (5 кг)",
+          "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/epoksidnaya-smola-s-otverditelem-etal-45m/586/",
+          "package_or_size_as_named": [
+            {
+              "value": "10",
+              "unit": "кг",
+              "as_in_title": "10 кг"
+            },
+            {
+              "value": "5",
+              "unit": "кг",
+              "as_in_title": "5 кг"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "epoxy-resins-112",
+      "name": "ЭД-20 — без отвердителя",
+      "category": "Эпоксидная смола",
+      "variants": [
+        {
+          "title": "Эпоксидная смола ЭД-20 (500 гр)",
+          "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/epoksidnaya-smola-ed-20/1854/",
+          "package_or_size_as_named": [
+            {
+              "value": "500",
+              "unit": "г",
+              "as_in_title": "500 гр"
+            }
+          ]
+        },
+        {
+          "title": "Эпоксидная смола ЭД-20 (1 кг)",
+          "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/bez-otverditelya/702/",
+          "package_or_size_as_named": [
+            {
+              "value": "1",
+              "unit": "кг",
+              "as_in_title": "1 кг"
+            }
+          ]
+        },
+        {
+          "title": "Эпоксидная смола ЭД-20 (2,5 кг)",
+          "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/epoksidnaya-smola-ed-20/1813/",
+          "package_or_size_as_named": [
+            {
+              "value": "2.5",
+              "unit": "кг",
+              "as_in_title": "2,5 кг"
+            }
+          ]
+        },
+        {
+          "title": "Эпоксидная смола ЭД-20 (5 кг)",
+          "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/epoksidnaya-smola-ed-20/805/",
+          "package_or_size_as_named": [
+            {
+              "value": "5",
+              "unit": "кг",
+              "as_in_title": "5 кг"
+            }
+          ]
+        },
+        {
+          "title": "Эпоксидная смола ЭД-20 (10 кг)",
+          "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/epoksidnaya-smola-ed-20/782/",
+          "package_or_size_as_named": [
+            {
+              "value": "10",
+              "unit": "кг",
+              "as_in_title": "10 кг"
+            }
+          ]
+        },
+        {
+          "title": "Эпоксидная смола ЭД-20 (50 кг)",
+          "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/epoksidnaya-smola-ed-20/3137/",
+          "package_or_size_as_named": [
+            {
+              "value": "50",
+              "unit": "кг",
+              "as_in_title": "50 кг"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "products": [
+    {
+      "title": "Прозрачная эпоксидная смола Gold Glass Plus 5.4 кг до 6 см",
+      "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/smola-dlya-zalivki-stoleshnic/557/",
+      "category": "Эпоксидная смола",
+      "category_path": [
+        "Эпоксидная смола",
+        "Смола с отвердителем"
+      ],
+      "description": "Прозрачная эпоксидная смола Gold Glass Plus для объёмных заливок. Условия заливки определяет инструкция.",
+      "package_or_size_as_named": [
+        {
+          "value": "5.4",
+          "unit": "кг",
+          "as_in_title": "5.4 кг"
+        }
+      ],
+      "dimensions_or_grade_as_named": [
+        "6 см"
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/73f/s04b0m368zgpw6ic0m3dzwow7ffdj88w.webp",
+      "sku_as_listed": "ggp 5,4",
+      "model_as_named": "Gold Glass Plus",
+      "source_description_excerpt": "Двухкомпонентная смола для столешниц, декоративных «рек» и отливок в формах.",
+      "family_id": "epoxy-resins-099",
+      "family_name": "Gold Glass Plus"
+    },
+    {
+      "title": "Эпоксидная смола ЭД-20 (10 кг) + отвердитель ЭТАЛ (5 кг)",
+      "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/epoksidnaya-smola-s-otverditelem-etal-45m/586/",
+      "category": "Эпоксидная смола",
+      "category_path": [
+        "Эпоксидная смола",
+        "Смола с отвердителем"
+      ],
+      "description": "Эпоксидная смола ЭД-20 для конструкционных и ремонтных задач. Комплектность определяется названием; режим работы — документацией.",
+      "package_or_size_as_named": [
+        {
+          "value": "10",
+          "unit": "кг",
+          "as_in_title": "10 кг"
+        },
+        {
+          "value": "5",
+          "unit": "кг",
+          "as_in_title": "5 кг"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/9e5/9e531a8919e456ede9b8eb2debf6ed72.png",
+      "sku_as_listed": "ЭД-20(10)+ЭТАЛ",
+      "family_id": "epoxy-resins-111",
+      "family_name": "ЭД-20 — ЭТАЛ"
+    },
+    {
+      "title": "Эпоксидная смола YD-128 (10 кг) + отвердитель ЭТАЛ45 (5 кг)",
+      "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/epoksidnaya-smola-yd-128-s-otverditelem/600/",
+      "category": "Эпоксидная смола",
+      "category_path": [
+        "Эпоксидная смола",
+        "Смола с отвердителем"
+      ],
+      "description": "Эпоксидная смола YD-128. Марку отвердителя и количество компонентов проверяйте в выбранном комплекте.",
+      "package_or_size_as_named": [
+        {
+          "value": "10",
+          "unit": "кг",
+          "as_in_title": "10 кг"
+        },
+        {
+          "value": "5",
+          "unit": "кг",
+          "as_in_title": "5 кг"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/e86/e867f673a3cde6e215ff2c14338f5aa8.png",
+      "sku_as_listed": "YD-128(10)+этал",
+      "source_description_excerpt": "Подходит для работы со стеклопластиком, стеклотканью и различными композитными материалами.",
+      "family_id": "epoxy-resins-107",
+      "family_name": "YD-128 — ЭТАЛ-45"
+    },
+    {
+      "title": "Эпоксидная смола YD-128 (500 гр) с отвердителем ТЭТА (50 гр)",
+      "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/epoksidnaya-smola-yd-128-s-otverditelem/614/",
+      "category": "Эпоксидная смола",
+      "category_path": [
+        "Эпоксидная смола",
+        "Смола с отвердителем"
+      ],
+      "description": "Эпоксидная смола YD-128. Марку отвердителя и количество компонентов проверяйте в выбранном комплекте.",
+      "package_or_size_as_named": [
+        {
+          "value": "500",
+          "unit": "г",
+          "as_in_title": "500 гр"
+        },
+        {
+          "value": "50",
+          "unit": "г",
+          "as_in_title": "50 гр"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/a4a/a4a84e340deb2b34523fe417af98a72a.png",
+      "sku_as_listed": "YD-128(500)+тэта",
+      "source_description_excerpt": "Благодаря более жидкой консистенции смола легче пропитывает стеклоткань, стекломат и другие армирующие материалы, быстрее распределяется по поверхности и удобнее в работе.",
+      "family_id": "epoxy-resins-106",
+      "family_name": "YD-128 — ТЭТА"
+    },
+    {
+      "title": "Эпоксидная смола ЭД-20(2,5 кг.) с отвердителем ПЭПА (250 гр)",
+      "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/615/",
+      "category": "Эпоксидная смола",
+      "category_path": [
+        "Эпоксидная смола",
+        "Конструкционная эпоксидная смола"
+      ],
+      "description": "Эпоксидная смола ЭД-20 для конструкционных и ремонтных задач. Комплектность определяется названием; режим работы — документацией.",
+      "package_or_size_as_named": [
+        {
+          "value": "2.5",
+          "unit": "кг",
+          "as_in_title": "2,5 кг"
+        },
+        {
+          "value": "250",
+          "unit": "г",
+          "as_in_title": "250 гр"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/595/595c2779fb2bf55663a05a695a2809e3.png",
+      "sku_as_listed": "эд-20 (2,5кг) + пэпа",
+      "source_description_excerpt": "Свойства смолы зависят от выбранного отвердителя:",
+      "family_id": "epoxy-resins-109",
+      "family_name": "ЭД-20 — ПЭПА"
+    },
+    {
+      "title": "Эпоксидная смола Poly Glass 135 гр. прозрачная",
+      "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/yuvelirnaya-epoksidnaya-smola/629/",
+      "category": "Эпоксидная смола",
+      "category_path": [
+        "Эпоксидная смола",
+        "Смола с отвердителем"
+      ],
+      "description": "Прозрачная эпоксидная смола Poly Glass для небольших изделий и украшений.",
+      "package_or_size_as_named": [
+        {
+          "value": "135",
+          "unit": "г",
+          "as_in_title": "135 гр."
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/160/hn7l6gj5u35mmh6c9y0daacg9l6b7mky.jpg",
+      "sku_as_listed": "PG135",
+      "model_as_named": "Poly Glass",
+      "source_description_excerpt": "Poly Glass — двухкомпонентная прозрачная эпоксидная смола для бижутерии, сувениров и декоративных заливок.",
+      "family_id": "epoxy-resins-104",
+      "family_name": "Poly Glass"
+    },
+    {
+      "title": "Эпоксидная смола прозрачная для заливок Gold Glass 1,35 кг",
+      "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/smola-dlya-zalivki-stoleshnic/630/",
+      "category": "Эпоксидная смола",
+      "category_path": [
+        "Эпоксидная смола",
+        "Смола с отвердителем"
+      ],
+      "description": "Прозрачная эпоксидная смола Gold Glass для заливок. Gold Glass и Gold Glass Plus — разные линейки.",
+      "package_or_size_as_named": [
+        {
+          "value": "1.35",
+          "unit": "кг",
+          "as_in_title": "1,35 кг"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/adf/co62izesh4h8aqtt85mqdw1wa511yid2.png",
+      "sku_as_listed": "GG 1.35",
+      "model_as_named": "Gold Glass",
+      "source_description_excerpt": "Gold Glass — для прозрачных заливок и декоративных изделий",
+      "family_id": "epoxy-resins-098",
+      "family_name": "Gold Glass"
+    },
+    {
+      "title": "Эпоксидная смола для СЕРФБОРДОВ Slide Max 2.66 кг",
+      "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/epoksidnye-sostavy-dlya-serfbordov/632/",
+      "category": "Эпоксидная смола",
+      "category_path": [
+        "Эпоксидная смола",
+        "Смола для серфбордов"
+      ],
+      "description": "Эпоксидные системы для декоративных, объёмных или конструкционных задач. Тип смолы выбирают по назначению, допустимой глубине заливки и инструкции.",
+      "package_or_size_as_named": [
+        {
+          "value": "2.66",
+          "unit": "кг",
+          "as_in_title": "2.66 кг"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/9b5/9b5e07f24626a63fce19e2a55921bd04.jpg",
+      "source_description_excerpt": "Slide Max - модифицированная эпоксидная смола, незаменимая при изготовлении серфбордов, вейкбордов, скейтбордов и т.п."
+    },
+    {
+      "title": "Прозрачная эпоксидная смола для заливок Gold Glass 4 кг",
+      "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/smola-dlya-zalivki-stoleshnic/645/",
+      "category": "Эпоксидная смола",
+      "category_path": [
+        "Эпоксидная смола",
+        "Смола с отвердителем"
+      ],
+      "description": "Прозрачная эпоксидная смола Gold Glass для заливок. Gold Glass и Gold Glass Plus — разные линейки.",
+      "package_or_size_as_named": [
+        {
+          "value": "4",
+          "unit": "кг",
+          "as_in_title": "4 кг"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/f97/q9z6ris04oobfzifng613rs4ggvm4i60.png",
+      "sku_as_listed": "GG 4",
+      "model_as_named": "Gold Glass",
+      "source_description_excerpt": "Низкая вязкость — позволяет добиться гладкой и ровной поверхности без пузырей.",
+      "family_id": "epoxy-resins-098",
+      "family_name": "Gold Glass"
+    },
+    {
+      "title": "Эпоксидная смола ЭД-20(10 кг.) с отвердителем ТЭТА (1 кг)",
+      "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/smola-dlya-avto-i-tyuninga/652/",
+      "category": "Эпоксидная смола",
+      "category_path": [
+        "Эпоксидная смола",
+        "Смола с отвердителем"
+      ],
+      "description": "Эпоксидная смола ЭД-20 для конструкционных и ремонтных задач. Комплектность определяется названием; режим работы — документацией.",
+      "package_or_size_as_named": [
+        {
+          "value": "10",
+          "unit": "кг",
+          "as_in_title": "10 кг"
+        },
+        {
+          "value": "1",
+          "unit": "кг",
+          "as_in_title": "1 кг"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/4ea/a21y25kb5tx8i0z3de5311gr0jjmuvrm.jpg",
+      "sku_as_listed": "эд-20 (10кг) + тэта",
+      "source_description_excerpt": "В сочетании с отвердителем ТЭТА состав образует прочный и надежный полимер с хорошими эксплуатационными характеристиками.",
+      "family_id": "epoxy-resins-110",
+      "family_name": "ЭД-20 — ТЭТА"
+    },
+    {
+      "title": "Эпоксидная смола Poly Glass 580 гр. прозрачная",
+      "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/yuvelirnaya-epoksidnaya-smola/655/",
+      "category": "Эпоксидная смола",
+      "category_path": [
+        "Эпоксидная смола",
+        "Смола с отвердителем"
+      ],
+      "description": "Прозрачная эпоксидная смола Poly Glass для небольших изделий и украшений.",
+      "package_or_size_as_named": [
+        {
+          "value": "580",
+          "unit": "г",
+          "as_in_title": "580 гр."
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/6f1/oc176g35yt0tt848mwvsi91k4e0ugi09.jpg",
+      "sku_as_listed": "PG 580",
+      "model_as_named": "Poly Glass",
+      "source_description_excerpt": "Poly Glass — двухкомпонентная прозрачная эпоксидная смола для бижутерии, сувениров и декоративных заливок.",
+      "family_id": "epoxy-resins-104",
+      "family_name": "Poly Glass"
+    },
+    {
+      "title": "Набор эпоксидная смола Poly Glass 580 гр. № 1",
+      "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/yuvelirnaya-epoksidnaya-smola/671/",
+      "category": "Эпоксидная смола",
+      "category_path": [
+        "Эпоксидная смола",
+        "Литьевая эпоксидная смола"
+      ],
+      "description": "Прозрачная эпоксидная смола Poly Glass для небольших изделий и украшений.",
+      "package_or_size_as_named": [
+        {
+          "value": "580",
+          "unit": "г",
+          "as_in_title": "580 гр."
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/840/84084cd8d02d91a8c7ed30665f769d38.png",
+      "sku_as_listed": "NGP580 №1",
+      "model_as_named": "Poly Glass",
+      "source_description_excerpt": "Poly Glass Эпоксидная смола для прозрачной заливки, бижутерии."
+    },
+    {
+      "title": "Набор Эпоксидная смола Poly Glass 135 г № 1",
+      "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/yuvelirnaya-epoksidnaya-smola/695/",
+      "category": "Эпоксидная смола",
+      "category_path": [
+        "Эпоксидная смола",
+        "Литьевая эпоксидная смола"
+      ],
+      "description": "Прозрачная эпоксидная смола Poly Glass для небольших изделий и украшений.",
+      "package_or_size_as_named": [
+        {
+          "value": "135",
+          "unit": "г",
+          "as_in_title": "135 г"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/a5d/a5d5ba5dceff33f6bcf39424e3b7da23.png",
+      "sku_as_listed": "NPG135 №1",
+      "model_as_named": "Poly Glass",
+      "source_description_excerpt": "Poly Glass Эпоксидная смола для прозрачной заливки, бижутерии."
+    },
+    {
+      "title": "Эпоксидная смола ЭД-20 (1 кг)",
+      "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/bez-otverditelya/702/",
+      "category": "Эпоксидная смола",
+      "category_path": [
+        "Эпоксидная смола",
+        "Смола без отвердителя"
+      ],
+      "description": "Эпоксидная смола ЭД-20 для конструкционных и ремонтных задач. Комплектность определяется названием; режим работы — документацией.",
+      "package_or_size_as_named": [
+        {
+          "value": "1",
+          "unit": "кг",
+          "as_in_title": "1 кг"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/d31/d318bc7cf8dab626b3f92f8b0539009f.png",
+      "sku_as_listed": "эд-20(1)",
+      "model_as_named": "ЭД-20",
+      "source_description_excerpt": "Итоговые свойства изделия на основе эпоксидной смолы зависят от того, какими отвердителями, добавками они модифицируются",
+      "family_id": "epoxy-resins-112",
+      "family_name": "ЭД-20 — без отвердителя"
+    },
+    {
+      "title": "Эпоксидная смола для объемных заливок Gold Glass 30 кг",
+      "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/smola-dlya-zalivki-stoleshnic/703/",
+      "category": "Эпоксидная смола",
+      "category_path": [
+        "Эпоксидная смола",
+        "Смола с отвердителем"
+      ],
+      "description": "Прозрачная эпоксидная смола Gold Glass для заливок. Gold Glass и Gold Glass Plus — разные линейки.",
+      "package_or_size_as_named": [
+        {
+          "value": "30",
+          "unit": "кг",
+          "as_in_title": "30 кг"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/b08/2cz5bhga6fs044gd0a8q5jyvvshw3m5e.png",
+      "sku_as_listed": "GG 30",
+      "model_as_named": "Gold Glass",
+      "source_description_excerpt": "Низкая вязкость — позволяет добиться гладкой и ровной поверхности без пузырей.",
+      "family_id": "epoxy-resins-098",
+      "family_name": "Gold Glass"
+    },
+    {
+      "title": "Эпоксидная смола ЭД-20(1 кг.) с отвердителем ТЭТА (100 гр)",
+      "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/smola-dlya-avto-i-tyuninga/741/",
+      "category": "Эпоксидная смола",
+      "category_path": [
+        "Эпоксидная смола",
+        "Смола с отвердителем"
+      ],
+      "description": "Эпоксидная смола ЭД-20 для конструкционных и ремонтных задач. Комплектность определяется названием; режим работы — документацией.",
+      "package_or_size_as_named": [
+        {
+          "value": "1",
+          "unit": "кг",
+          "as_in_title": "1 кг"
+        },
+        {
+          "value": "100",
+          "unit": "г",
+          "as_in_title": "100 гр"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/b66/eu0hrn2i2eio23ouxs0al2hw5ml0adck.jpg",
+      "sku_as_listed": "эд-20 (1кг) + тэта",
+      "source_description_excerpt": "Свойства смолы зависят от выбранного отвердителя:",
+      "family_id": "epoxy-resins-110",
+      "family_name": "ЭД-20 — ТЭТА"
+    },
+    {
+      "title": "Набор для заливки из смолы Gold Glass 4 кг и красителей № 2",
+      "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/smola-dlya-zalivki-stoleshnic/756/",
+      "category": "Эпоксидная смола",
+      "category_path": [
+        "Эпоксидная смола",
+        "Эпоксидная смола для заливки"
+      ],
+      "description": "Прозрачная эпоксидная смола Gold Glass для заливок. Gold Glass и Gold Glass Plus — разные линейки.",
+      "package_or_size_as_named": [
+        {
+          "value": "4",
+          "unit": "кг",
+          "as_in_title": "4 кг"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/d1a/ejj72ju3gxgtkeph7j1ljztnrtb8nf23.webp",
+      "sku_as_listed": "NGG 4",
+      "model_as_named": "Gold Glass",
+      "source_description_excerpt": "Низкая вязкость — позволяет добиться гладкой и ровной поверхности без пузырей."
+    },
+    {
+      "title": "Прозрачная эпоксидная смола Gold Glass Plus 20 кг до 6 см",
+      "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/smola-dlya-zalivki-stoleshnic/776/",
+      "category": "Эпоксидная смола",
+      "category_path": [
+        "Эпоксидная смола",
+        "Смола с отвердителем"
+      ],
+      "description": "Прозрачная эпоксидная смола Gold Glass Plus для объёмных заливок. Условия заливки определяет инструкция.",
+      "package_or_size_as_named": [
+        {
+          "value": "20",
+          "unit": "кг",
+          "as_in_title": "20 кг"
+        }
+      ],
+      "dimensions_or_grade_as_named": [
+        "6 см"
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/6b6/03ywc9k9ps5a7y910pbqbgh38i4bc0d5.webp",
+      "sku_as_listed": "GGP 20",
+      "model_as_named": "Gold Glass Plus",
+      "source_description_excerpt": "Двухкомпонентная смола для столешниц, декоративных «рек» и отливок в формах.",
+      "family_id": "epoxy-resins-099",
+      "family_name": "Gold Glass Plus"
+    },
+    {
+      "title": "Эпоксидная смола ЭД-20 (10 кг)",
+      "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/epoksidnaya-smola-ed-20/782/",
+      "category": "Эпоксидная смола",
+      "category_path": [
+        "Эпоксидная смола",
+        "Смола без отвердителя"
+      ],
+      "description": "Эпоксидная смола ЭД-20 для конструкционных и ремонтных задач. Комплектность определяется названием; режим работы — документацией.",
+      "package_or_size_as_named": [
+        {
+          "value": "10",
+          "unit": "кг",
+          "as_in_title": "10 кг"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/d8b/d8b818b5ee97e6765ddfae2b84f8bef5.png",
+      "sku_as_listed": "эд-20 (10)",
+      "model_as_named": "ЭД-20",
+      "source_description_excerpt": "Итоговые свойства изделия на основе эпоксидной смолы зависят от того, какими отвердителями, добавками они модифицируются",
+      "family_id": "epoxy-resins-112",
+      "family_name": "ЭД-20 — без отвердителя"
+    },
+    {
+      "title": "Эпоксидная смола ЭД-20 (5 кг)",
+      "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/epoksidnaya-smola-ed-20/805/",
+      "category": "Эпоксидная смола",
+      "category_path": [
+        "Эпоксидная смола",
+        "Смола без отвердителя"
+      ],
+      "description": "Эпоксидная смола ЭД-20 для конструкционных и ремонтных задач. Комплектность определяется названием; режим работы — документацией.",
+      "package_or_size_as_named": [
+        {
+          "value": "5",
+          "unit": "кг",
+          "as_in_title": "5 кг"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/7bd/7bd1a5ca35d4f1a29fad98a88a86bf69.png",
+      "model_as_named": "ЭД-20",
+      "source_description_excerpt": "Итоговые свойства изделия на основе эпоксидной смолы зависят от того, какими отвердителями, добавками они модифицируются",
+      "family_id": "epoxy-resins-112",
+      "family_name": "ЭД-20 — без отвердителя"
+    },
+    {
+      "title": "Эпоксидная смола YD-128 (500 г.) с отвердителем ЭТАЛ-45 (250 г.)",
+      "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/epoksidnaya-smola-yd-128-s-otverditelem/819/",
+      "category": "Эпоксидная смола",
+      "category_path": [
+        "Эпоксидная смола",
+        "Смола с отвердителем"
+      ],
+      "description": "Эпоксидная смола YD-128. Марку отвердителя и количество компонентов проверяйте в выбранном комплекте.",
+      "package_or_size_as_named": [
+        {
+          "value": "500",
+          "unit": "г",
+          "as_in_title": "500 г."
+        },
+        {
+          "value": "250",
+          "unit": "г",
+          "as_in_title": "250 г."
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/82c/82c8f9e474ad9d9ceb884be27d45ef2b.png",
+      "sku_as_listed": "yd-128(500)+этал",
+      "source_description_excerpt": "Подходит для работы со стеклопластиком, стеклотканью и различными композитными материалами.",
+      "family_id": "epoxy-resins-107",
+      "family_name": "YD-128 — ЭТАЛ-45"
+    },
+    {
+      "title": "Набор для заливки из смолы Gold Glass 13,5 кг и красителей № 3",
+      "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/smola-dlya-zalivki-stoleshnic/833/",
+      "category": "Эпоксидная смола",
+      "category_path": [
+        "Эпоксидная смола",
+        "Эпоксидная смола для заливки"
+      ],
+      "description": "Прозрачная эпоксидная смола Gold Glass для заливок. Gold Glass и Gold Glass Plus — разные линейки.",
+      "package_or_size_as_named": [
+        {
+          "value": "13.5",
+          "unit": "кг",
+          "as_in_title": "13,5 кг"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/86e/hjz2386ns2q638zy4w59ydgnknmlcf3w.webp",
+      "sku_as_listed": "NGG 13,5",
+      "model_as_named": "Gold Glass",
+      "source_description_excerpt": "Низкая вязкость — позволяет добиться гладкой и ровной поверхности без пузырей."
+    },
+    {
+      "title": "Эпоксидная смола YD-128 (3 кг) + отвердитель ПЭПА 300 гр",
+      "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/epoksidnaya-smola-yd-128-s-otverditelem/959/",
+      "category": "Эпоксидная смола",
+      "category_path": [
+        "Эпоксидная смола",
+        "Смола с отвердителем"
+      ],
+      "description": "Эпоксидная смола YD-128. Марку отвердителя и количество компонентов проверяйте в выбранном комплекте.",
+      "package_or_size_as_named": [
+        {
+          "value": "3",
+          "unit": "кг",
+          "as_in_title": "3 кг"
+        },
+        {
+          "value": "300",
+          "unit": "г",
+          "as_in_title": "300 гр"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/2ae/2aed3edb40cfad2a2063d790edd63b98.png",
+      "sku_as_listed": "YD-128(3)+пэпа",
+      "source_description_excerpt": "Благодаря более жидкой консистенции смола легче пропитывает стеклоткань, стекломат и другие армирующие материалы, быстрее распределяется по поверхности и удобнее в работе.",
+      "family_id": "epoxy-resins-105",
+      "family_name": "YD-128 — ПЭПА"
+    },
+    {
+      "title": "Эпоксидная смола YD-128 (5 кг) + отвердитель ПЭПА 500 гр",
+      "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/epoksidnaya-smola-yd-128-s-otverditelem/989/",
+      "category": "Эпоксидная смола",
+      "category_path": [
+        "Эпоксидная смола",
+        "Смола с отвердителем"
+      ],
+      "description": "Эпоксидная смола YD-128. Марку отвердителя и количество компонентов проверяйте в выбранном комплекте.",
+      "package_or_size_as_named": [
+        {
+          "value": "5",
+          "unit": "кг",
+          "as_in_title": "5 кг"
+        },
+        {
+          "value": "500",
+          "unit": "г",
+          "as_in_title": "500 гр"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/eb4/eb49b86044da28ea0763afa3340c0d32.png",
+      "sku_as_listed": "YD-128(5)+пэпа",
+      "source_description_excerpt": "Благодаря более жидкой консистенции смола легче пропитывает стеклоткань, стекломат и другие армирующие материалы, быстрее распределяется по поверхности и удобнее в работе.",
+      "family_id": "epoxy-resins-105",
+      "family_name": "YD-128 — ПЭПА"
+    },
+    {
+      "title": "Прозрачная смола для заливки столешниц Magestic 1,25 кг",
+      "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/1041/",
+      "category": "Эпоксидная смола",
+      "category_path": [
+        "Эпоксидная смола",
+        "Смола с отвердителем"
+      ],
+      "description": "Прозрачная эпоксидная смола Magestic для заливки столешниц.",
+      "package_or_size_as_named": [
+        {
+          "value": "1.25",
+          "unit": "кг",
+          "as_in_title": "1,25 кг"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/bf7/bf7effce0439ebe0af943ef211848c40.png",
+      "sku_as_listed": "M 1.25",
+      "model_as_named": "Magestic",
+      "source_description_excerpt": "Прозрачная двухкомпонентная эпоксидная смола для столешниц, декоративных заливок и отливок в формах.",
+      "family_id": "epoxy-resins-103",
+      "family_name": "Magestic"
+    },
+    {
+      "title": "Прозрачная эпоксидная смола Dream Optic 150 гр. модифицированная",
+      "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/yuvelirnaya-epoksidnaya-smola/1047/",
+      "category": "Эпоксидная смола",
+      "category_path": [
+        "Эпоксидная смола",
+        "Смола с отвердителем"
+      ],
+      "description": "Модифицированная прозрачная смола Dream Optic для декоративных отливок.",
+      "package_or_size_as_named": [
+        {
+          "value": "150",
+          "unit": "г",
+          "as_in_title": "150 гр."
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/2ab/2abb012a48a58fa645d524379836c227.png",
+      "sku_as_listed": "DO150",
+      "model_as_named": "Dream Optic",
+      "source_description_excerpt": "Dream Optic — двухкомпонентная прозрачная эпоксидная смола для мелкой бижутерии и декоративных изделий.",
+      "family_id": "epoxy-resins-095",
+      "family_name": "Dream Optic"
+    },
+    {
+      "title": "Прозрачная эпоксидная смола Dream Optic 750 гр. модифицированная",
+      "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/yuvelirnaya-epoksidnaya-smola/1048/",
+      "category": "Эпоксидная смола",
+      "category_path": [
+        "Эпоксидная смола",
+        "Смола с отвердителем"
+      ],
+      "description": "Модифицированная прозрачная смола Dream Optic для декоративных отливок.",
+      "package_or_size_as_named": [
+        {
+          "value": "750",
+          "unit": "г",
+          "as_in_title": "750 гр."
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/535/535e34899abf43044962874c2916900b.png",
+      "sku_as_listed": "DO750",
+      "model_as_named": "Dream Optic",
+      "source_description_excerpt": "Dream Optic — двухкомпонентная прозрачная эпоксидная смола для мелкой бижутерии и декоративных изделий.",
+      "family_id": "epoxy-resins-095",
+      "family_name": "Dream Optic"
+    },
+    {
+      "title": "Набор смола Dream Optic 150 г + 2 красителя",
+      "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/1079/",
+      "category": "Эпоксидная смола",
+      "category_path": [
+        "Эпоксидная смола",
+        "Литьевая эпоксидная смола"
+      ],
+      "description": "Модифицированная прозрачная смола Dream Optic для декоративных отливок.",
+      "package_or_size_as_named": [
+        {
+          "value": "150",
+          "unit": "г",
+          "as_in_title": "150 г"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/e26/e26c9d0cfcd8fd0e7e54486ac5194eec.png",
+      "sku_as_listed": "NDO150",
+      "model_as_named": "Dream Optic",
+      "source_description_excerpt": "Dream Optic прозрачная эпоксидная смола для бижутерии."
+    },
+    {
+      "title": "Набор прозрачной эпоксидной смолы Magestic 1,25 кг с красителями и разделителем",
+      "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/smola-dlya-zalivki-stoleshnic/1121/",
+      "category": "Эпоксидная смола",
+      "category_path": [
+        "Эпоксидная смола",
+        "Литьевая эпоксидная смола"
+      ],
+      "description": "Прозрачная эпоксидная смола Magestic для заливки столешниц.",
+      "package_or_size_as_named": [
+        {
+          "value": "1.25",
+          "unit": "кг",
+          "as_in_title": "1,25 кг"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/d11/d1104ec0434b5c18e9593774a2d088f8.png",
+      "sku_as_listed": "NM 1,25",
+      "model_as_named": "Magestic",
+      "source_description_excerpt": "Прозрачная двухкомпонентная эпоксидная смола для столешниц, декоративных заливок и отливок в формах."
+    },
+    {
+      "title": "Набор прозрачной эпоксидной смолы Magestic 3,75 кг с красителями 10 шт",
+      "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/smola-dlya-zalivki-stoleshnic/1122/",
+      "category": "Эпоксидная смола",
+      "category_path": [
+        "Эпоксидная смола",
+        "Литьевая эпоксидная смола"
+      ],
+      "description": "Прозрачная эпоксидная смола Magestic для заливки столешниц.",
+      "package_or_size_as_named": [
+        {
+          "value": "3.75",
+          "unit": "кг",
+          "as_in_title": "3,75 кг"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/81c/81c84eeeda50573e07b6728c751f7721.png",
+      "sku_as_listed": "NM 3,75",
+      "model_as_named": "Magestic",
+      "source_description_excerpt": "Прозрачная двухкомпонентная эпоксидная смола для столешниц, декоративных заливок и отливок в формах."
+    },
+    {
+      "title": "Набор эпоксидная смола Poly Glass 580 гр. № 3",
+      "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/yuvelirnaya-epoksidnaya-smola/1210/",
+      "category": "Эпоксидная смола",
+      "category_path": [
+        "Эпоксидная смола",
+        "Литьевая эпоксидная смола"
+      ],
+      "description": "Прозрачная эпоксидная смола Poly Glass для небольших изделий и украшений.",
+      "package_or_size_as_named": [
+        {
+          "value": "580",
+          "unit": "г",
+          "as_in_title": "580 гр."
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/1eb/1eb055ceb8cc989d8ac55185c2b419f2.jpg",
+      "sku_as_listed": "NGP580 №3",
+      "model_as_named": "Poly Glass",
+      "source_description_excerpt": "Poly Glass Эпоксидная смола для прозрачной заливки, бижутерии."
+    },
+    {
+      "title": "Эпоксидная смола YD-128 (5 кг) + отвердитель ТЭТА 500 гр",
+      "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/epoksidnaya-smola-yd-128-s-otverditelem/1773/",
+      "category": "Эпоксидная смола",
+      "category_path": [
+        "Эпоксидная смола",
+        "Смола с отвердителем"
+      ],
+      "description": "Эпоксидная смола YD-128. Марку отвердителя и количество компонентов проверяйте в выбранном комплекте.",
+      "package_or_size_as_named": [
+        {
+          "value": "5",
+          "unit": "кг",
+          "as_in_title": "5 кг"
+        },
+        {
+          "value": "500",
+          "unit": "г",
+          "as_in_title": "500 гр"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/f1b/f1ba8d01e15a3a9602ac2210e0d58d9b.png",
+      "sku_as_listed": "YD-128(5)+тэта",
+      "source_description_excerpt": "Благодаря более жидкой консистенции смола легче пропитывает стеклоткань, стекломат и другие армирующие материалы, быстрее распределяется по поверхности и удобнее в работе.",
+      "family_id": "epoxy-resins-106",
+      "family_name": "YD-128 — ТЭТА"
+    },
+    {
+      "title": "Эпоксидная смола YD-128 (1 кг) с отвердителем ТЭТА (100 гр)",
+      "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/epoksidnaya-smola-yd-128-s-otverditelem/1775/",
+      "category": "Эпоксидная смола",
+      "category_path": [
+        "Эпоксидная смола",
+        "Смола с отвердителем"
+      ],
+      "description": "Эпоксидная смола YD-128. Марку отвердителя и количество компонентов проверяйте в выбранном комплекте.",
+      "package_or_size_as_named": [
+        {
+          "value": "1",
+          "unit": "кг",
+          "as_in_title": "1 кг"
+        },
+        {
+          "value": "100",
+          "unit": "г",
+          "as_in_title": "100 гр"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/28b/28bb235515ee2bf0cd9eff39299b7709.png",
+      "sku_as_listed": "YD-128(1)+тэта",
+      "source_description_excerpt": "Благодаря более жидкой консистенции смола легче пропитывает стеклоткань, стекломат и другие армирующие материалы, быстрее распределяется по поверхности и удобнее в работе.",
+      "family_id": "epoxy-resins-106",
+      "family_name": "YD-128 — ТЭТА"
+    },
+    {
+      "title": "Эпоксидная смола YD-128 (500 гр) + отвердитель ПЭПА 50 гр",
+      "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/epoksidnaya-smola-yd-128-s-otverditelem/1776/",
+      "category": "Эпоксидная смола",
+      "category_path": [
+        "Эпоксидная смола",
+        "Смола с отвердителем"
+      ],
+      "description": "Эпоксидная смола YD-128. Марку отвердителя и количество компонентов проверяйте в выбранном комплекте.",
+      "package_or_size_as_named": [
+        {
+          "value": "500",
+          "unit": "г",
+          "as_in_title": "500 гр"
+        },
+        {
+          "value": "50",
+          "unit": "г",
+          "as_in_title": "50 гр"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/402/402a546cfec12de4c1312a156512c333.png",
+      "sku_as_listed": "YD-128(500)+пэпа",
+      "source_description_excerpt": "Благодаря более жидкой консистенции смола легче пропитывает стеклоткань, стекломат и другие армирующие материалы, быстрее распределяется по поверхности и удобнее в работе.",
+      "family_id": "epoxy-resins-105",
+      "family_name": "YD-128 — ПЭПА"
+    },
+    {
+      "title": "Набор для заливки из смолы Gold Glass 1,35 кг и красителей № 1",
+      "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/1777/",
+      "category": "Эпоксидная смола",
+      "category_path": [
+        "Эпоксидная смола",
+        "Эпоксидная смола для заливки"
+      ],
+      "description": "Прозрачная эпоксидная смола Gold Glass для заливок. Gold Glass и Gold Glass Plus — разные линейки.",
+      "package_or_size_as_named": [
+        {
+          "value": "1.35",
+          "unit": "кг",
+          "as_in_title": "1,35 кг"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/54a/qw0gdm0mvjp211ek0go35yx2sidgc3mq.webp",
+      "sku_as_listed": "NGG 1.35",
+      "model_as_named": "Gold Glass",
+      "source_description_excerpt": "Этот материал используют для создания цветных пано, мозаик и диорам."
+    },
+    {
+      "title": "Эпоксидная смола YD-128 (3 кг) + отвердитель ЭТАЛ45 (1,5 кг)",
+      "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/epoksidnaya-smola-yd-128-s-otverditelem/1778/",
+      "category": "Эпоксидная смола",
+      "category_path": [
+        "Эпоксидная смола",
+        "Смола с отвердителем"
+      ],
+      "description": "Эпоксидная смола YD-128. Марку отвердителя и количество компонентов проверяйте в выбранном комплекте.",
+      "package_or_size_as_named": [
+        {
+          "value": "3",
+          "unit": "кг",
+          "as_in_title": "3 кг"
+        },
+        {
+          "value": "1.5",
+          "unit": "кг",
+          "as_in_title": "1,5 кг"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/4b8/4b870bcb4412020d57d370029764c539.png",
+      "sku_as_listed": "yd-128(3)+этал",
+      "source_description_excerpt": "Подходит для работы со стеклопластиком, стеклотканью и различными композитными материалами.",
+      "family_id": "epoxy-resins-107",
+      "family_name": "YD-128 — ЭТАЛ-45"
+    },
+    {
+      "title": "Эпоксидная смола YD-128 (1 кг) + отвердитель ЭТАЛ45 (500 гр)",
+      "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/epoksidnaya-smola-yd-128-s-otverditelem/1779/",
+      "category": "Эпоксидная смола",
+      "category_path": [
+        "Эпоксидная смола",
+        "Смола с отвердителем"
+      ],
+      "description": "Эпоксидная смола YD-128. Марку отвердителя и количество компонентов проверяйте в выбранном комплекте.",
+      "package_or_size_as_named": [
+        {
+          "value": "1",
+          "unit": "кг",
+          "as_in_title": "1 кг"
+        },
+        {
+          "value": "500",
+          "unit": "г",
+          "as_in_title": "500 гр"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/451/4516c105d947c62da653e1e69b70be06.png",
+      "sku_as_listed": "YD-128(1)+этал",
+      "source_description_excerpt": "Подходит для работы со стеклопластиком, стеклотканью и различными композитными материалами.",
+      "family_id": "epoxy-resins-107",
+      "family_name": "YD-128 — ЭТАЛ-45"
+    },
+    {
+      "title": "Эпоксидная смола YD-128 (1 кг) + отвердитель ПЭПА 100 гр",
+      "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/epoksidnaya-smola-yd-128-s-otverditelem/1780/",
+      "category": "Эпоксидная смола",
+      "category_path": [
+        "Эпоксидная смола",
+        "Смола с отвердителем"
+      ],
+      "description": "Эпоксидная смола YD-128. Марку отвердителя и количество компонентов проверяйте в выбранном комплекте.",
+      "package_or_size_as_named": [
+        {
+          "value": "1",
+          "unit": "кг",
+          "as_in_title": "1 кг"
+        },
+        {
+          "value": "100",
+          "unit": "г",
+          "as_in_title": "100 гр"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/39a/39ad6701ab96df46588929aca21c2e70.png",
+      "sku_as_listed": "YD-128(1)+пэпа",
+      "source_description_excerpt": "Благодаря более жидкой консистенции смола легче пропитывает стеклоткань, стекломат и другие армирующие материалы, быстрее распределяется по поверхности и удобнее в работе.",
+      "family_id": "epoxy-resins-105",
+      "family_name": "YD-128 — ПЭПА"
+    },
+    {
+      "title": "Эпоксидная смола YD-128 (10 кг.) с отвердителем ТЭТА (1 кг.)",
+      "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/epoksidnaya-smola-yd-128-s-otverditelem/1781/",
+      "category": "Эпоксидная смола",
+      "category_path": [
+        "Эпоксидная смола",
+        "Смола с отвердителем"
+      ],
+      "description": "Эпоксидная смола YD-128. Марку отвердителя и количество компонентов проверяйте в выбранном комплекте.",
+      "package_or_size_as_named": [
+        {
+          "value": "10",
+          "unit": "кг",
+          "as_in_title": "10 кг"
+        },
+        {
+          "value": "1",
+          "unit": "кг",
+          "as_in_title": "1 кг"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/f29/f296e2c516c729b2dc0e85ad3b19b584.png",
+      "sku_as_listed": "YD-128(10)+тэта",
+      "source_description_excerpt": "Благодаря более жидкой консистенции смола легче пропитывает стеклоткань, стекломат и другие армирующие материалы, быстрее распределяется по поверхности и удобнее в работе.",
+      "family_id": "epoxy-resins-106",
+      "family_name": "YD-128 — ТЭТА"
+    },
+    {
+      "title": "Эпоксидная смола YD-128 (5 кг) + отвердитель ЭТАЛ45 (2,5 кг)",
+      "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/epoksidnaya-smola-yd-128-s-otverditelem/1782/",
+      "category": "Эпоксидная смола",
+      "category_path": [
+        "Эпоксидная смола",
+        "Смола с отвердителем"
+      ],
+      "description": "Эпоксидная смола YD-128. Марку отвердителя и количество компонентов проверяйте в выбранном комплекте.",
+      "package_or_size_as_named": [
+        {
+          "value": "5",
+          "unit": "кг",
+          "as_in_title": "5 кг"
+        },
+        {
+          "value": "2.5",
+          "unit": "кг",
+          "as_in_title": "2,5 кг"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/c41/c4105930f91319e1595c258241bb545b.png",
+      "sku_as_listed": "yd-128(5)+этал",
+      "source_description_excerpt": "Подходит для работы со стеклопластиком, стеклотканью и различными композитными материалами.",
+      "family_id": "epoxy-resins-107",
+      "family_name": "YD-128 — ЭТАЛ-45"
+    },
+    {
+      "title": "Эпоксидная смола Эд-20(2,5 кг) с отвердителем ЭТАЛ (1,25 кг)",
+      "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/epoksidnaya-smola-s-otverditelem-etal-45m/1784/",
+      "category": "Эпоксидная смола",
+      "category_path": [
+        "Эпоксидная смола",
+        "Смола с отвердителем"
+      ],
+      "description": "Эпоксидная смола ЭД-20 для конструкционных и ремонтных задач. Комплектность определяется названием; режим работы — документацией.",
+      "package_or_size_as_named": [
+        {
+          "value": "2.5",
+          "unit": "кг",
+          "as_in_title": "2,5 кг"
+        },
+        {
+          "value": "1.25",
+          "unit": "кг",
+          "as_in_title": "1,25 кг"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/57d/57de3a251d0c6b718399d8906ec1307b.png",
+      "sku_as_listed": "эд-20 (2,5)+этал",
+      "family_id": "epoxy-resins-111",
+      "family_name": "ЭД-20 — ЭТАЛ"
+    },
+    {
+      "title": "Эпоксидная смола Эд-20(1 кг) с отвердителем ПЭПА (100 гр)",
+      "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/smola-dlya-avto-i-tyuninga/1785/",
+      "category": "Эпоксидная смола",
+      "category_path": [
+        "Эпоксидная смола",
+        "Смола с отвердителем"
+      ],
+      "description": "Эпоксидная смола ЭД-20 для конструкционных и ремонтных задач. Комплектность определяется названием; режим работы — документацией.",
+      "package_or_size_as_named": [
+        {
+          "value": "1",
+          "unit": "кг",
+          "as_in_title": "1 кг"
+        },
+        {
+          "value": "100",
+          "unit": "г",
+          "as_in_title": "100 гр"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/a9f/a9f472c01de5c027ed002b013b112d9b.png",
+      "sku_as_listed": "эд-20 (1кг) + пэпа",
+      "source_description_excerpt": "Подходит как для профессионального, так и для бытового применения.",
+      "family_id": "epoxy-resins-109",
+      "family_name": "ЭД-20 — ПЭПА"
+    },
+    {
+      "title": "Эпоксидная смола Эд-20(1 кг) с отвердителем ЭТАЛ (500 г)",
+      "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/epoksidnaya-smola-s-otverditelem-etal-45m/1790/",
+      "category": "Эпоксидная смола",
+      "category_path": [
+        "Эпоксидная смола",
+        "Смола с отвердителем"
+      ],
+      "description": "Эпоксидная смола ЭД-20 для конструкционных и ремонтных задач. Комплектность определяется названием; режим работы — документацией.",
+      "package_or_size_as_named": [
+        {
+          "value": "1",
+          "unit": "кг",
+          "as_in_title": "1 кг"
+        },
+        {
+          "value": "500",
+          "unit": "г",
+          "as_in_title": "500 г"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/a9a/a9ae9d8a782d174070209550b7437f40.png",
+      "sku_as_listed": "эд-20 (1) + этал",
+      "family_id": "epoxy-resins-111",
+      "family_name": "ЭД-20 — ЭТАЛ"
+    },
+    {
+      "title": "Эпоксидная смола ЭД-20 (5 кг) + отвердитель ЭТАЛ (2,5 кг)",
+      "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/konstrukcionnaya/1791/",
+      "category": "Эпоксидная смола",
+      "category_path": [
+        "Эпоксидная смола",
+        "Смола с отвердителем"
+      ],
+      "description": "Эпоксидная смола ЭД-20 для конструкционных и ремонтных задач. Комплектность определяется названием; режим работы — документацией.",
+      "package_or_size_as_named": [
+        {
+          "value": "5",
+          "unit": "кг",
+          "as_in_title": "5 кг"
+        },
+        {
+          "value": "2.5",
+          "unit": "кг",
+          "as_in_title": "2,5 кг"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/1c2/1c2a2d5e0315868944d9dfaae7363aa1.png",
+      "sku_as_listed": "эд-20 (5)+этал",
+      "family_id": "epoxy-resins-111",
+      "family_name": "ЭД-20 — ЭТАЛ"
+    },
+    {
+      "title": "Эпоксидная смола ЭД-20(2,5 кг.) с отвердителем ТЭТА (250 гр)",
+      "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/smola-dlya-avto-i-tyuninga/1792/",
+      "category": "Эпоксидная смола",
+      "category_path": [
+        "Эпоксидная смола",
+        "Смола с отвердителем"
+      ],
+      "description": "Эпоксидная смола ЭД-20 для конструкционных и ремонтных задач. Комплектность определяется названием; режим работы — документацией.",
+      "package_or_size_as_named": [
+        {
+          "value": "2.5",
+          "unit": "кг",
+          "as_in_title": "2,5 кг"
+        },
+        {
+          "value": "250",
+          "unit": "г",
+          "as_in_title": "250 гр"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/2cb/bvnf0go45f9s5jxssuehuwxerzmvk9bb.jpg",
+      "sku_as_listed": "эд-20 (2,5кг) + тэта",
+      "source_description_excerpt": "Свойства смолы зависят от выбранного отвердителя:",
+      "family_id": "epoxy-resins-110",
+      "family_name": "ЭД-20 — ТЭТА"
+    },
+    {
+      "title": "Эпоксидная смола ЭД-20(10 кг.) с отвердителем ПЭПА (1 кг)",
+      "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/1793/",
+      "category": "Эпоксидная смола",
+      "category_path": [
+        "Эпоксидная смола",
+        "Конструкционная эпоксидная смола"
+      ],
+      "description": "Эпоксидная смола ЭД-20 для конструкционных и ремонтных задач. Комплектность определяется названием; режим работы — документацией.",
+      "package_or_size_as_named": [
+        {
+          "value": "10",
+          "unit": "кг",
+          "as_in_title": "10 кг"
+        },
+        {
+          "value": "1",
+          "unit": "кг",
+          "as_in_title": "1 кг"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/e3c/e3c73a3807e2dfec76d1b730263796cb.png",
+      "sku_as_listed": "эд-20 (10 кг) + пэпа",
+      "source_description_excerpt": "Подходит как для профессионального, так и для бытового применения.",
+      "family_id": "epoxy-resins-109",
+      "family_name": "ЭД-20 — ПЭПА"
+    },
+    {
+      "title": "Эпоксидная смола ЭД-20(5 кг.) с отвердителем ПЭПА (500 гр)",
+      "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/smola-dlya-avto-i-tyuninga/1795/",
+      "category": "Эпоксидная смола",
+      "category_path": [
+        "Эпоксидная смола",
+        "Смола с отвердителем"
+      ],
+      "description": "Эпоксидная смола ЭД-20 для конструкционных и ремонтных задач. Комплектность определяется названием; режим работы — документацией.",
+      "package_or_size_as_named": [
+        {
+          "value": "5",
+          "unit": "кг",
+          "as_in_title": "5 кг"
+        },
+        {
+          "value": "500",
+          "unit": "г",
+          "as_in_title": "500 гр"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/d7e/d7eca61f78f72da52bf429cda78da26d.png",
+      "sku_as_listed": "эд-20 (5кг) + пэпа",
+      "source_description_excerpt": "Свойства смолы зависят от выбранного отвердителя:",
+      "family_id": "epoxy-resins-109",
+      "family_name": "ЭД-20 — ПЭПА"
+    },
+    {
+      "title": "Эпоксидная смола ЭД-20(5 кг.) с отвердителем ТЭТА (500 гр)",
+      "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/smola-dlya-avto-i-tyuninga/1796/",
+      "category": "Эпоксидная смола",
+      "category_path": [
+        "Эпоксидная смола",
+        "Смола с отвердителем"
+      ],
+      "description": "Эпоксидная смола ЭД-20 для конструкционных и ремонтных задач. Комплектность определяется названием; режим работы — документацией.",
+      "package_or_size_as_named": [
+        {
+          "value": "5",
+          "unit": "кг",
+          "as_in_title": "5 кг"
+        },
+        {
+          "value": "500",
+          "unit": "г",
+          "as_in_title": "500 гр"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/235/6oxojhz8ohuyzme8ot20mrqath1yjxr5.jpg",
+      "sku_as_listed": "эд-20 (5кг) + тэта",
+      "source_description_excerpt": "В сочетании с отвердителем ТЭТА состав образует прочный и надежный полимер с хорошими эксплуатационными характеристиками.",
+      "family_id": "epoxy-resins-110",
+      "family_name": "ЭД-20 — ТЭТА"
+    },
+    {
+      "title": "Эпоксидная смола для наливного пола и стен MAI (6,5 кг)",
+      "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/epoksidnaya-smola-dlya-nalivnyh-polov/1806/",
+      "category": "Эпоксидная смола",
+      "category_path": [
+        "Эпоксидная смола",
+        "Смола с отвердителем"
+      ],
+      "description": "Эпоксидная композиция MAI для наливных покрытий пола и стен.",
+      "package_or_size_as_named": [
+        {
+          "value": "6.5",
+          "unit": "кг",
+          "as_in_title": "6,5 кг"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/239/xn8am3rxoxwlj47dfqycenei93y9kk33.jpg",
+      "sku_as_listed": "mai 6.5",
+      "model_as_named": "MAI",
+      "source_description_excerpt": "MAI — прозрачная, средневязкая эпоксидная смола, предназначенная для устройства полимерных наливных полов и декоративной отделки стен.",
+      "family_id": "epoxy-resins-102",
+      "family_name": "MAI"
+    },
+    {
+      "title": "Эпоксидная смола Эд-20(500 г) с отвердителем ЭТАЛ (250 г)",
+      "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/epoksidnaya-smola-s-otverditelem-etal-45m/1809/",
+      "category": "Эпоксидная смола",
+      "category_path": [
+        "Эпоксидная смола",
+        "Смола с отвердителем"
+      ],
+      "description": "Эпоксидная смола ЭД-20 для конструкционных и ремонтных задач. Комплектность определяется названием; режим работы — документацией.",
+      "package_or_size_as_named": [
+        {
+          "value": "500",
+          "unit": "г",
+          "as_in_title": "500 г"
+        },
+        {
+          "value": "250",
+          "unit": "г",
+          "as_in_title": "250 г"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/293/29356e0cfa7d0f07590a19ef6e85c898.png",
+      "sku_as_listed": "эд-20 (500)+этал",
+      "family_id": "epoxy-resins-111",
+      "family_name": "ЭД-20 — ЭТАЛ"
+    },
+    {
+      "title": "Прозрачная эпоксидная смола для заливок Gold Glass 13,5 кг",
+      "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/1812/",
+      "category": "Эпоксидная смола",
+      "category_path": [
+        "Эпоксидная смола",
+        "Смола с отвердителем"
+      ],
+      "description": "Прозрачная эпоксидная смола Gold Glass для заливок. Gold Glass и Gold Glass Plus — разные линейки.",
+      "package_or_size_as_named": [
+        {
+          "value": "13.5",
+          "unit": "кг",
+          "as_in_title": "13,5 кг"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/e01/50yzh3k02onjrsy1fp0tjapj369c5qfs.png",
+      "sku_as_listed": "GG 13,5",
+      "model_as_named": "Gold Glass",
+      "source_description_excerpt": "Низкая вязкость — позволяет добиться гладкой и ровной поверхности без пузырей.",
+      "family_id": "epoxy-resins-098",
+      "family_name": "Gold Glass"
+    },
+    {
+      "title": "Эпоксидная смола ЭД-20 (2,5 кг)",
+      "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/epoksidnaya-smola-ed-20/1813/",
+      "category": "Эпоксидная смола",
+      "category_path": [
+        "Эпоксидная смола",
+        "Смола без отвердителя"
+      ],
+      "description": "Эпоксидная смола ЭД-20 для конструкционных и ремонтных задач. Комплектность определяется названием; режим работы — документацией.",
+      "package_or_size_as_named": [
+        {
+          "value": "2.5",
+          "unit": "кг",
+          "as_in_title": "2,5 кг"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/82d/82da41c11d319d5088bf25eb2cd842e4.png",
+      "sku_as_listed": "эд-20 (2,5)",
+      "model_as_named": "ЭД-20",
+      "source_description_excerpt": "Итоговые свойства изделия на основе эпоксидной смолы зависят от того, какими отвердителями, добавками они модифицируются",
+      "family_id": "epoxy-resins-112",
+      "family_name": "ЭД-20 — без отвердителя"
+    },
+    {
+      "title": "Эпоксидная смола ЭД-20(500 гр) с отвердителем ТЭТА (50 гр)",
+      "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/smola-dlya-avto-i-tyuninga/1852/",
+      "category": "Эпоксидная смола",
+      "category_path": [
+        "Эпоксидная смола",
+        "Смола с отвердителем"
+      ],
+      "description": "Эпоксидная смола ЭД-20 для конструкционных и ремонтных задач. Комплектность определяется названием; режим работы — документацией.",
+      "package_or_size_as_named": [
+        {
+          "value": "500",
+          "unit": "г",
+          "as_in_title": "500 гр"
+        },
+        {
+          "value": "50",
+          "unit": "г",
+          "as_in_title": "50 гр"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/9e5/5fu98oo2ti2onmnpnv3q1359p0phbamm.jpg",
+      "sku_as_listed": "эд-20(500)+тэта",
+      "source_description_excerpt": "Свойства смолы зависят от выбранного отвердителя:",
+      "family_id": "epoxy-resins-110",
+      "family_name": "ЭД-20 — ТЭТА"
+    },
+    {
+      "title": "Эпоксидная смола ЭД-20 (500 гр)",
+      "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/epoksidnaya-smola-ed-20/1854/",
+      "category": "Эпоксидная смола",
+      "category_path": [
+        "Эпоксидная смола",
+        "Смола без отвердителя"
+      ],
+      "description": "Эпоксидная смола ЭД-20 для конструкционных и ремонтных задач. Комплектность определяется названием; режим работы — документацией.",
+      "package_or_size_as_named": [
+        {
+          "value": "500",
+          "unit": "г",
+          "as_in_title": "500 гр"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/131/1314688fc578e416c15bcbc9131ae1d3.png",
+      "sku_as_listed": "эд-20(500)",
+      "model_as_named": "ЭД-20",
+      "source_description_excerpt": "Итоговые свойства изделия на основе эпоксидной смолы зависят от того, какими отвердителями, добавками они модифицируются",
+      "family_id": "epoxy-resins-112",
+      "family_name": "ЭД-20 — без отвердителя"
+    },
+    {
+      "title": "Эпоксидная смола YD-128 (3 кг.) с отвердителем ТЭТА 300 гр.",
+      "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/epoksidnaya-smola-yd-128-s-otverditelem/1857/",
+      "category": "Эпоксидная смола",
+      "category_path": [
+        "Эпоксидная смола",
+        "Смола с отвердителем"
+      ],
+      "description": "Эпоксидная смола YD-128. Марку отвердителя и количество компонентов проверяйте в выбранном комплекте.",
+      "package_or_size_as_named": [
+        {
+          "value": "3",
+          "unit": "кг",
+          "as_in_title": "3 кг"
+        },
+        {
+          "value": "300",
+          "unit": "г",
+          "as_in_title": "300 гр."
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/8ff/8ff74ed68e5ee8270babc40b9b349e32.png",
+      "sku_as_listed": "YD-128(3)+тэта",
+      "source_description_excerpt": "Благодаря более жидкой консистенции смола легче пропитывает стеклоткань, стекломат и другие армирующие материалы, быстрее распределяется по поверхности и удобнее в работе.",
+      "family_id": "epoxy-resins-106",
+      "family_name": "YD-128 — ТЭТА"
+    },
+    {
+      "title": "Эпоксидная смола ЭД-20(500 гр) с отвердителем ПЭПА (50 гр)",
+      "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/smola-dlya-avto-i-tyuninga/1858/",
+      "category": "Эпоксидная смола",
+      "category_path": [
+        "Эпоксидная смола",
+        "Смола с отвердителем"
+      ],
+      "description": "Эпоксидная смола ЭД-20 для конструкционных и ремонтных задач. Комплектность определяется названием; режим работы — документацией.",
+      "package_or_size_as_named": [
+        {
+          "value": "500",
+          "unit": "г",
+          "as_in_title": "500 гр"
+        },
+        {
+          "value": "50",
+          "unit": "г",
+          "as_in_title": "50 гр"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/1f8/1f8f9cd53c00cb2f8fd979cb563d39f2.png",
+      "sku_as_listed": "эд-20(500)+пэпа",
+      "source_description_excerpt": "Подходит как для профессионального, так и для бытового применения.",
+      "family_id": "epoxy-resins-109",
+      "family_name": "ЭД-20 — ПЭПА"
+    },
+    {
+      "title": "Эпоксидная смола для наливного пола и стен MAI (30 кг)",
+      "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/epoksidnaya-smola-dlya-nalivnyh-polov/1864/",
+      "category": "Эпоксидная смола",
+      "category_path": [
+        "Эпоксидная смола",
+        "Смола с отвердителем"
+      ],
+      "description": "Эпоксидная композиция MAI для наливных покрытий пола и стен.",
+      "package_or_size_as_named": [
+        {
+          "value": "30",
+          "unit": "кг",
+          "as_in_title": "30 кг"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/471/47198267983e6e428ffd2a26f882a5cb.png",
+      "sku_as_listed": "MAI 30",
+      "model_as_named": "MAI",
+      "source_description_excerpt": "MAI — прозрачная, средневязкая эпоксидная смола, предназначенная для устройства полимерных наливных полов и декоративной отделки стен.",
+      "family_id": "epoxy-resins-102",
+      "family_name": "MAI"
+    },
+    {
+      "title": "Эпоксидная смола для наливного пола и стен MAI (13 кг)",
+      "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/epoksidnaya-smola-dlya-nalivnyh-polov/1869/",
+      "category": "Эпоксидная смола",
+      "category_path": [
+        "Эпоксидная смола",
+        "Смола с отвердителем"
+      ],
+      "description": "Эпоксидная композиция MAI для наливных покрытий пола и стен.",
+      "package_or_size_as_named": [
+        {
+          "value": "13",
+          "unit": "кг",
+          "as_in_title": "13 кг"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/4e3/3i17nyzdhrxalr4obw0ct6aej2w2tj8x.jpg",
+      "sku_as_listed": "MAI 13",
+      "model_as_named": "MAI",
+      "source_description_excerpt": "MAI — прозрачная, средневязкая эпоксидная смола, предназначенная для устройства полимерных наливных полов и декоративной отделки стен.",
+      "family_id": "epoxy-resins-102",
+      "family_name": "MAI"
+    },
+    {
+      "title": "Эпоксидная смола YD-128 (10 кг) + отвердитель ПЭПА 1 кг",
+      "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/1872/",
+      "category": "Эпоксидная смола",
+      "category_path": [
+        "Эпоксидная смола",
+        "Смола с отвердителем"
+      ],
+      "description": "Эпоксидная смола YD-128. Марку отвердителя и количество компонентов проверяйте в выбранном комплекте.",
+      "package_or_size_as_named": [
+        {
+          "value": "10",
+          "unit": "кг",
+          "as_in_title": "10 кг"
+        },
+        {
+          "value": "1",
+          "unit": "кг",
+          "as_in_title": "1 кг"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/950/950f15ddba36527a7c8347572d6b48e1.png",
+      "sku_as_listed": "YD-128(10)+пэпа",
+      "source_description_excerpt": "Благодаря более жидкой консистенции смола легче пропитывает стеклоткань, стекломат и другие армирующие материалы, быстрее распределяется по поверхности и удобнее в работе.",
+      "family_id": "epoxy-resins-105",
+      "family_name": "YD-128 — ПЭПА"
+    },
+    {
+      "title": "Эпоксидная смола YD-128 (50 кг)",
+      "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/bez-otverditelya/1874/",
+      "category": "Эпоксидная смола",
+      "category_path": [
+        "Эпоксидная смола",
+        "Смола без отвердителя"
+      ],
+      "description": "Эпоксидная смола YD-128. Марку отвердителя и количество компонентов проверяйте в выбранном комплекте.",
+      "package_or_size_as_named": [
+        {
+          "value": "50",
+          "unit": "кг",
+          "as_in_title": "50 кг"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/c8d/c8d71782361f2f148f6765225b9ba2ae.jpg",
+      "sku_as_listed": "YD-128 (50)",
+      "model_as_named": "YD-128",
+      "family_id": "epoxy-resins-108",
+      "family_name": "YD-128 — без отвердителя"
+    },
+    {
+      "title": "Прозрачная смола для заливки столешниц Magestic 3,75 кг",
+      "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/smola-dlya-zalivki-stoleshnic/1878/",
+      "category": "Эпоксидная смола",
+      "category_path": [
+        "Эпоксидная смола",
+        "Смола с отвердителем"
+      ],
+      "description": "Прозрачная эпоксидная смола Magestic для заливки столешниц.",
+      "package_or_size_as_named": [
+        {
+          "value": "3.75",
+          "unit": "кг",
+          "as_in_title": "3,75 кг"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/e94/e947b905fe222ca5ee751672faa9fdef.png",
+      "sku_as_listed": "M 3.75",
+      "model_as_named": "Magestic",
+      "source_description_excerpt": "Прозрачная двухкомпонентная эпоксидная смола для столешниц, декоративных заливок и отливок в формах.",
+      "family_id": "epoxy-resins-103",
+      "family_name": "Magestic"
+    },
+    {
+      "title": "Прозрачная смола для заливки столешниц Magestic 7,5 кг",
+      "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/smola-dlya-zalivki-stoleshnic/1879/",
+      "category": "Эпоксидная смола",
+      "category_path": [
+        "Эпоксидная смола",
+        "Смола с отвердителем"
+      ],
+      "description": "Прозрачная эпоксидная смола Magestic для заливки столешниц.",
+      "package_or_size_as_named": [
+        {
+          "value": "7.5",
+          "unit": "кг",
+          "as_in_title": "7,5 кг"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/64f/64f83c8d063acaddf82253252f079236.png",
+      "sku_as_listed": "M 7,5",
+      "model_as_named": "Magestic",
+      "source_description_excerpt": "Прозрачная двухкомпонентная эпоксидная смола для столешниц, декоративных заливок и отливок в формах.",
+      "family_id": "epoxy-resins-103",
+      "family_name": "Magestic"
+    },
+    {
+      "title": "Прозрачная смола для заливки столешниц Magestic 15 кг",
+      "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/smola-dlya-zalivki-stoleshnic/1880/",
+      "category": "Эпоксидная смола",
+      "category_path": [
+        "Эпоксидная смола",
+        "Смола с отвердителем"
+      ],
+      "description": "Прозрачная эпоксидная смола Magestic для заливки столешниц.",
+      "package_or_size_as_named": [
+        {
+          "value": "15",
+          "unit": "кг",
+          "as_in_title": "15 кг"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/4e9/4e90f2b4d8a77d40086172896be350dd.png",
+      "sku_as_listed": "M 15",
+      "model_as_named": "Magestic",
+      "source_description_excerpt": "Прозрачная двухкомпонентная эпоксидная смола для столешниц, декоративных заливок и отливок в формах.",
+      "family_id": "epoxy-resins-103",
+      "family_name": "Magestic"
+    },
+    {
+      "title": "Прозрачная смола для заливки столешниц Magestic 25 кг",
+      "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/smola-dlya-zalivki-stoleshnic/1881/",
+      "category": "Эпоксидная смола",
+      "category_path": [
+        "Эпоксидная смола",
+        "Смола с отвердителем"
+      ],
+      "description": "Прозрачная эпоксидная смола Magestic для заливки столешниц.",
+      "package_or_size_as_named": [
+        {
+          "value": "25",
+          "unit": "кг",
+          "as_in_title": "25 кг"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/9ff/9ff7bd9d18dcc42f91a4f652a7b7c5e4.png",
+      "sku_as_listed": "M 25",
+      "model_as_named": "Magestic",
+      "source_description_excerpt": "Прозрачная двухкомпонентная эпоксидная смола для столешниц, декоративных заливок и отливок в формах.",
+      "family_id": "epoxy-resins-103",
+      "family_name": "Magestic"
+    },
+    {
+      "title": "Dream Optic 750 гр. прозрачная смола в наборе",
+      "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/yuvelirnaya-epoksidnaya-smola/1886/",
+      "category": "Эпоксидная смола",
+      "category_path": [
+        "Эпоксидная смола",
+        "Литьевая эпоксидная смола"
+      ],
+      "description": "Модифицированная прозрачная смола Dream Optic для декоративных отливок.",
+      "package_or_size_as_named": [
+        {
+          "value": "750",
+          "unit": "г",
+          "as_in_title": "750 гр."
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/be1/be1b459bd283421de4af7c433319b189.png",
+      "sku_as_listed": "NDO750",
+      "model_as_named": "Dream Optic",
+      "source_description_excerpt": "Соблюдайте меры предосторожности, указанные в инструкции.Dream Optic прозрачная эпоксидная смола для бижутерии."
+    },
+    {
+      "title": "Эпоксидная смола для грунтовки и склеивания PolyMax Fast 1,2 кг",
+      "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/smola-dlya-zalivki-stoleshnic/1887/",
+      "category": "Эпоксидная смола",
+      "category_path": [
+        "Эпоксидная смола"
+      ],
+      "description": "Эпоксидные системы для декоративных, объёмных или конструкционных задач. Тип смолы выбирают по назначению, допустимой глубине заливки и инструкции.",
+      "package_or_size_as_named": [
+        {
+          "value": "1.2",
+          "unit": "кг",
+          "as_in_title": "1,2 кг"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/dad/vr9hb5h5nr4cs174rxhpkax49xb13jau.png",
+      "sku_as_listed": "Poly Max Fast 1.2",
+      "model_as_named": "Poly Max Fast",
+      "source_description_excerpt": "PolyMax Fast — двухкомпонентный эпоксидный состав для склеивания деталей, локального ремонта и грунтовки древесины перед заливкой."
+    },
+    {
+      "title": "Набор Эпоксидная смола Poly Glass 135 г № 2",
+      "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/yuvelirnaya-epoksidnaya-smola/1896/",
+      "category": "Эпоксидная смола",
+      "category_path": [
+        "Эпоксидная смола",
+        "Литьевая эпоксидная смола"
+      ],
+      "description": "Прозрачная эпоксидная смола Poly Glass для небольших изделий и украшений.",
+      "package_or_size_as_named": [
+        {
+          "value": "135",
+          "unit": "г",
+          "as_in_title": "135 г"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/794/79469619fdeca54f795b5b5b5d635a8b.png",
+      "sku_as_listed": "NPG135 №2",
+      "model_as_named": "Poly Glass",
+      "source_description_excerpt": "Poly Glass Эпоксидная смола для прозрачной заливки, бижутерии."
+    },
+    {
+      "title": "Набор эпоксидная смола Poly Glass 580 гр. № 2",
+      "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/yuvelirnaya-epoksidnaya-smola/1899/",
+      "category": "Эпоксидная смола",
+      "category_path": [
+        "Эпоксидная смола",
+        "Литьевая эпоксидная смола"
+      ],
+      "description": "Прозрачная эпоксидная смола Poly Glass для небольших изделий и украшений.",
+      "package_or_size_as_named": [
+        {
+          "value": "580",
+          "unit": "г",
+          "as_in_title": "580 гр."
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/86d/86d5aaab272cf50dfe7ec76636eb059f.jpg",
+      "sku_as_listed": "NPG580 №2",
+      "model_as_named": "Poly Glass",
+      "source_description_excerpt": "Poly Glass Эпоксидная смола для прозрачной заливки бижутерии."
+    },
+    {
+      "title": "Эпоксидная смола Poly Glass 270 гр. прозрачная",
+      "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/yuvelirnaya-epoksidnaya-smola/2927/",
+      "category": "Эпоксидная смола",
+      "category_path": [
+        "Эпоксидная смола",
+        "Смола с отвердителем"
+      ],
+      "description": "Прозрачная эпоксидная смола Poly Glass для небольших изделий и украшений.",
+      "package_or_size_as_named": [
+        {
+          "value": "270",
+          "unit": "г",
+          "as_in_title": "270 гр."
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/7d9/xsnuwkk2o1m7jrk76rbp977jvcmhk61c.jpg",
+      "sku_as_listed": "PG 270",
+      "model_as_named": "Poly Glass",
+      "source_description_excerpt": "Poly Glass — двухкомпонентная прозрачная эпоксидная смола для бижутерии, сувениров и декоративных заливок.",
+      "family_id": "epoxy-resins-104",
+      "family_name": "Poly Glass"
+    },
+    {
+      "title": "Набор Эпоксидная смола Poly Glass 270 г № 1",
+      "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/yuvelirnaya-epoksidnaya-smola/2928/",
+      "category": "Эпоксидная смола",
+      "category_path": [
+        "Эпоксидная смола",
+        "Литьевая эпоксидная смола"
+      ],
+      "description": "Прозрачная эпоксидная смола Poly Glass для небольших изделий и украшений.",
+      "package_or_size_as_named": [
+        {
+          "value": "270",
+          "unit": "г",
+          "as_in_title": "270 г"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/f69/f6957e5ba9aec8eb64f50901a765989e.jpg",
+      "sku_as_listed": "NPG 270 №1",
+      "model_as_named": "Poly Glass",
+      "source_description_excerpt": "Poly Glass Эпоксидная смола для прозрачной заливки, бижутерии."
+    },
+    {
+      "title": "Прозрачная эпоксидная смола Dream Optic 300 гр. модифицированная",
+      "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/yuvelirnaya-epoksidnaya-smola/2929/",
+      "category": "Эпоксидная смола",
+      "category_path": [
+        "Эпоксидная смола",
+        "Смола с отвердителем"
+      ],
+      "description": "Модифицированная прозрачная смола Dream Optic для декоративных отливок.",
+      "package_or_size_as_named": [
+        {
+          "value": "300",
+          "unit": "г",
+          "as_in_title": "300 гр."
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/5b8/5b86064d68c4bf0c7d193a6355ebe719.png",
+      "sku_as_listed": "DO 300",
+      "model_as_named": "Dream Optic",
+      "source_description_excerpt": "Dream Optic — двухкомпонентная прозрачная эпоксидная смола для мелкой бижутерии и декоративных изделий.",
+      "family_id": "epoxy-resins-095",
+      "family_name": "Dream Optic"
+    },
+    {
+      "title": "Набор Эпоксидная смола Dream Optic 300 г № 1 с формами",
+      "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/yuvelirnaya-epoksidnaya-smola/2930/",
+      "category": "Эпоксидная смола",
+      "category_path": [
+        "Эпоксидная смола",
+        "Литьевая эпоксидная смола"
+      ],
+      "description": "Модифицированная прозрачная смола Dream Optic для декоративных отливок.",
+      "package_or_size_as_named": [
+        {
+          "value": "300",
+          "unit": "г",
+          "as_in_title": "300 г"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/4e9/4e9bccc2049378242e6b3464e2b7197f.jpg",
+      "sku_as_listed": "DO 300 №1",
+      "model_as_named": "Dream Optic",
+      "source_description_excerpt": "Соблюдайте меры предосторожности, указанные в инструкции.Dream Optic прозрачная эпоксидная смола для бижутерии."
+    },
+    {
+      "title": "Прозрачная эпоксидная смола Gold Glass Plus 1.35 кг до 6 см",
+      "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/smola-dlya-zalivki-stoleshnic/2931/",
+      "category": "Эпоксидная смола",
+      "category_path": [
+        "Эпоксидная смола",
+        "Смола с отвердителем"
+      ],
+      "description": "Прозрачная эпоксидная смола Gold Glass Plus для объёмных заливок. Условия заливки определяет инструкция.",
+      "package_or_size_as_named": [
+        {
+          "value": "1.35",
+          "unit": "кг",
+          "as_in_title": "1.35 кг"
+        }
+      ],
+      "dimensions_or_grade_as_named": [
+        "6 см"
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/3b7/0hn680kzbnsb9l3soj1421sq3256rzfi.webp",
+      "sku_as_listed": "ggp 1.35",
+      "model_as_named": "Gold Glass Plus",
+      "source_description_excerpt": "Двухкомпонентная смола для столешниц, декоративных «рек» и отливок в формах.",
+      "family_id": "epoxy-resins-099",
+      "family_name": "Gold Glass Plus"
+    },
+    {
+      "title": "Набор Эпоксидная смола Poly Glass 135 г № 3",
+      "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/3013/",
+      "category": "Эпоксидная смола",
+      "category_path": [
+        "Эпоксидная смола",
+        "Литьевая эпоксидная смола"
+      ],
+      "description": "Прозрачная эпоксидная смола Poly Glass для небольших изделий и украшений.",
+      "package_or_size_as_named": [
+        {
+          "value": "135",
+          "unit": "г",
+          "as_in_title": "135 г"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/f47/f47f8220abe70b1e480e8a2e011c516a.jpg",
+      "sku_as_listed": "NPG 135 №3",
+      "model_as_named": "Poly Glass",
+      "source_description_excerpt": "Poly Glass Эпоксидная смола для прозрачной заливки, бижутерии."
+    },
+    {
+      "title": "Прозрачная эпоксидная смола Dream Optic 68 гр. модифицированная",
+      "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/3036/",
+      "category": "Эпоксидная смола",
+      "category_path": [
+        "Эпоксидная смола",
+        "Литьевая эпоксидная смола"
+      ],
+      "description": "Модифицированная прозрачная смола Dream Optic для декоративных отливок.",
+      "package_or_size_as_named": [
+        {
+          "value": "68",
+          "unit": "г",
+          "as_in_title": "68 гр."
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/08e/08e3c0a844bf5fc04dd488932cf84607.png",
+      "sku_as_listed": "DO 68",
+      "model_as_named": "Dream Optic",
+      "source_description_excerpt": "Dream Optic — двухкомпонентная прозрачная эпоксидная смола для мелкой бижутерии и декоративных изделий.",
+      "family_id": "epoxy-resins-095",
+      "family_name": "Dream Optic"
+    },
+    {
+      "title": "Набор Эпоксидная смола Dream Optic 68 г № 1 с красителями",
+      "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/3037/",
+      "category": "Эпоксидная смола",
+      "category_path": [
+        "Эпоксидная смола",
+        "Литьевая эпоксидная смола"
+      ],
+      "description": "Модифицированная прозрачная смола Dream Optic для декоративных отливок.",
+      "package_or_size_as_named": [
+        {
+          "value": "68",
+          "unit": "г",
+          "as_in_title": "68 г"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/b78/b78d53d2e99cae56130415464ace1f88.png",
+      "sku_as_listed": "N DO 68г.",
+      "model_as_named": "Dream Optic",
+      "source_description_excerpt": "Соблюдайте меры предосторожности, указанные в инструкции.Dream Optic прозрачная эпоксидная смола для бижутерии."
+    },
+    {
+      "title": "Эпоксидная смола Poly Glass 68 гр. прозрачная",
+      "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/3038/",
+      "category": "Эпоксидная смола",
+      "category_path": [
+        "Эпоксидная смола",
+        "Литьевая эпоксидная смола"
+      ],
+      "description": "Прозрачная эпоксидная смола Poly Glass для небольших изделий и украшений.",
+      "package_or_size_as_named": [
+        {
+          "value": "68",
+          "unit": "г",
+          "as_in_title": "68 гр."
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/1e4/23sr4x2u6bl751m8maui75r5tsjy0mbf.jpg",
+      "sku_as_listed": "PG 68",
+      "model_as_named": "Poly Glass",
+      "source_description_excerpt": "Poly Glass — двухкомпонентная прозрачная эпоксидная смола для бижутерии, сувениров и декоративных заливок.",
+      "family_id": "epoxy-resins-104",
+      "family_name": "Poly Glass"
+    },
+    {
+      "title": "Набор Эпоксидная смола Poly Glass 68 г № 1",
+      "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/3039/",
+      "category": "Эпоксидная смола",
+      "category_path": [
+        "Эпоксидная смола",
+        "Смола с отвердителем"
+      ],
+      "description": "Прозрачная эпоксидная смола Poly Glass для небольших изделий и украшений.",
+      "package_or_size_as_named": [
+        {
+          "value": "68",
+          "unit": "г",
+          "as_in_title": "68 г"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/81c/81cc81af37e0409449d166c53e40bec3.png",
+      "sku_as_listed": "NPG 68 №1",
+      "model_as_named": "Poly Glass",
+      "source_description_excerpt": "Poly Glass Эпоксидная смола для прозрачной заливки, бижутерии."
+    },
+    {
+      "title": "Прозрачная эпоксидная смола Dream Optic 300 г № 2 с 82 элементами",
+      "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/yuvelirnaya-epoksidnaya-smola/3048/",
+      "category": "Эпоксидная смола",
+      "category_path": [
+        "Эпоксидная смола",
+        "Литьевая эпоксидная смола"
+      ],
+      "description": "Модифицированная прозрачная смола Dream Optic для декоративных отливок.",
+      "package_or_size_as_named": [
+        {
+          "value": "300",
+          "unit": "г",
+          "as_in_title": "300 г"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/aa5/aa5de66ba4a84f635dfdaa99292182f8.png",
+      "sku_as_listed": "NDO 300 № 2",
+      "model_as_named": "Dream Optic",
+      "technical_data_note": "Параметры и состав комплекта требуется сверить по актуальным техническим документам. Противоречивые поля выгрузки исключены."
+    },
+    {
+      "title": "Прозрачная эпоксидная смола Dream Optic 150 г № 2 с 82 элементами",
+      "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/yuvelirnaya-epoksidnaya-smola/3049/",
+      "category": "Эпоксидная смола",
+      "category_path": [
+        "Эпоксидная смола",
+        "Литьевая эпоксидная смола"
+      ],
+      "description": "Модифицированная прозрачная смола Dream Optic для декоративных отливок.",
+      "package_or_size_as_named": [
+        {
+          "value": "150",
+          "unit": "г",
+          "as_in_title": "150 г"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/dac/dacced40fae477d0d4a41e0aab892086.png",
+      "sku_as_listed": "NDO 150 № 2",
+      "model_as_named": "Dream Optic",
+      "source_description_excerpt": "Dream Optic прозрачная эпоксидная смола для бижутерии."
+    },
+    {
+      "title": "Прозрачная эпоксидная смола Dream Optic 750 г № 2 с 82 элементами",
+      "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/yuvelirnaya-epoksidnaya-smola/prozrachnaya_smola_dream_optic_rossiya/3050/",
+      "category": "Эпоксидная смола",
+      "category_path": [
+        "Эпоксидная смола",
+        "Литьевая эпоксидная смола"
+      ],
+      "description": "Модифицированная прозрачная смола Dream Optic для декоративных отливок.",
+      "package_or_size_as_named": [
+        {
+          "value": "750",
+          "unit": "г",
+          "as_in_title": "750 г"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/956/95618456086214259f98e85ce81a799c.png",
+      "model_as_named": "Dream Optic",
+      "source_description_excerpt": "Dream Optic прозрачная эпоксидная смола для бижутерии."
+    },
+    {
+      "title": "Прозрачная смола для заливки столешниц Magestic 1 кг",
+      "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/3069/",
+      "category": "Эпоксидная смола",
+      "category_path": [
+        "Эпоксидная смола",
+        "Смола с отвердителем"
+      ],
+      "description": "Прозрачная эпоксидная смола Magestic для заливки столешниц.",
+      "package_or_size_as_named": [
+        {
+          "value": "1",
+          "unit": "кг",
+          "as_in_title": "1 кг"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/8ff/8ff987611b7144514913bd074f45c855.png",
+      "sku_as_listed": "M 1",
+      "source_description_excerpt": "Прозрачная двухкомпонентная эпоксидная смола для столешниц, декоративных заливок и отливок в формах.",
+      "family_id": "epoxy-resins-103",
+      "family_name": "Magestic"
+    },
+    {
+      "title": "Эпоксидная смола KER-828 (500 г.) с отвердителем ПЭПА (50 г.)",
+      "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/smola-dlya-lodok1/3074/",
+      "category": "Эпоксидная смола",
+      "category_path": [
+        "Эпоксидная смола",
+        "Смола с отвердителем"
+      ],
+      "description": "Эпоксидная смола KER-828. Комплектацию и условия отверждения проверяйте по карточке.",
+      "package_or_size_as_named": [
+        {
+          "value": "500",
+          "unit": "г",
+          "as_in_title": "500 г."
+        },
+        {
+          "value": "50",
+          "unit": "г",
+          "as_in_title": "50 г."
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/31b/31b04eb927e945e0d4ee5b53a5bb5fd9.jpg",
+      "sku_as_listed": "KER-828 (500)+пэпа",
+      "source_description_excerpt": "Прозрачная эпоксидно-диановая смола средней вязкости, без содержания разбавителей.",
+      "family_id": "epoxy-resins-100",
+      "family_name": "KER-828 — ПЭПА"
+    },
+    {
+      "title": "Эпоксидная смола KER-828 (1 кг.) с отвердителем ПЭПА (100 г.)",
+      "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/smola-dlya-lodok1/3075/",
+      "category": "Эпоксидная смола",
+      "category_path": [
+        "Эпоксидная смола",
+        "Смола с отвердителем"
+      ],
+      "description": "Эпоксидная смола KER-828. Комплектацию и условия отверждения проверяйте по карточке.",
+      "package_or_size_as_named": [
+        {
+          "value": "1",
+          "unit": "кг",
+          "as_in_title": "1 кг"
+        },
+        {
+          "value": "100",
+          "unit": "г",
+          "as_in_title": "100 г."
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/4f8/4f886020c9a6d191e8979ee861786081.jpg",
+      "sku_as_listed": "KER-828 (1)+пэпа",
+      "source_description_excerpt": "Прозрачная эпоксидно-диановая смола средней вязкости, без содержания разбавителей.",
+      "family_id": "epoxy-resins-100",
+      "family_name": "KER-828 — ПЭПА"
+    },
+    {
+      "title": "Эпоксидная смола KER-828 (3 кг.) с отвердителем ПЭПА (300 г.)",
+      "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/smola-dlya-metalla-plastika/3076/",
+      "category": "Эпоксидная смола",
+      "category_path": [
+        "Эпоксидная смола",
+        "Смола с отвердителем"
+      ],
+      "description": "Эпоксидная смола KER-828. Комплектацию и условия отверждения проверяйте по карточке.",
+      "package_or_size_as_named": [
+        {
+          "value": "3",
+          "unit": "кг",
+          "as_in_title": "3 кг"
+        },
+        {
+          "value": "300",
+          "unit": "г",
+          "as_in_title": "300 г."
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/167/1674e67771905acc411c30842e02d856.jpg",
+      "sku_as_listed": "KER-828 (3)+пэпа",
+      "source_description_excerpt": "Прозрачная эпоксидно-диановая смола средней вязкости, без содержания разбавителей.",
+      "family_id": "epoxy-resins-100",
+      "family_name": "KER-828 — ПЭПА"
+    },
+    {
+      "title": "Эпоксидная смола KER-828 (5 кг.) с отвердителем ПЭПА (500 г.)",
+      "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/smola-dlya-metalla-plastika/3077/",
+      "category": "Эпоксидная смола",
+      "category_path": [
+        "Эпоксидная смола",
+        "Смола с отвердителем"
+      ],
+      "description": "Эпоксидная смола KER-828. Комплектацию и условия отверждения проверяйте по карточке.",
+      "package_or_size_as_named": [
+        {
+          "value": "5",
+          "unit": "кг",
+          "as_in_title": "5 кг"
+        },
+        {
+          "value": "500",
+          "unit": "г",
+          "as_in_title": "500 г."
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/397/39714ced8e7467abe22443a835f303ce.jpg",
+      "sku_as_listed": "KER-828 (5)+пэпа",
+      "source_description_excerpt": "Прозрачная эпоксидно-диановая смола средней вязкости, без содержания разбавителей.",
+      "family_id": "epoxy-resins-100",
+      "family_name": "KER-828 — ПЭПА"
+    },
+    {
+      "title": "Эпоксидная смола KER-828 (500 г.) с отвердителем ТЭТА (50 г.)",
+      "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/smola-dlya-lodok1/3078/",
+      "category": "Эпоксидная смола",
+      "category_path": [
+        "Эпоксидная смола",
+        "Смола с отвердителем"
+      ],
+      "description": "Эпоксидная смола KER-828. Комплектацию и условия отверждения проверяйте по карточке.",
+      "package_or_size_as_named": [
+        {
+          "value": "500",
+          "unit": "г",
+          "as_in_title": "500 г."
+        },
+        {
+          "value": "50",
+          "unit": "г",
+          "as_in_title": "50 г."
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/fc0/fc02ac8b2d5163901aeca164a599ed4d.jpg",
+      "sku_as_listed": "KER-828 (500)+тэта",
+      "source_description_excerpt": "Прозрачная эпоксидно-диановая смола средней вязкости, без содержания разбавителей.",
+      "family_id": "epoxy-resins-101",
+      "family_name": "KER-828 — ТЭТА"
+    },
+    {
+      "title": "Эпоксидная смола KER-828 (1 кг.) с отвердителем ТЭТА (100 г.)",
+      "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/smola-dlya-lodok1/3079/",
+      "category": "Эпоксидная смола",
+      "category_path": [
+        "Эпоксидная смола",
+        "Смола с отвердителем"
+      ],
+      "description": "Эпоксидная смола KER-828. Комплектацию и условия отверждения проверяйте по карточке.",
+      "package_or_size_as_named": [
+        {
+          "value": "1",
+          "unit": "кг",
+          "as_in_title": "1 кг"
+        },
+        {
+          "value": "100",
+          "unit": "г",
+          "as_in_title": "100 г."
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/154/1544c9d56941a386f112ee7609574232.jpg",
+      "sku_as_listed": "KER-828 (1)+тэта",
+      "source_description_excerpt": "Прозрачная эпоксидно-диановая смола средней вязкости, без содержания разбавителей.",
+      "family_id": "epoxy-resins-101",
+      "family_name": "KER-828 — ТЭТА"
+    },
+    {
+      "title": "Эпоксидная смола KER-828 (3 кг.) с отвердителем ТЭТА (300 г.)",
+      "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/smola-dlya-lodok1/3080/",
+      "category": "Эпоксидная смола",
+      "category_path": [
+        "Эпоксидная смола",
+        "Смола с отвердителем"
+      ],
+      "description": "Эпоксидная смола KER-828. Комплектацию и условия отверждения проверяйте по карточке.",
+      "package_or_size_as_named": [
+        {
+          "value": "3",
+          "unit": "кг",
+          "as_in_title": "3 кг"
+        },
+        {
+          "value": "300",
+          "unit": "г",
+          "as_in_title": "300 г."
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/e2c/e2c88d0daca4b9bd9bb19a58866e91e9.jpg",
+      "sku_as_listed": "KER-828 (3)+тэта",
+      "source_description_excerpt": "Прозрачная эпоксидно-диановая смола средней вязкости, без содержания разбавителей.",
+      "family_id": "epoxy-resins-101",
+      "family_name": "KER-828 — ТЭТА"
+    },
+    {
+      "title": "Эпоксидная смола KER-828 (5 кг.) с отвердителем ТЭТА (500 г.)",
+      "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/smola-dlya-lodok1/3081/",
+      "category": "Эпоксидная смола",
+      "category_path": [
+        "Эпоксидная смола",
+        "Смола с отвердителем"
+      ],
+      "description": "Эпоксидная смола KER-828. Комплектацию и условия отверждения проверяйте по карточке.",
+      "package_or_size_as_named": [
+        {
+          "value": "5",
+          "unit": "кг",
+          "as_in_title": "5 кг"
+        },
+        {
+          "value": "500",
+          "unit": "г",
+          "as_in_title": "500 г."
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/ce0/ce06703474a6e04d384ccf205e6bdbe9.jpg",
+      "sku_as_listed": "KER-828 (5)+тэта",
+      "source_description_excerpt": "Прозрачная эпоксидно-диановая смола средней вязкости, без содержания разбавителей.",
+      "family_id": "epoxy-resins-101",
+      "family_name": "KER-828 — ТЭТА"
+    },
+    {
+      "title": "Прозрачная эпоксидная смола Epoxy River 65 г",
+      "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/3083/",
+      "category": "Эпоксидная смола",
+      "category_path": [
+        "Эпоксидная смола",
+        "Смола с отвердителем"
+      ],
+      "description": "Прозрачная эпоксидная смола Epoxy River для декоративных проектов и столешниц.",
+      "package_or_size_as_named": [
+        {
+          "value": "65",
+          "unit": "г",
+          "as_in_title": "65 г"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/389/62ixafiuyy12lgd7eco0xiqaidb97v6t.png",
+      "sku_as_listed": "ER 65",
+      "model_as_named": "Epoxy River",
+      "family_id": "epoxy-resins-097",
+      "family_name": "Epoxy River"
+    },
+    {
+      "title": "Прозрачная эпоксидная смола Epoxy River 130 г",
+      "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/3084/",
+      "category": "Эпоксидная смола",
+      "category_path": [
+        "Эпоксидная смола",
+        "Литьевая эпоксидная смола"
+      ],
+      "description": "Прозрачная эпоксидная смола Epoxy River для декоративных проектов и столешниц.",
+      "package_or_size_as_named": [
+        {
+          "value": "130",
+          "unit": "г",
+          "as_in_title": "130 г"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/6eb/rd6rnbobduao5pgqsv6e8iq6hwqm29e4.png",
+      "sku_as_listed": "ER 130",
+      "model_as_named": "Epoxy River",
+      "family_id": "epoxy-resins-097",
+      "family_name": "Epoxy River"
+    },
+    {
+      "title": "Прозрачная эпоксидная смола Epoxy River 260 г",
+      "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/3085/",
+      "category": "Эпоксидная смола",
+      "category_path": [
+        "Эпоксидная смола",
+        "Литьевая эпоксидная смола"
+      ],
+      "description": "Прозрачная эпоксидная смола Epoxy River для декоративных проектов и столешниц.",
+      "package_or_size_as_named": [
+        {
+          "value": "260",
+          "unit": "г",
+          "as_in_title": "260 г"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/42d/bma29z611mrc39ynxd8ncp2zmqoyx3m3.png",
+      "sku_as_listed": "ER 260",
+      "model_as_named": "Epoxy River",
+      "technical_data_note": "Параметры и состав комплекта требуется сверить по актуальным техническим документам. Противоречивые поля выгрузки исключены.",
+      "family_id": "epoxy-resins-097",
+      "family_name": "Epoxy River"
+    },
+    {
+      "title": "Прозрачная эпоксидная смола Epoxy River 735 г",
+      "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/3086/",
+      "category": "Эпоксидная смола",
+      "category_path": [
+        "Эпоксидная смола",
+        "Литьевая эпоксидная смола"
+      ],
+      "description": "Прозрачная эпоксидная смола Epoxy River для декоративных проектов и столешниц.",
+      "package_or_size_as_named": [
+        {
+          "value": "735",
+          "unit": "г",
+          "as_in_title": "735 г"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/281/cssg0oi7373al1x5dkku6dg82k147z0j.png",
+      "sku_as_listed": "ER 735",
+      "model_as_named": "Epoxy River",
+      "family_id": "epoxy-resins-097",
+      "family_name": "Epoxy River"
+    },
+    {
+      "title": "Прозрачная эпоксидная смола Epoxy River 1 кг",
+      "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/smola-dlya-zalivki-stoleshnic/3087/",
+      "category": "Эпоксидная смола",
+      "category_path": [
+        "Эпоксидная смола",
+        "Смола с отвердителем"
+      ],
+      "description": "Прозрачная эпоксидная смола Epoxy River для декоративных проектов и столешниц.",
+      "package_or_size_as_named": [
+        {
+          "value": "1",
+          "unit": "кг",
+          "as_in_title": "1 кг"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/48f/vj3m1bre6svzd19exd4qnr0eihx5i17h.png",
+      "sku_as_listed": "ER 1",
+      "model_as_named": "Epoxy River",
+      "family_id": "epoxy-resins-097",
+      "family_name": "Epoxy River"
+    },
+    {
+      "title": "Прозрачная эпоксидная смола Epoxy River 3.9 кг",
+      "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/3088/",
+      "category": "Эпоксидная смола",
+      "category_path": [
+        "Эпоксидная смола",
+        "Смола с отвердителем"
+      ],
+      "description": "Прозрачная эпоксидная смола Epoxy River для декоративных проектов и столешниц.",
+      "package_or_size_as_named": [
+        {
+          "value": "3.9",
+          "unit": "кг",
+          "as_in_title": "3.9 кг"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/5f0/a84vssfj7fy3yjbntu6whrz9981zve2y.png",
+      "sku_as_listed": "ER 3.9",
+      "model_as_named": "Epoxy River",
+      "family_id": "epoxy-resins-097",
+      "family_name": "Epoxy River"
+    },
+    {
+      "title": "Прозрачная эпоксидная смола Epoxy River 7.8 кг",
+      "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/3089/",
+      "category": "Эпоксидная смола",
+      "category_path": [
+        "Эпоксидная смола",
+        "Смола с отвердителем"
+      ],
+      "description": "Прозрачная эпоксидная смола Epoxy River для декоративных проектов и столешниц.",
+      "package_or_size_as_named": [
+        {
+          "value": "7.8",
+          "unit": "кг",
+          "as_in_title": "7.8 кг"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/a76/ap0hl2690v6n7t2ws9m7t9665y3r6bkv.png",
+      "sku_as_listed": "ER 7.8",
+      "model_as_named": "Epoxy River",
+      "family_id": "epoxy-resins-097",
+      "family_name": "Epoxy River"
+    },
+    {
+      "title": "Прозрачная эпоксидная смола Epoxy River 19.5 кг",
+      "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/3090/",
+      "category": "Эпоксидная смола",
+      "category_path": [
+        "Эпоксидная смола",
+        "Смола с отвердителем"
+      ],
+      "description": "Прозрачная эпоксидная смола Epoxy River для декоративных проектов и столешниц.",
+      "package_or_size_as_named": [
+        {
+          "value": "19.5",
+          "unit": "кг",
+          "as_in_title": "19.5 кг"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/962/ueip70slem8ugiqdhzjczusjgqad8303.png",
+      "sku_as_listed": "ER 19.5",
+      "model_as_named": "Epoxy River",
+      "family_id": "epoxy-resins-097",
+      "family_name": "Epoxy River"
+    },
+    {
+      "title": "Прозрачная эпоксидная смола Epoxy River 735 г в наборе с формами",
+      "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/3114/",
+      "category": "Эпоксидная смола",
+      "category_path": [
+        "Эпоксидная смола",
+        "Литьевая эпоксидная смола"
+      ],
+      "description": "Прозрачная эпоксидная смола Epoxy River для декоративных проектов и столешниц.",
+      "package_or_size_as_named": [
+        {
+          "value": "735",
+          "unit": "г",
+          "as_in_title": "735 г"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/872/pzh0rdrdruxxk5255n1rboroz9buw2n5.png",
+      "sku_as_listed": "ER 735 NB",
+      "model_as_named": "Epoxy River"
+    },
+    {
+      "title": "Эпоксидная смола ЭД-20(100 гр) с отвердителем ПЭПА (10 гр)",
+      "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/3119/",
+      "category": "Эпоксидная смола",
+      "category_path": [
+        "Эпоксидная смола",
+        "Смола с отвердителем"
+      ],
+      "description": "Эпоксидная смола ЭД-20 для конструкционных и ремонтных задач. Комплектность определяется названием; режим работы — документацией.",
+      "package_or_size_as_named": [
+        {
+          "value": "100",
+          "unit": "г",
+          "as_in_title": "100 гр"
+        },
+        {
+          "value": "10",
+          "unit": "г",
+          "as_in_title": "10 гр"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/d06/d0698a351e4e4fb05cdc9b160a812ed5.png",
+      "sku_as_listed": "эд-20(100)+пэпа",
+      "source_description_excerpt": "Подходит как для профессионального, так и для бытового применения.",
+      "family_id": "epoxy-resins-109",
+      "family_name": "ЭД-20 — ПЭПА"
+    },
+    {
+      "title": "Эпоксидная смола ЭД-20(100 г.) с отвердителем ТЭТА (10 г)",
+      "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/3121/",
+      "category": "Эпоксидная смола",
+      "category_path": [
+        "Эпоксидная смола",
+        "Смола с отвердителем"
+      ],
+      "description": "Эпоксидная смола ЭД-20 для конструкционных и ремонтных задач. Комплектность определяется названием; режим работы — документацией.",
+      "package_or_size_as_named": [
+        {
+          "value": "100",
+          "unit": "г",
+          "as_in_title": "100 г."
+        },
+        {
+          "value": "10",
+          "unit": "г",
+          "as_in_title": "10 г"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/55d/55d46a1100215eb5a17e077116a64695.png",
+      "sku_as_listed": "эд-20(100)+тэта",
+      "model_as_named": "ЭД-20",
+      "source_description_excerpt": "В сочетании с отвердителем ТЭТА состав образует прочный и надежный полимер с хорошими эксплуатационными характеристиками.",
+      "family_id": "epoxy-resins-110",
+      "family_name": "ЭД-20 — ТЭТА"
+    },
+    {
+      "title": "Прозрачная средневязкая эпоксидная смола Epoxy Resin 750 г",
+      "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/3122/",
+      "category": "Эпоксидная смола",
+      "category_path": [
+        "Эпоксидная смола",
+        "Прозрачная эпоксидная смола"
+      ],
+      "description": "Прозрачная средневязкая смола Epoxy Resin.",
+      "package_or_size_as_named": [
+        {
+          "value": "750",
+          "unit": "г",
+          "as_in_title": "750 г"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/b7f/bri2a6da8pgqsn1rof4zw6mvvx2fbl1y.png",
+      "sku_as_listed": "EResin 750",
+      "model_as_named": "Epoxy Resin",
+      "source_description_excerpt": "Epoxy Resin — прозрачная эпоксидная смола средней вязкости для рисования картин в технике Resin Art.",
+      "family_id": "epoxy-resins-096",
+      "family_name": "Epoxy Resin"
+    },
+    {
+      "title": "Прозрачная средневязкая эпоксидная смола Epoxy Resin 1,5 кг",
+      "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/3123/",
+      "category": "Эпоксидная смола",
+      "category_path": [
+        "Эпоксидная смола",
+        "Прозрачная эпоксидная смола"
+      ],
+      "description": "Прозрачная средневязкая смола Epoxy Resin.",
+      "package_or_size_as_named": [
+        {
+          "value": "1.5",
+          "unit": "кг",
+          "as_in_title": "1,5 кг"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/d33/12rj00n8sp2t7368lp1e4vn387aeg3eg.png",
+      "sku_as_listed": "EResin 1,5",
+      "model_as_named": "Epoxy Resin",
+      "source_description_excerpt": "Epoxy Resin — прозрачная эпоксидная смола средней вязкости для рисования картин в технике Resin Art.",
+      "family_id": "epoxy-resins-096",
+      "family_name": "Epoxy Resin"
+    },
+    {
+      "title": "Прозрачная средневязкая эпоксидная смола Epoxy Resin 4,5 кг",
+      "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/3124/",
+      "category": "Эпоксидная смола",
+      "category_path": [
+        "Эпоксидная смола",
+        "Прозрачная эпоксидная смола"
+      ],
+      "description": "Прозрачная средневязкая смола Epoxy Resin.",
+      "package_or_size_as_named": [
+        {
+          "value": "4.5",
+          "unit": "кг",
+          "as_in_title": "4,5 кг"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/0ce/dgjjvyr9ym21pebz2qoiw4mug2u2laay.png",
+      "sku_as_listed": "EResin 4500",
+      "model_as_named": "Epoxy Resin",
+      "source_description_excerpt": "Epoxy Resin — прозрачная эпоксидная смола средней вязкости для рисования картин в технике Resin Art.",
+      "family_id": "epoxy-resins-096",
+      "family_name": "Epoxy Resin"
+    },
+    {
+      "title": "Прозрачная средневязкая эпоксидная смола Epoxy Resin 15 кг",
+      "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/3125/",
+      "category": "Эпоксидная смола",
+      "category_path": [
+        "Эпоксидная смола",
+        "Прозрачная эпоксидная смола"
+      ],
+      "description": "Прозрачная средневязкая смола Epoxy Resin.",
+      "package_or_size_as_named": [
+        {
+          "value": "15",
+          "unit": "кг",
+          "as_in_title": "15 кг"
+        }
+      ],
+      "sku_as_listed": "EResin 15",
+      "model_as_named": "Epoxy Resin",
+      "source_description_excerpt": "Epoxy Resin — прозрачная эпоксидная смола средней вязкости для рисования картин в технике Resin Art.",
+      "family_id": "epoxy-resins-096",
+      "family_name": "Epoxy Resin"
+    },
+    {
+      "title": "Эпоксидная смола YD-128 (500 г)",
+      "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/3132/",
+      "category": "Эпоксидная смола",
+      "category_path": [
+        "Эпоксидная смола",
+        "Смола без отвердителя"
+      ],
+      "description": "Эпоксидная смола YD-128. Марку отвердителя и количество компонентов проверяйте в выбранном комплекте.",
+      "package_or_size_as_named": [
+        {
+          "value": "500",
+          "unit": "г",
+          "as_in_title": "500 г"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/97f/97f4b0f7aeb326f07cefd6b6dc70626c.jpg",
+      "model_as_named": "yd-128",
+      "family_id": "epoxy-resins-108",
+      "family_name": "YD-128 — без отвердителя"
+    },
+    {
+      "title": "Эпоксидная смола YD-128 (1 кг)",
+      "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/3133/",
+      "category": "Эпоксидная смола",
+      "category_path": [
+        "Эпоксидная смола",
+        "Смола без отвердителя"
+      ],
+      "description": "Эпоксидная смола YD-128. Марку отвердителя и количество компонентов проверяйте в выбранном комплекте.",
+      "package_or_size_as_named": [
+        {
+          "value": "1",
+          "unit": "кг",
+          "as_in_title": "1 кг"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/f51/f5119d1f20a677235fe6e8d7cf9cb7a2.jpg",
+      "sku_as_listed": "YD-128(1)",
+      "model_as_named": "yd-128",
+      "family_id": "epoxy-resins-108",
+      "family_name": "YD-128 — без отвердителя"
+    },
+    {
+      "title": "Эпоксидная смола YD-128 (3 кг)",
+      "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/3134/",
+      "category": "Эпоксидная смола",
+      "category_path": [
+        "Эпоксидная смола",
+        "Смола без отвердителя"
+      ],
+      "description": "Эпоксидная смола YD-128. Марку отвердителя и количество компонентов проверяйте в выбранном комплекте.",
+      "package_or_size_as_named": [
+        {
+          "value": "3",
+          "unit": "кг",
+          "as_in_title": "3 кг"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/dbb/dbbcb6ab285caa2b6a6e48a7452e3108.jpg",
+      "sku_as_listed": "YD-128 (3)",
+      "model_as_named": "yd-128",
+      "family_id": "epoxy-resins-108",
+      "family_name": "YD-128 — без отвердителя"
+    },
+    {
+      "title": "Эпоксидная смола YD-128 (5 кг)",
+      "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/3135/",
+      "category": "Эпоксидная смола",
+      "category_path": [
+        "Эпоксидная смола",
+        "Смола без отвердителя"
+      ],
+      "description": "Эпоксидная смола YD-128. Марку отвердителя и количество компонентов проверяйте в выбранном комплекте.",
+      "package_or_size_as_named": [
+        {
+          "value": "5",
+          "unit": "кг",
+          "as_in_title": "5 кг"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/28d/28d090ace521670792512fb4da83e113.jpg",
+      "sku_as_listed": "YD-128 (5)",
+      "model_as_named": "yd-128",
+      "family_id": "epoxy-resins-108",
+      "family_name": "YD-128 — без отвердителя"
+    },
+    {
+      "title": "Эпоксидная смола YD-128 (10 кг)",
+      "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/3136/",
+      "category": "Эпоксидная смола",
+      "category_path": [
+        "Эпоксидная смола",
+        "Смола без отвердителя"
+      ],
+      "description": "Эпоксидная смола YD-128. Марку отвердителя и количество компонентов проверяйте в выбранном комплекте.",
+      "package_or_size_as_named": [
+        {
+          "value": "10",
+          "unit": "кг",
+          "as_in_title": "10 кг"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/a0c/a0cc4039683d96f1ed033b02d1e38978.jpg",
+      "sku_as_listed": "YD-128 (10)",
+      "model_as_named": "yd-128",
+      "family_id": "epoxy-resins-108",
+      "family_name": "YD-128 — без отвердителя"
+    },
+    {
+      "title": "Эпоксидная смола ЭД-20 (50 кг)",
+      "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/epoksidnaya-smola-ed-20/3137/",
+      "category": "Эпоксидная смола",
+      "category_path": [
+        "Эпоксидная смола",
+        "Смола без отвердителя"
+      ],
+      "description": "Эпоксидная смола ЭД-20 для конструкционных и ремонтных задач. Комплектность определяется названием; режим работы — документацией.",
+      "package_or_size_as_named": [
+        {
+          "value": "50",
+          "unit": "кг",
+          "as_in_title": "50 кг"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/865/86590b8697fababe6dae58cacb8f73a2.jpeg",
+      "sku_as_listed": "эд-20 (50)",
+      "model_as_named": "ЭД-20",
+      "source_description_excerpt": "Итоговые свойства изделия на основе эпоксидной смолы зависят от того, какими отвердителями, добавками они модифицируются",
+      "family_id": "epoxy-resins-112",
+      "family_name": "ЭД-20 — без отвердителя"
+    },
+    {
+      "title": "Прозрачная эпоксидная смола Epoxy River 1 кг + краситель 5 мл.",
+      "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/smola-dlya-zalivki-stoleshnic/3141/",
+      "category": "Эпоксидная смола",
+      "category_path": [
+        "Эпоксидная смола",
+        "Смола с отвердителем"
+      ],
+      "description": "Прозрачная эпоксидная смола Epoxy River для декоративных проектов и столешниц.",
+      "package_or_size_as_named": [
+        {
+          "value": "1",
+          "unit": "кг",
+          "as_in_title": "1 кг"
+        },
+        {
+          "value": "5",
+          "unit": "мл",
+          "as_in_title": "5 мл."
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/ef4/ylppsv2c7gfmlqy0s17feiudlhy8iqb0.png",
+      "sku_as_listed": "ER 1+5 мл.",
+      "model_as_named": "Epoxy River"
+    },
+    {
+      "title": "Эпоксидная смола для наливного пола и стен MAI (1,3 кг)",
+      "source_url": "https://polymax10.ru/catalog/epoksidnaya-smola/epoksidnaya-smola-dlya-nalivnyh-polov/3162/",
+      "category": "Эпоксидная смола",
+      "category_path": [
+        "Эпоксидная смола",
+        "Смола с отвердителем"
+      ],
+      "description": "Эпоксидная композиция MAI для наливных покрытий пола и стен.",
+      "package_or_size_as_named": [
+        {
+          "value": "1.3",
+          "unit": "кг",
+          "as_in_title": "1,3 кг"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/21c/1uzzinvlfm1q7bim204a4jso1ne9fjju.jpg",
+      "sku_as_listed": "mai 1.3",
+      "model_as_named": "MAI",
+      "source_description_excerpt": "MAI — прозрачная, средневязкая эпоксидная смола, предназначенная для устройства полимерных наливных полов и декоративной отделки стен.",
+      "family_id": "epoxy-resins-102",
+      "family_name": "MAI"
+    }
+  ]
+}

@@ -1,0 +1,877 @@
+{
+  "category": "Стеклоткань и стеклолента",
+  "date": "2026-12-21",
+  "count": 24,
+  "families": [
+    {
+      "id": "fiberglass-cloth-tape-091",
+      "name": "конструкционная стеклоткань т-11 )",
+      "category": "Стеклоткань и стеклолента",
+      "variants": [
+        {
+          "title": "Конструкционная стеклоткань Т-11 (1 п.м.)",
+          "source_url": "https://polymax10.ru/catalog/steklotkan/steklotkan-konstrukcionnaya/1794/",
+          "package_or_size_as_named": [
+            {
+              "value": "1",
+              "unit": "п.м.",
+              "as_in_title": "1 п.м."
+            }
+          ]
+        },
+        {
+          "title": "Конструкционная стеклоткань Т-11 ( 2 п.м.)",
+          "source_url": "https://polymax10.ru/catalog/steklotkan/3041/",
+          "package_or_size_as_named": [
+            {
+              "value": "2",
+              "unit": "п.м.",
+              "as_in_title": "2 п.м."
+            }
+          ]
+        },
+        {
+          "title": "Конструкционная стеклоткань Т-11 ( 3п.м.)",
+          "source_url": "https://polymax10.ru/catalog/steklotkan/3042/",
+          "package_or_size_as_named": [
+            {
+              "value": "3",
+              "unit": "п.м.",
+              "as_in_title": "3п.м."
+            }
+          ]
+        },
+        {
+          "title": "Конструкционная стеклоткань Т-11 (5 п.м.)",
+          "source_url": "https://polymax10.ru/catalog/steklotkan/steklotkan-konstrukcionnaya/620/",
+          "package_or_size_as_named": [
+            {
+              "value": "5",
+              "unit": "п.м.",
+              "as_in_title": "5 п.м."
+            }
+          ]
+        },
+        {
+          "title": "Конструкционная стеклоткань Т-11 (15 п.м.)",
+          "source_url": "https://polymax10.ru/catalog/steklotkan/steklotkan-konstrukcionnaya/1786/",
+          "package_or_size_as_named": [
+            {
+              "value": "15",
+              "unit": "п.м.",
+              "as_in_title": "15 п.м."
+            }
+          ]
+        },
+        {
+          "title": "Конструкционная стеклоткань Т-11 (100 п.м.)",
+          "source_url": "https://polymax10.ru/catalog/steklotkan/2967/",
+          "package_or_size_as_named": [
+            {
+              "value": "100",
+              "unit": "п.м.",
+              "as_in_title": "100 п.м."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fiberglass-cloth-tape-092",
+      "name": "стеклолента лэс(б) (2 см ширина)",
+      "category": "Стеклоткань и стеклолента",
+      "variants": [
+        {
+          "title": "Стеклолента ЛЭС(Б) 1 метр (2 см ширина)",
+          "source_url": "https://polymax10.ru/catalog/steklotkan/steklolenta/599/",
+          "package_or_size_as_named": [
+            {
+              "value": "1",
+              "unit": "м",
+              "as_in_title": "1 метр"
+            }
+          ]
+        },
+        {
+          "title": "Стеклолента ЛЭС(Б) 5 метров (2 см ширина)",
+          "source_url": "https://polymax10.ru/catalog/steklotkan/steklolenta/3143/",
+          "package_or_size_as_named": [
+            {
+              "value": "5",
+              "unit": "м",
+              "as_in_title": "5 метров"
+            }
+          ]
+        },
+        {
+          "title": "Стеклолента ЛЭС(Б) 10 метров (2 см ширина)",
+          "source_url": "https://polymax10.ru/catalog/steklotkan/steklolenta/596/",
+          "package_or_size_as_named": [
+            {
+              "value": "10",
+              "unit": "м",
+              "as_in_title": "10 метров"
+            }
+          ]
+        },
+        {
+          "title": "Стеклолента ЛЭС(Б) 20 метров (2 см ширина)",
+          "source_url": "https://polymax10.ru/catalog/steklotkan/3064/",
+          "package_or_size_as_named": [
+            {
+              "value": "20",
+              "unit": "м",
+              "as_in_title": "20 метров"
+            }
+          ]
+        },
+        {
+          "title": "Стеклолента ЛЭС(Б) 50 метров (2 см ширина)",
+          "source_url": "https://polymax10.ru/catalog/steklotkan/3065/",
+          "package_or_size_as_named": [
+            {
+              "value": "50",
+              "unit": "м",
+              "as_in_title": "50 метров"
+            }
+          ]
+        },
+        {
+          "title": "Стеклолента ЛЭС(Б) 100 метров (2 см ширина)",
+          "source_url": "https://polymax10.ru/catalog/steklotkan/steklolenta/1789/",
+          "package_or_size_as_named": [
+            {
+              "value": "100",
+              "unit": "м",
+              "as_in_title": "100 метров"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fiberglass-cloth-tape-093",
+      "name": "стеклолента лэс(б) (5 см ширина)",
+      "category": "Стеклоткань и стеклолента",
+      "variants": [
+        {
+          "title": "Стеклолента ЛЭС(Б) 1 метр (5 см ширина)",
+          "source_url": "https://polymax10.ru/catalog/steklotkan/steklolenta/1804/",
+          "package_or_size_as_named": [
+            {
+              "value": "1",
+              "unit": "м",
+              "as_in_title": "1 метр"
+            }
+          ]
+        },
+        {
+          "title": "Стеклолента ЛЭС(Б) 5 метров (5 см ширина)",
+          "source_url": "https://polymax10.ru/catalog/steklotkan/steklolenta/3142/",
+          "package_or_size_as_named": [
+            {
+              "value": "5",
+              "unit": "м",
+              "as_in_title": "5 метров"
+            }
+          ]
+        },
+        {
+          "title": "Стеклолента ЛЭС(Б) 10 метров (5 см ширина)",
+          "source_url": "https://polymax10.ru/catalog/steklotkan/steklolenta/1863/",
+          "package_or_size_as_named": [
+            {
+              "value": "10",
+              "unit": "м",
+              "as_in_title": "10 метров"
+            }
+          ]
+        },
+        {
+          "title": "Стеклолента ЛЭС(Б) 20 метров (5 см. ширина)",
+          "source_url": "https://polymax10.ru/catalog/steklotkan/steklolenta/1802/",
+          "package_or_size_as_named": [
+            {
+              "value": "20",
+              "unit": "м",
+              "as_in_title": "20 метров"
+            }
+          ]
+        },
+        {
+          "title": "Стеклолента ЛЭС(Б) 50 метров (5 см. ширина)",
+          "source_url": "https://polymax10.ru/catalog/steklotkan/steklolenta/732/",
+          "package_or_size_as_named": [
+            {
+              "value": "50",
+              "unit": "м",
+              "as_in_title": "50 метров"
+            }
+          ]
+        },
+        {
+          "title": "Стеклолента ЛЭС(Б) 100 метров (5 см. ширина)",
+          "source_url": "https://polymax10.ru/catalog/steklotkan/3063/",
+          "package_or_size_as_named": [
+            {
+              "value": "100",
+              "unit": "м",
+              "as_in_title": "100 метров"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fiberglass-cloth-tape-094",
+      "name": "электроизоляционная стеклоткань э3-200 )",
+      "category": "Стеклоткань и стеклолента",
+      "variants": [
+        {
+          "title": "Электроизоляционная стеклоткань Э3-200 (1 п.м.)",
+          "source_url": "https://polymax10.ru/catalog/steklotkan/steklotkan-elektroizolyacionnaya/1866/",
+          "package_or_size_as_named": [
+            {
+              "value": "1",
+              "unit": "п.м.",
+              "as_in_title": "1 п.м."
+            }
+          ]
+        },
+        {
+          "title": "Электроизоляционная стеклоткань Э3-200 ( 2 п.м. )",
+          "source_url": "https://polymax10.ru/catalog/steklotkan/steklotkan-elektroizolyacionnaya/3043/",
+          "package_or_size_as_named": [
+            {
+              "value": "2",
+              "unit": "п.м.",
+              "as_in_title": "2 п.м."
+            }
+          ]
+        },
+        {
+          "title": "Электроизоляционная стеклоткань Э3-200 ( 3 п.м. )",
+          "source_url": "https://polymax10.ru/catalog/steklotkan/steklotkan-elektroizolyacionnaya/3044/",
+          "package_or_size_as_named": [
+            {
+              "value": "3",
+              "unit": "п.м.",
+              "as_in_title": "3 п.м."
+            }
+          ]
+        },
+        {
+          "title": "Электроизоляционная стеклоткань Э3-200 (5 п.м.)",
+          "source_url": "https://polymax10.ru/catalog/steklotkan/steklotkan-elektroizolyacionnaya/1856/",
+          "package_or_size_as_named": [
+            {
+              "value": "5",
+              "unit": "п.м.",
+              "as_in_title": "5 п.м."
+            }
+          ]
+        },
+        {
+          "title": "Электроизоляционная стеклоткань Э3-200 (15 п.м.)",
+          "source_url": "https://polymax10.ru/catalog/steklotkan/steklotkan-elektroizolyacionnaya/3164/",
+          "package_or_size_as_named": [
+            {
+              "value": "15",
+              "unit": "п.м.",
+              "as_in_title": "15 п.м."
+            }
+          ]
+        },
+        {
+          "title": "Электроизоляционная стеклоткань Э3-200 (100 п.м.)",
+          "source_url": "https://polymax10.ru/catalog/steklotkan/steklotkan-elektroizolyacionnaya/3165/",
+          "package_or_size_as_named": [
+            {
+              "value": "100",
+              "unit": "п.м.",
+              "as_in_title": "100 п.м."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "products": [
+    {
+      "title": "Стеклолента ЛЭС(Б) 10 метров (2 см ширина)",
+      "source_url": "https://polymax10.ru/catalog/steklotkan/steklolenta/596/",
+      "category": "Стеклоткань и стеклолента",
+      "category_path": [
+        "Стеклоткань и стеклолента",
+        "Стеклолента"
+      ],
+      "description": "Стекловолоконное армирование для композитов; ширину, тип и длину выбирают по геометрии проекта.",
+      "package_or_size_as_named": [
+        {
+          "value": "10",
+          "unit": "м",
+          "as_in_title": "10 метров"
+        }
+      ],
+      "dimensions_or_grade_as_named": [
+        "2 см"
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/69a/69a8444a574bb1949330509650cee4a4.png",
+      "sku_as_listed": "ЛЭС(Б) 10 метров (2 см)",
+      "source_description_excerpt": "Преимущества стеклоленты ЛЭС(Б)Электроизоляционные свойстваСовместимость со смолами после подготовкиЭпоксидные, полиэфирные и винилэфирныеДолговечность и стойкость к внешним воздействиямДля промышленного и бытового применения",
+      "family_id": "fiberglass-cloth-tape-092",
+      "family_name": "стеклолента лэс(б) (2 см ширина)"
+    },
+    {
+      "title": "Стеклолента ЛЭС(Б) 1 метр (2 см ширина)",
+      "source_url": "https://polymax10.ru/catalog/steklotkan/steklolenta/599/",
+      "category": "Стеклоткань и стеклолента",
+      "category_path": [
+        "Стеклоткань и стеклолента",
+        "Стеклолента"
+      ],
+      "description": "Стекловолоконное армирование для композитов; ширину, тип и длину выбирают по геометрии проекта.",
+      "package_or_size_as_named": [
+        {
+          "value": "1",
+          "unit": "м",
+          "as_in_title": "1 метр"
+        }
+      ],
+      "dimensions_or_grade_as_named": [
+        "2 см"
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/965/96578b1a18ba0162f362228379c75e19.png",
+      "sku_as_listed": "ЛЭС(Б) 1 метр (2 см)",
+      "source_description_excerpt": "Перед пропиткой смолой, лаком или другим связующим парафиновый слой удаляют термообработкой по инструкции производителя, без открытого пламени.",
+      "family_id": "fiberglass-cloth-tape-092",
+      "family_name": "стеклолента лэс(б) (2 см ширина)"
+    },
+    {
+      "title": "Конструкционная стеклоткань Т-11 (5 п.м.)",
+      "source_url": "https://polymax10.ru/catalog/steklotkan/steklotkan-konstrukcionnaya/620/",
+      "category": "Стеклоткань и стеклолента",
+      "category_path": [
+        "Стеклоткань и стеклолента",
+        "Стеклоткань для лодки"
+      ],
+      "description": "Стекловолоконное армирование для композитов; ширину, тип и длину выбирают по геометрии проекта.",
+      "package_or_size_as_named": [
+        {
+          "value": "5",
+          "unit": "п.м.",
+          "as_in_title": "5 п.м."
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/89e/89ecbec25903a3a6ec7b68f987385cbe.png",
+      "sku_as_listed": "т-11(5п.м.)",
+      "model_as_named": "Т-11",
+      "source_description_excerpt": "Прочность готовой детали зависит от смолы и схемы укладки.Для ремонтного ламинированияТкань образует армирующий слой.",
+      "family_id": "fiberglass-cloth-tape-091",
+      "family_name": "конструкционная стеклоткань т-11 )"
+    },
+    {
+      "title": "Стеклолента ЛЭС(Б) 50 метров (5 см. ширина)",
+      "source_url": "https://polymax10.ru/catalog/steklotkan/steklolenta/732/",
+      "category": "Стеклоткань и стеклолента",
+      "category_path": [
+        "Стеклоткань и стеклолента",
+        "Стеклолента"
+      ],
+      "description": "Стекловолоконное армирование для композитов; ширину, тип и длину выбирают по геометрии проекта.",
+      "package_or_size_as_named": [
+        {
+          "value": "50",
+          "unit": "м",
+          "as_in_title": "50 метров"
+        }
+      ],
+      "dimensions_or_grade_as_named": [
+        "5 см"
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/160/160cfa42c880a3e3d5eab1f1f080ea54.png",
+      "sku_as_listed": "ЛЭС(Б) 50 метров (5 см)",
+      "source_description_excerpt": "Преимущества стеклоленты ЛЭС(Б)Электроизоляционные свойстваСовместимость со смолами после подготовкиЭпоксидные, полиэфирные и винилэфирныеДолговечность и стойкость к внешним воздействиямДля промышленного и бытового применения",
+      "family_id": "fiberglass-cloth-tape-093",
+      "family_name": "стеклолента лэс(б) (5 см ширина)"
+    },
+    {
+      "title": "Конструкционная стеклоткань Т-11 (15 п.м.)",
+      "source_url": "https://polymax10.ru/catalog/steklotkan/steklotkan-konstrukcionnaya/1786/",
+      "category": "Стеклоткань и стеклолента",
+      "category_path": [
+        "Стеклоткань и стеклолента",
+        "Стеклоткань для лодки"
+      ],
+      "description": "Стекловолоконное армирование для композитов; ширину, тип и длину выбирают по геометрии проекта.",
+      "package_or_size_as_named": [
+        {
+          "value": "15",
+          "unit": "п.м.",
+          "as_in_title": "15 п.м."
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/dac/dac491abba37dd1abb38b0f54ee81304.jpg",
+      "sku_as_listed": "т-11(15п.м.)",
+      "model_as_named": "Т-11",
+      "source_description_excerpt": "Прочность готовой детали зависит от смолы и схемы укладки.Для ремонтного ламинированияТкань образует армирующий слой.",
+      "family_id": "fiberglass-cloth-tape-091",
+      "family_name": "конструкционная стеклоткань т-11 )"
+    },
+    {
+      "title": "Стеклолента ЛЭС(Б) 100 метров (2 см ширина)",
+      "source_url": "https://polymax10.ru/catalog/steklotkan/steklolenta/1789/",
+      "category": "Стеклоткань и стеклолента",
+      "category_path": [
+        "Стеклоткань и стеклолента",
+        "Стеклолента"
+      ],
+      "description": "Стекловолоконное армирование для композитов; ширину, тип и длину выбирают по геометрии проекта.",
+      "package_or_size_as_named": [
+        {
+          "value": "100",
+          "unit": "м",
+          "as_in_title": "100 метров"
+        }
+      ],
+      "dimensions_or_grade_as_named": [
+        "2 см"
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/daa/daa563fde24e1f15a08d64b9ef551c92.png",
+      "sku_as_listed": "ЛЭС(Б) 100 метров (2 см)",
+      "source_description_excerpt": "Преимущества стеклоленты ЛЭС(Б)Электроизоляционные свойстваСовместимость со смолами после подготовкиЭпоксидные, полиэфирные и винилэфирныеДолговечность и стойкость к внешним воздействиямДля промышленного и бытового применения",
+      "family_id": "fiberglass-cloth-tape-092",
+      "family_name": "стеклолента лэс(б) (2 см ширина)"
+    },
+    {
+      "title": "Конструкционная стеклоткань Т-11 (1 п.м.)",
+      "source_url": "https://polymax10.ru/catalog/steklotkan/steklotkan-konstrukcionnaya/1794/",
+      "category": "Стеклоткань и стеклолента",
+      "category_path": [
+        "Стеклоткань и стеклолента",
+        "Стеклоткань для лодки"
+      ],
+      "description": "Стекловолоконное армирование для композитов; ширину, тип и длину выбирают по геометрии проекта.",
+      "package_or_size_as_named": [
+        {
+          "value": "1",
+          "unit": "п.м.",
+          "as_in_title": "1 п.м."
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/ade/ade7b8d1e3dfed02e5528cef6655d392.png",
+      "sku_as_listed": "т-11(1п.м.)",
+      "model_as_named": "Т-11",
+      "source_description_excerpt": "Прочность готовой детали зависит от смолы и схемы укладки.Для ремонтного ламинированияТкань образует армирующий слой.",
+      "family_id": "fiberglass-cloth-tape-091",
+      "family_name": "конструкционная стеклоткань т-11 )"
+    },
+    {
+      "title": "Стеклолента ЛЭС(Б) 20 метров (5 см. ширина)",
+      "source_url": "https://polymax10.ru/catalog/steklotkan/steklolenta/1802/",
+      "category": "Стеклоткань и стеклолента",
+      "category_path": [
+        "Стеклоткань и стеклолента",
+        "Стеклолента"
+      ],
+      "description": "Стекловолоконное армирование для композитов; ширину, тип и длину выбирают по геометрии проекта.",
+      "package_or_size_as_named": [
+        {
+          "value": "20",
+          "unit": "м",
+          "as_in_title": "20 метров"
+        }
+      ],
+      "dimensions_or_grade_as_named": [
+        "5 см"
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/787/787f0ea62933109f987d3dc58c53d8d4.jpg",
+      "sku_as_listed": "ЛЭС(Б) 20 метров (5 см)",
+      "source_description_excerpt": "Преимущества стеклоленты ЛЭС(Б)Электроизоляционные свойстваСовместимость со смолами после подготовкиЭпоксидные, полиэфирные и винилэфирныеДолговечность и стойкость к внешним воздействиямДля промышленного и бытового применения",
+      "family_id": "fiberglass-cloth-tape-093",
+      "family_name": "стеклолента лэс(б) (5 см ширина)"
+    },
+    {
+      "title": "Стеклолента ЛЭС(Б) 1 метр (5 см ширина)",
+      "source_url": "https://polymax10.ru/catalog/steklotkan/steklolenta/1804/",
+      "category": "Стеклоткань и стеклолента",
+      "category_path": [
+        "Стеклоткань и стеклолента",
+        "Стеклолента"
+      ],
+      "description": "Стекловолоконное армирование для композитов; ширину, тип и длину выбирают по геометрии проекта.",
+      "package_or_size_as_named": [
+        {
+          "value": "1",
+          "unit": "м",
+          "as_in_title": "1 метр"
+        }
+      ],
+      "dimensions_or_grade_as_named": [
+        "5 см"
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/ab5/ab5c001534dc7d58a44d45bbca4ac0f1.png",
+      "sku_as_listed": "ЛЭС(Б) 1 метр (5 см)",
+      "source_description_excerpt": "Преимущества стеклоленты ЛЭС(Б)Электроизоляционные свойстваСовместимость со смолами после подготовкиЭпоксидные, полиэфирные и винилэфирныеДолговечность и стойкость к внешним воздействиямДля промышленного и бытового применения",
+      "family_id": "fiberglass-cloth-tape-093",
+      "family_name": "стеклолента лэс(б) (5 см ширина)"
+    },
+    {
+      "title": "Электроизоляционная стеклоткань Э3-200 (5 п.м.)",
+      "source_url": "https://polymax10.ru/catalog/steklotkan/steklotkan-elektroizolyacionnaya/1856/",
+      "category": "Стеклоткань и стеклолента",
+      "category_path": [
+        "Стеклоткань и стеклолента",
+        "Стеклоткань для лодки"
+      ],
+      "description": "Стекловолоконное армирование для композитов; ширину, тип и длину выбирают по геометрии проекта.",
+      "package_or_size_as_named": [
+        {
+          "value": "5",
+          "unit": "п.м.",
+          "as_in_title": "5 п.м."
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/49e/49e676e7add896d5e21b00ba27ddc7e2.png",
+      "sku_as_listed": "Э3-200 (5п.м.)",
+      "model_as_named": "Э3-200",
+      "source_description_excerpt": "Пожарные характеристики пропитанной ткани и готовой конструкции подтверждаются отдельно.Универсальность примененияТкань подходит для армирования композитов при пропитке совместимой смолой.",
+      "family_id": "fiberglass-cloth-tape-094",
+      "family_name": "электроизоляционная стеклоткань э3-200 )"
+    },
+    {
+      "title": "Стеклолента ЛЭС(Б) 10 метров (5 см ширина)",
+      "source_url": "https://polymax10.ru/catalog/steklotkan/steklolenta/1863/",
+      "category": "Стеклоткань и стеклолента",
+      "category_path": [
+        "Стеклоткань и стеклолента",
+        "Стеклолента"
+      ],
+      "description": "Стекловолоконное армирование для композитов; ширину, тип и длину выбирают по геометрии проекта.",
+      "package_or_size_as_named": [
+        {
+          "value": "10",
+          "unit": "м",
+          "as_in_title": "10 метров"
+        }
+      ],
+      "dimensions_or_grade_as_named": [
+        "5 см"
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/563/56316446307eca92e49c9439c3c8d01a.png",
+      "sku_as_listed": "ЛЭС(Б) 10 метров (5 см)",
+      "source_description_excerpt": "Преимущества стеклоленты ЛЭС(Б)Электроизоляционные свойстваСовместимость со смолами после подготовкиЭпоксидные, полиэфирные и винилэфирныеДолговечность и стойкость к внешним воздействиямДля промышленного и бытового применения",
+      "family_id": "fiberglass-cloth-tape-093",
+      "family_name": "стеклолента лэс(б) (5 см ширина)"
+    },
+    {
+      "title": "Электроизоляционная стеклоткань Э3-200 (1 п.м.)",
+      "source_url": "https://polymax10.ru/catalog/steklotkan/steklotkan-elektroizolyacionnaya/1866/",
+      "category": "Стеклоткань и стеклолента",
+      "category_path": [
+        "Стеклоткань и стеклолента",
+        "Стеклоткань для лодки"
+      ],
+      "description": "Стекловолоконное армирование для композитов; ширину, тип и длину выбирают по геометрии проекта.",
+      "package_or_size_as_named": [
+        {
+          "value": "1",
+          "unit": "п.м.",
+          "as_in_title": "1 п.м."
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/a11/a11a1592a8343fb9716f7a06074900ce.png",
+      "sku_as_listed": "Э3-200 (1п.м.)",
+      "model_as_named": "Э3-200",
+      "source_description_excerpt": "Пожарные характеристики пропитанной ткани и готовой конструкции подтверждаются отдельно.Универсальность примененияТкань подходит для армирования композитов при пропитке совместимой смолой.",
+      "family_id": "fiberglass-cloth-tape-094",
+      "family_name": "электроизоляционная стеклоткань э3-200 )"
+    },
+    {
+      "title": "Конструкционная стеклоткань Т-11 (100 п.м.)",
+      "source_url": "https://polymax10.ru/catalog/steklotkan/2967/",
+      "category": "Стеклоткань и стеклолента",
+      "category_path": [
+        "Стеклоткань и стеклолента",
+        "Стеклоткань для лодки"
+      ],
+      "description": "Стекловолоконное армирование для композитов; ширину, тип и длину выбирают по геометрии проекта.",
+      "package_or_size_as_named": [
+        {
+          "value": "100",
+          "unit": "п.м.",
+          "as_in_title": "100 п.м."
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/ebb/ebbbf2bbb3bb414b383697171f7d3f31.jpg",
+      "sku_as_listed": "т-11(100п.м.)",
+      "model_as_named": "Т-11",
+      "source_description_excerpt": "Прочность готовой детали зависит от смолы и схемы укладки.Для ремонтного ламинированияТкань образует армирующий слой.",
+      "family_id": "fiberglass-cloth-tape-091",
+      "family_name": "конструкционная стеклоткань т-11 )"
+    },
+    {
+      "title": "Конструкционная стеклоткань Т-11 ( 2 п.м.)",
+      "source_url": "https://polymax10.ru/catalog/steklotkan/3041/",
+      "category": "Стеклоткань и стеклолента",
+      "category_path": [
+        "Стеклоткань и стеклолента",
+        "Стеклоткань для лодки"
+      ],
+      "description": "Стекловолоконное армирование для композитов; ширину, тип и длину выбирают по геометрии проекта.",
+      "package_or_size_as_named": [
+        {
+          "value": "2",
+          "unit": "п.м.",
+          "as_in_title": "2 п.м."
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/b8b/b8b22518fcb8131e51fe3b268238dc0e.png",
+      "sku_as_listed": "т-11(2п.м.)",
+      "model_as_named": "Т-11",
+      "source_description_excerpt": "Прочность готовой детали зависит от смолы и схемы укладки.Для ремонтного ламинированияТкань образует армирующий слой.",
+      "family_id": "fiberglass-cloth-tape-091",
+      "family_name": "конструкционная стеклоткань т-11 )"
+    },
+    {
+      "title": "Конструкционная стеклоткань Т-11 ( 3п.м.)",
+      "source_url": "https://polymax10.ru/catalog/steklotkan/3042/",
+      "category": "Стеклоткань и стеклолента",
+      "category_path": [
+        "Стеклоткань и стеклолента",
+        "Стеклоткань для лодки"
+      ],
+      "description": "Стекловолоконное армирование для композитов; ширину, тип и длину выбирают по геометрии проекта.",
+      "package_or_size_as_named": [
+        {
+          "value": "3",
+          "unit": "п.м.",
+          "as_in_title": "3п.м."
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/08b/08b3d046931c3f33c58559055dd5e301.png",
+      "sku_as_listed": "т-11(3п.м.)",
+      "model_as_named": "Т-11",
+      "source_description_excerpt": "Прочность готовой детали зависит от смолы и схемы укладки.Для ремонтного ламинированияТкань образует армирующий слой.",
+      "family_id": "fiberglass-cloth-tape-091",
+      "family_name": "конструкционная стеклоткань т-11 )"
+    },
+    {
+      "title": "Электроизоляционная стеклоткань Э3-200 ( 2 п.м. )",
+      "source_url": "https://polymax10.ru/catalog/steklotkan/steklotkan-elektroizolyacionnaya/3043/",
+      "category": "Стеклоткань и стеклолента",
+      "category_path": [
+        "Стеклоткань и стеклолента",
+        "Стеклоткань для лодки"
+      ],
+      "description": "Стекловолоконное армирование для композитов; ширину, тип и длину выбирают по геометрии проекта.",
+      "package_or_size_as_named": [
+        {
+          "value": "2",
+          "unit": "п.м.",
+          "as_in_title": "2 п.м."
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/664/66445c37428372cb6317c686c7b1090e.png",
+      "sku_as_listed": "Э3-200 (2п.м.)",
+      "model_as_named": "Э3-200",
+      "source_description_excerpt": "Пожарные характеристики пропитанной ткани и готовой конструкции подтверждаются отдельно.Универсальность примененияТкань подходит для армирования композитов при пропитке совместимой смолой.",
+      "family_id": "fiberglass-cloth-tape-094",
+      "family_name": "электроизоляционная стеклоткань э3-200 )"
+    },
+    {
+      "title": "Электроизоляционная стеклоткань Э3-200 ( 3 п.м. )",
+      "source_url": "https://polymax10.ru/catalog/steklotkan/steklotkan-elektroizolyacionnaya/3044/",
+      "category": "Стеклоткань и стеклолента",
+      "category_path": [
+        "Стеклоткань и стеклолента",
+        "Стеклоткань для лодки"
+      ],
+      "description": "Стекловолоконное армирование для композитов; ширину, тип и длину выбирают по геометрии проекта.",
+      "package_or_size_as_named": [
+        {
+          "value": "3",
+          "unit": "п.м.",
+          "as_in_title": "3 п.м."
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/240/2403ef98ed50d7bc39b26890054d1c34.png",
+      "sku_as_listed": "Э3-200 (3п.м.)",
+      "model_as_named": "Э3-200",
+      "source_description_excerpt": "Пожарные характеристики пропитанной ткани и готовой конструкции подтверждаются отдельно.Универсальность примененияТкань подходит для армирования композитов при пропитке совместимой смолой.",
+      "family_id": "fiberglass-cloth-tape-094",
+      "family_name": "электроизоляционная стеклоткань э3-200 )"
+    },
+    {
+      "title": "Стеклолента ЛЭС(Б) 100 метров (5 см. ширина)",
+      "source_url": "https://polymax10.ru/catalog/steklotkan/3063/",
+      "category": "Стеклоткань и стеклолента",
+      "category_path": [
+        "Стеклоткань и стеклолента",
+        "Стеклолента"
+      ],
+      "description": "Стекловолоконное армирование для композитов; ширину, тип и длину выбирают по геометрии проекта.",
+      "package_or_size_as_named": [
+        {
+          "value": "100",
+          "unit": "м",
+          "as_in_title": "100 метров"
+        }
+      ],
+      "dimensions_or_grade_as_named": [
+        "5 см"
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/3df/3dfbbb6f89c1ac7bd6e7cd0a7576d8d0.png",
+      "sku_as_listed": "ЛЭС(Б) 100 метров (5 см)",
+      "source_description_excerpt": "Преимущества стеклоленты ЛЭС(Б)Электроизоляционные свойстваСовместимость со смолами после подготовкиЭпоксидные, полиэфирные и винилэфирныеДолговечность и стойкость к внешним воздействиямДля промышленного и бытового применения",
+      "family_id": "fiberglass-cloth-tape-093",
+      "family_name": "стеклолента лэс(б) (5 см ширина)"
+    },
+    {
+      "title": "Стеклолента ЛЭС(Б) 20 метров (2 см ширина)",
+      "source_url": "https://polymax10.ru/catalog/steklotkan/3064/",
+      "category": "Стеклоткань и стеклолента",
+      "category_path": [
+        "Стеклоткань и стеклолента",
+        "Стеклолента"
+      ],
+      "description": "Стекловолоконное армирование для композитов; ширину, тип и длину выбирают по геометрии проекта.",
+      "package_or_size_as_named": [
+        {
+          "value": "20",
+          "unit": "м",
+          "as_in_title": "20 метров"
+        }
+      ],
+      "dimensions_or_grade_as_named": [
+        "2 см"
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/018/018e3a816e6963e18ace211a2283e8a5.png",
+      "sku_as_listed": "ЛЭС(Б) 20 метров (2 см)",
+      "source_description_excerpt": "Преимущества стеклоленты ЛЭС(Б)Электроизоляционные свойстваСовместимость со смолами после подготовкиЭпоксидные, полиэфирные и винилэфирныеДолговечность и стойкость к внешним воздействиямДля промышленного и бытового применения",
+      "family_id": "fiberglass-cloth-tape-092",
+      "family_name": "стеклолента лэс(б) (2 см ширина)"
+    },
+    {
+      "title": "Стеклолента ЛЭС(Б) 50 метров (2 см ширина)",
+      "source_url": "https://polymax10.ru/catalog/steklotkan/3065/",
+      "category": "Стеклоткань и стеклолента",
+      "category_path": [
+        "Стеклоткань и стеклолента",
+        "Стеклолента"
+      ],
+      "description": "Стекловолоконное армирование для композитов; ширину, тип и длину выбирают по геометрии проекта.",
+      "package_or_size_as_named": [
+        {
+          "value": "50",
+          "unit": "м",
+          "as_in_title": "50 метров"
+        }
+      ],
+      "dimensions_or_grade_as_named": [
+        "2 см"
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/4f8/4f8ca2a851287f539c31b9efbe8162ba.png",
+      "sku_as_listed": "ЛЭС(Б) 50 метров (2 см)",
+      "source_description_excerpt": "Преимущества стеклоленты ЛЭС(Б)Электроизоляционные свойстваСовместимость со смолами после подготовкиЭпоксидные, полиэфирные и винилэфирныеДолговечность и стойкость к внешним воздействиямДля промышленного и бытового применения",
+      "family_id": "fiberglass-cloth-tape-092",
+      "family_name": "стеклолента лэс(б) (2 см ширина)"
+    },
+    {
+      "title": "Стеклолента ЛЭС(Б) 5 метров (5 см ширина)",
+      "source_url": "https://polymax10.ru/catalog/steklotkan/steklolenta/3142/",
+      "category": "Стеклоткань и стеклолента",
+      "category_path": [
+        "Стеклоткань и стеклолента",
+        "Стеклолента"
+      ],
+      "description": "Стекловолоконное армирование для композитов; ширину, тип и длину выбирают по геометрии проекта.",
+      "package_or_size_as_named": [
+        {
+          "value": "5",
+          "unit": "м",
+          "as_in_title": "5 метров"
+        }
+      ],
+      "dimensions_or_grade_as_named": [
+        "5 см"
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/b4a/b4a1d6f5a8a277d6e0d8536dc126021a.png",
+      "sku_as_listed": "ЛЭС(Б) 5 метров (5 см)",
+      "source_description_excerpt": "Преимущества стеклоленты ЛЭС(Б)Электроизоляционные свойстваСовместимость со смолами после подготовкиЭпоксидные, полиэфирные и винилэфирныеДолговечность и стойкость к внешним воздействиямДля промышленного и бытового применения",
+      "family_id": "fiberglass-cloth-tape-093",
+      "family_name": "стеклолента лэс(б) (5 см ширина)"
+    },
+    {
+      "title": "Стеклолента ЛЭС(Б) 5 метров (2 см ширина)",
+      "source_url": "https://polymax10.ru/catalog/steklotkan/steklolenta/3143/",
+      "category": "Стеклоткань и стеклолента",
+      "category_path": [
+        "Стеклоткань и стеклолента",
+        "Стеклолента"
+      ],
+      "description": "Стекловолоконное армирование для композитов; ширину, тип и длину выбирают по геометрии проекта.",
+      "package_or_size_as_named": [
+        {
+          "value": "5",
+          "unit": "м",
+          "as_in_title": "5 метров"
+        }
+      ],
+      "dimensions_or_grade_as_named": [
+        "2 см"
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/052/052516f7e4e0d29590ee579457537f1a.png",
+      "sku_as_listed": "ЛЭС(Б) 5 метров (2 см)",
+      "source_description_excerpt": "Преимущества стеклоленты ЛЭС(Б)Электроизоляционные свойстваСовместимость со смолами после подготовкиЭпоксидные, полиэфирные и винилэфирныеДолговечность и стойкость к внешним воздействиямДля промышленного и бытового применения",
+      "family_id": "fiberglass-cloth-tape-092",
+      "family_name": "стеклолента лэс(б) (2 см ширина)"
+    },
+    {
+      "title": "Электроизоляционная стеклоткань Э3-200 (15 п.м.)",
+      "source_url": "https://polymax10.ru/catalog/steklotkan/steklotkan-elektroizolyacionnaya/3164/",
+      "category": "Стеклоткань и стеклолента",
+      "category_path": [
+        "Стеклоткань и стеклолента",
+        "Стеклоткань для лодки"
+      ],
+      "description": "Стекловолоконное армирование для композитов; ширину, тип и длину выбирают по геометрии проекта.",
+      "package_or_size_as_named": [
+        {
+          "value": "15",
+          "unit": "п.м.",
+          "as_in_title": "15 п.м."
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/6f6/pbcu82th4bygg6pkhgl9bm2j7xrkd3k9.png",
+      "sku_as_listed": "Э3-200 (15 п.м.)",
+      "model_as_named": "Э3-200",
+      "source_description_excerpt": "Пожарные характеристики пропитанной ткани и готовой конструкции подтверждаются отдельно.Универсальность примененияТкань подходит для армирования композитов при пропитке совместимой смолой.",
+      "family_id": "fiberglass-cloth-tape-094",
+      "family_name": "электроизоляционная стеклоткань э3-200 )"
+    },
+    {
+      "title": "Электроизоляционная стеклоткань Э3-200 (100 п.м.)",
+      "source_url": "https://polymax10.ru/catalog/steklotkan/steklotkan-elektroizolyacionnaya/3165/",
+      "category": "Стеклоткань и стеклолента",
+      "category_path": [
+        "Стеклоткань и стеклолента",
+        "Стеклоткань для лодки"
+      ],
+      "description": "Стекловолоконное армирование для композитов; ширину, тип и длину выбирают по геометрии проекта.",
+      "package_or_size_as_named": [
+        {
+          "value": "100",
+          "unit": "п.м.",
+          "as_in_title": "100 п.м."
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/ad8/ngvnmd0cdbvbf5aw5kr7extq7zen8asa.png",
+      "sku_as_listed": "Э3-200 (100 п.м.)",
+      "model_as_named": "Э3-200",
+      "source_description_excerpt": "Пожарные характеристики пропитанной ткани и готовой конструкции подтверждаются отдельно.Универсальность примененияТкань подходит для армирования композитов при пропитке совместимой смолой.",
+      "family_id": "fiberglass-cloth-tape-094",
+      "family_name": "электроизоляционная стеклоткань э3-200 )"
+    }
+  ]
+}

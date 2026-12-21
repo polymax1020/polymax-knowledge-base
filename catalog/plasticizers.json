@@ -1,0 +1,285 @@
+{
+  "category": "Пластификатор",
+  "date": "2026-12-21",
+  "count": 8,
+  "families": [
+    {
+      "id": "plasticizers-072",
+      "name": "пластификатор дбф )",
+      "category": "Пластификатор",
+      "variants": [
+        {
+          "title": "Пластификатор ДБФ (100 гр)",
+          "source_url": "https://polymax10.ru/catalog/plastifikator/657/",
+          "package_or_size_as_named": [
+            {
+              "value": "100",
+              "unit": "г",
+              "as_in_title": "100 гр"
+            }
+          ]
+        },
+        {
+          "title": "Пластификатор ДБФ (250 гр)",
+          "source_url": "https://polymax10.ru/catalog/plastifikator/651/",
+          "package_or_size_as_named": [
+            {
+              "value": "250",
+              "unit": "г",
+              "as_in_title": "250 гр"
+            }
+          ]
+        },
+        {
+          "title": "Пластификатор ДБФ (500 гр)",
+          "source_url": "https://polymax10.ru/catalog/plastifikator/627/",
+          "package_or_size_as_named": [
+            {
+              "value": "500",
+              "unit": "г",
+              "as_in_title": "500 гр"
+            }
+          ]
+        },
+        {
+          "title": "Пластификатор ДБФ (1 кг)",
+          "source_url": "https://polymax10.ru/catalog/plastifikator/3149/",
+          "package_or_size_as_named": [
+            {
+              "value": "1",
+              "unit": "кг",
+              "as_in_title": "1 кг"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "plasticizers-073",
+      "name": "пластификатор дэг-1 )",
+      "category": "Пластификатор",
+      "variants": [
+        {
+          "title": "Пластификатор ДЭГ-1 (100 гр)",
+          "source_url": "https://polymax10.ru/catalog/plastifikator/647/",
+          "package_or_size_as_named": [
+            {
+              "value": "100",
+              "unit": "г",
+              "as_in_title": "100 гр"
+            }
+          ]
+        },
+        {
+          "title": "Пластификатор ДЭГ-1 (250 гр)",
+          "source_url": "https://polymax10.ru/catalog/plastifikator/644/",
+          "package_or_size_as_named": [
+            {
+              "value": "250",
+              "unit": "г",
+              "as_in_title": "250 гр"
+            }
+          ]
+        },
+        {
+          "title": "Пластификатор ДЭГ-1 (500 гр)",
+          "source_url": "https://polymax10.ru/catalog/plastifikator/633/",
+          "package_or_size_as_named": [
+            {
+              "value": "500",
+              "unit": "г",
+              "as_in_title": "500 гр"
+            }
+          ]
+        },
+        {
+          "title": "Пластификатор ДЭГ-1 (1 кг)",
+          "source_url": "https://polymax10.ru/catalog/plastifikator/3150/",
+          "package_or_size_as_named": [
+            {
+              "value": "1",
+              "unit": "кг",
+              "as_in_title": "1 кг"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "products": [
+    {
+      "title": "Пластификатор ДБФ (500 гр)",
+      "source_url": "https://polymax10.ru/catalog/plastifikator/627/",
+      "category": "Пластификатор",
+      "category_path": [
+        "Пластификатор"
+      ],
+      "description": "Добавка для совместимой полимерной системы; дозирование уточняют по документации.",
+      "package_or_size_as_named": [
+        {
+          "value": "500",
+          "unit": "г",
+          "as_in_title": "500 гр"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/387/k5ksvos5p2ixe9yidm5x49xppsyb2cof.png",
+      "model_as_named": "ДБФ",
+      "source_description_excerpt": "Пластификатор ДБФ используется при изготовлении конструкционных стеклопластиков, для придания эластичности изделиям.",
+      "family_id": "plasticizers-072",
+      "family_name": "пластификатор дбф )"
+    },
+    {
+      "title": "Пластификатор ДЭГ-1 (500 гр)",
+      "source_url": "https://polymax10.ru/catalog/plastifikator/633/",
+      "category": "Пластификатор",
+      "category_path": [
+        "Пластификатор"
+      ],
+      "description": "Добавка для совместимой полимерной системы; дозирование уточняют по документации.",
+      "package_or_size_as_named": [
+        {
+          "value": "500",
+          "unit": "г",
+          "as_in_title": "500 гр"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/c42/7an35c82ggm4or8koan20zuvd8jqxmm9.png",
+      "sku_as_listed": "ДЭГ-1 500",
+      "model_as_named": "ДЭГ-1",
+      "source_description_excerpt": "Важно учитывать, что при увеличении пластичности обычно снижается механическая прочность изделия.",
+      "family_id": "plasticizers-073",
+      "family_name": "пластификатор дэг-1 )"
+    },
+    {
+      "title": "Пластификатор ДЭГ-1 (250 гр)",
+      "source_url": "https://polymax10.ru/catalog/plastifikator/644/",
+      "category": "Пластификатор",
+      "category_path": [
+        "Пластификатор"
+      ],
+      "description": "Добавка для совместимой полимерной системы; дозирование уточняют по документации.",
+      "package_or_size_as_named": [
+        {
+          "value": "250",
+          "unit": "г",
+          "as_in_title": "250 гр"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/752/662iiyz9m87glm3rwm65zecmlrm3daxp.png",
+      "sku_as_listed": "ДЭГ-1 250",
+      "model_as_named": "ДЭГ-1",
+      "source_description_excerpt": "Важно учитывать, что при увеличении пластичности обычно снижается механическая прочность изделия.",
+      "family_id": "plasticizers-073",
+      "family_name": "пластификатор дэг-1 )"
+    },
+    {
+      "title": "Пластификатор ДЭГ-1 (100 гр)",
+      "source_url": "https://polymax10.ru/catalog/plastifikator/647/",
+      "category": "Пластификатор",
+      "category_path": [
+        "Пластификатор"
+      ],
+      "description": "Добавка для совместимой полимерной системы; дозирование уточняют по документации.",
+      "package_or_size_as_named": [
+        {
+          "value": "100",
+          "unit": "г",
+          "as_in_title": "100 гр"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/f1c/f1c3e3511a269d4bfe3ffbf93270eea9.png",
+      "sku_as_listed": "ДЭГ-1 100",
+      "model_as_named": "ДЭГ-1",
+      "source_description_excerpt": "Важно учитывать, что при увеличении пластичности обычно снижается механическая прочность изделия.",
+      "family_id": "plasticizers-073",
+      "family_name": "пластификатор дэг-1 )"
+    },
+    {
+      "title": "Пластификатор ДБФ (250 гр)",
+      "source_url": "https://polymax10.ru/catalog/plastifikator/651/",
+      "category": "Пластификатор",
+      "category_path": [
+        "Пластификатор"
+      ],
+      "description": "Добавка для совместимой полимерной системы; дозирование уточняют по документации.",
+      "package_or_size_as_named": [
+        {
+          "value": "250",
+          "unit": "г",
+          "as_in_title": "250 гр"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/f1b/94fe591xsjoy3wp7i2lz607o20pef550.png",
+      "sku_as_listed": "ДБФ 250",
+      "model_as_named": "ДБФ",
+      "source_description_excerpt": "Пластификатор ДБФ используется при изготовлении конструкционных стеклопластиков, для придания эластичности изделиям.",
+      "family_id": "plasticizers-072",
+      "family_name": "пластификатор дбф )"
+    },
+    {
+      "title": "Пластификатор ДБФ (100 гр)",
+      "source_url": "https://polymax10.ru/catalog/plastifikator/657/",
+      "category": "Пластификатор",
+      "category_path": [
+        "Пластификатор"
+      ],
+      "description": "Добавка для совместимой полимерной системы; дозирование уточняют по документации.",
+      "package_or_size_as_named": [
+        {
+          "value": "100",
+          "unit": "г",
+          "as_in_title": "100 гр"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/85a/85a7490e6cadf92218cfbd6a98d53b41.png",
+      "sku_as_listed": "ДБФ 100",
+      "model_as_named": "ДБФ",
+      "source_description_excerpt": "Пластификатор ДБФ используется при изготовлении конструкционных стеклопластиков, для придания эластичности изделиям.",
+      "family_id": "plasticizers-072",
+      "family_name": "пластификатор дбф )"
+    },
+    {
+      "title": "Пластификатор ДБФ (1 кг)",
+      "source_url": "https://polymax10.ru/catalog/plastifikator/3149/",
+      "category": "Пластификатор",
+      "category_path": [
+        "Пластификатор"
+      ],
+      "description": "Добавка для совместимой полимерной системы; дозирование уточняют по документации.",
+      "package_or_size_as_named": [
+        {
+          "value": "1",
+          "unit": "кг",
+          "as_in_title": "1 кг"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/479/nwdyxaso1p64jyqt8l05mj5b0v392l4i.png",
+      "model_as_named": "ДБФ",
+      "source_description_excerpt": "Пластификатор ДБФ используется при изготовлении конструкционных стеклопластиков, для придания эластичности изделиям.",
+      "family_id": "plasticizers-072",
+      "family_name": "пластификатор дбф )"
+    },
+    {
+      "title": "Пластификатор ДЭГ-1 (1 кг)",
+      "source_url": "https://polymax10.ru/catalog/plastifikator/3150/",
+      "category": "Пластификатор",
+      "category_path": [
+        "Пластификатор"
+      ],
+      "description": "Добавка для совместимой полимерной системы; дозирование уточняют по документации.",
+      "package_or_size_as_named": [
+        {
+          "value": "1",
+          "unit": "кг",
+          "as_in_title": "1 кг"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/3fa/5ri0rn0g5p1xjjg7c18obe97f6vbb2ca.png",
+      "sku_as_listed": "ДЭГ-1 1 кг",
+      "model_as_named": "ДЭГ-1",
+      "source_description_excerpt": "Важно учитывать, что при увеличении пластичности обычно снижается механическая прочность изделия.",
+      "family_id": "plasticizers-073",
+      "family_name": "пластификатор дэг-1 )"
+    }
+  ]
+}

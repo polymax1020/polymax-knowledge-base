@@ -1,0 +1,697 @@
+{
+  "category": "Жидкий пластик",
+  "date": "2026-12-21",
+  "count": 20,
+  "families": [
+    {
+      "id": "casting-plastics-003",
+      "name": "MAX-CAST",
+      "category": "Жидкий пластик",
+      "variants": [
+        {
+          "title": "Жидкий заливочной пластик MAX-CAST 1 кг",
+          "source_url": "https://polymax10.ru/catalog/zhidkij-plastik/3115/",
+          "package_or_size_as_named": [
+            {
+              "value": "1",
+              "unit": "кг",
+              "as_in_title": "1 кг"
+            }
+          ]
+        },
+        {
+          "title": "Жидкий заливочной пластик MAX-CAST 2 кг",
+          "source_url": "https://polymax10.ru/catalog/zhidkij-plastik/3116/",
+          "package_or_size_as_named": [
+            {
+              "value": "2",
+              "unit": "кг",
+              "as_in_title": "2 кг"
+            }
+          ]
+        },
+        {
+          "title": "Жидкий заливочной пластик MAX-CAST 6 кг",
+          "source_url": "https://polymax10.ru/catalog/zhidkij-plastik/3117/",
+          "package_or_size_as_named": [
+            {
+              "value": "6",
+              "unit": "кг",
+              "as_in_title": "6 кг"
+            }
+          ]
+        },
+        {
+          "title": "Жидкий заливочной пластик MAX-CAST 10 кг",
+          "source_url": "https://polymax10.ru/catalog/zhidkij-plastik/zhidkiy_zalivochnyy_plastik_max_cast/3118/",
+          "package_or_size_as_named": [
+            {
+              "value": "10",
+              "unit": "кг",
+              "as_in_title": "10 кг"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "casting-plastics-004",
+      "name": "Poly Art",
+      "category": "Жидкий пластик",
+      "variants": [
+        {
+          "title": "жидкий пластик Poly Art 640 гр.",
+          "source_url": "https://polymax10.ru/catalog/zhidkij-plastik/zhidkij-plastik-obshhego-naznacheniya-poly-art/714/",
+          "package_or_size_as_named": [
+            {
+              "value": "640",
+              "unit": "г",
+              "as_in_title": "640 гр."
+            }
+          ]
+        },
+        {
+          "title": "жидкий пластик Poly Art 1,6 кг.",
+          "source_url": "https://polymax10.ru/catalog/zhidkij-plastik/zhidkij-plastik-obshhego-naznacheniya-poly-art/804/",
+          "package_or_size_as_named": [
+            {
+              "value": "1.6",
+              "unit": "кг",
+              "as_in_title": "1,6 кг"
+            }
+          ]
+        },
+        {
+          "title": "жидкий пластик Poly Art 3,2 кг.",
+          "source_url": "https://polymax10.ru/catalog/zhidkij-plastik/zhidkij-plastik-obshhego-naznacheniya-poly-art/778/",
+          "package_or_size_as_named": [
+            {
+              "value": "3.2",
+              "unit": "кг",
+              "as_in_title": "3,2 кг"
+            }
+          ]
+        },
+        {
+          "title": "жидкий пластик Poly Art 8 кг.",
+          "source_url": "https://polymax10.ru/catalog/zhidkij-plastik/zhidkij-plastik-obshhego-naznacheniya-poly-art/822/",
+          "package_or_size_as_named": [
+            {
+              "value": "8",
+              "unit": "кг",
+              "as_in_title": "8 кг"
+            }
+          ]
+        },
+        {
+          "title": "жидкий пластик Poly Art 16 кг.",
+          "source_url": "https://polymax10.ru/catalog/zhidkij-plastik/692/",
+          "package_or_size_as_named": [
+            {
+              "value": "16",
+              "unit": "кг",
+              "as_in_title": "16 кг"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "casting-plastics-005",
+      "name": "Poly Art Fast",
+      "category": "Жидкий пластик",
+      "variants": [
+        {
+          "title": "Жидкий пластик серии Poly Art Fast 640 гр",
+          "source_url": "https://polymax10.ru/catalog/zhidkij-plastik/zhidkij-plastik-uluchshennyh-harakteristik/841/",
+          "package_or_size_as_named": [
+            {
+              "value": "640",
+              "unit": "г",
+              "as_in_title": "640 гр"
+            }
+          ]
+        },
+        {
+          "title": "Жидкий пластик серии Poly Art Fast 1,6 кг",
+          "source_url": "https://polymax10.ru/catalog/zhidkij-plastik/zhidkij-plastik-uluchshennyh-harakteristik/771/",
+          "package_or_size_as_named": [
+            {
+              "value": "1.6",
+              "unit": "кг",
+              "as_in_title": "1,6 кг"
+            }
+          ]
+        },
+        {
+          "title": "Жидкий пластик серии Poly Art Fast 3,2 кг",
+          "source_url": "https://polymax10.ru/catalog/zhidkij-plastik/zhidkij-plastik-uluchshennyh-harakteristik/792/",
+          "package_or_size_as_named": [
+            {
+              "value": "3.2",
+              "unit": "кг",
+              "as_in_title": "3,2 кг"
+            }
+          ]
+        },
+        {
+          "title": "Жидкий пластик серии Poly Art Fast 8 кг",
+          "source_url": "https://polymax10.ru/catalog/zhidkij-plastik/731/",
+          "package_or_size_as_named": [
+            {
+              "value": "8",
+              "unit": "кг",
+              "as_in_title": "8 кг"
+            }
+          ]
+        },
+        {
+          "title": "Жидкий пластик серии Poly Art Fast 16 кг",
+          "source_url": "https://polymax10.ru/catalog/zhidkij-plastik/602/",
+          "package_or_size_as_named": [
+            {
+              "value": "16",
+              "unit": "кг",
+              "as_in_title": "16 кг"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "casting-plastics-006",
+      "name": "Poly Art Rotary",
+      "category": "Жидкий пластик",
+      "variants": [
+        {
+          "title": "Жидкий ротационный пластик Poly Art Rotary 640 гр.",
+          "source_url": "https://polymax10.ru/catalog/zhidkij-plastik/rotacionnyi-plastik/998/",
+          "package_or_size_as_named": [
+            {
+              "value": "640",
+              "unit": "г",
+              "as_in_title": "640 гр."
+            }
+          ]
+        },
+        {
+          "title": "Жидкий ротационный пластик Poly Art Rotary 1,6 кг.",
+          "source_url": "https://polymax10.ru/catalog/zhidkij-plastik/rotacionnyi-plastik/999/",
+          "package_or_size_as_named": [
+            {
+              "value": "1.6",
+              "unit": "кг",
+              "as_in_title": "1,6 кг"
+            }
+          ]
+        },
+        {
+          "title": "Жидкий ротационный пластик Poly Art Rotary 3,2 кг.",
+          "source_url": "https://polymax10.ru/catalog/zhidkij-plastik/rotacionnyi-plastik/1000/",
+          "package_or_size_as_named": [
+            {
+              "value": "3.2",
+              "unit": "кг",
+              "as_in_title": "3,2 кг"
+            }
+          ]
+        },
+        {
+          "title": "Жидкий ротационный пластик Poly Art Rotary 8 кг.",
+          "source_url": "https://polymax10.ru/catalog/zhidkij-plastik/rotacionnyi-plastik/1001/",
+          "package_or_size_as_named": [
+            {
+              "value": "8",
+              "unit": "кг",
+              "as_in_title": "8 кг"
+            }
+          ]
+        },
+        {
+          "title": "Жидкий ротационный пластик Poly Art Rotary 16 кг.",
+          "source_url": "https://polymax10.ru/catalog/zhidkij-plastik/rotacionnyi-plastik/1002/",
+          "package_or_size_as_named": [
+            {
+              "value": "16",
+              "unit": "кг",
+              "as_in_title": "16 кг"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "products": [
+    {
+      "title": "Жидкий пластик серии Poly Art Fast 16 кг",
+      "source_url": "https://polymax10.ru/catalog/zhidkij-plastik/602/",
+      "category": "Жидкий пластик",
+      "category_path": [
+        "Жидкий пластик",
+        "Жидкий пластик Poly Art Fast"
+      ],
+      "description": "Poly Art Fast — жидкий пластик для быстрого цикла литья.",
+      "package_or_size_as_named": [
+        {
+          "value": "16",
+          "unit": "кг",
+          "as_in_title": "16 кг"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/191/dv0lpvbqssz7ael1do21m2p9yxfo2dv0.png",
+      "sku_as_listed": "PAF 16",
+      "model_as_named": "Poly Art Fast",
+      "source_description_excerpt": "Подходит для небольших серий, если сухая форма и инструменты готовы до смешивания.",
+      "family_id": "casting-plastics-005",
+      "family_name": "Poly Art Fast"
+    },
+    {
+      "title": "жидкий пластик Poly Art 16 кг.",
+      "source_url": "https://polymax10.ru/catalog/zhidkij-plastik/692/",
+      "category": "Жидкий пластик",
+      "category_path": [
+        "Жидкий пластик",
+        "Жидкий пластик Poly Art"
+      ],
+      "description": "Poly Art — литьевой пластик общего назначения.",
+      "package_or_size_as_named": [
+        {
+          "value": "16",
+          "unit": "кг",
+          "as_in_title": "16 кг"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/e3a/orfhxy9zgcwlkg88e63bn7j5l2mxzb88.png",
+      "sku_as_listed": "PA 16",
+      "model_as_named": "Poly Art",
+      "source_description_excerpt": "Его выбирают для работ, где важно передать мелкий рельеф: надписи на сувенирах, фактуру декоративных накладок или небольшие детали прототипа.",
+      "family_id": "casting-plastics-004",
+      "family_name": "Poly Art"
+    },
+    {
+      "title": "жидкий пластик Poly Art 640 гр.",
+      "source_url": "https://polymax10.ru/catalog/zhidkij-plastik/zhidkij-plastik-obshhego-naznacheniya-poly-art/714/",
+      "category": "Жидкий пластик",
+      "category_path": [
+        "Жидкий пластик",
+        "Жидкий пластик Poly Art"
+      ],
+      "description": "Poly Art — литьевой пластик общего назначения.",
+      "package_or_size_as_named": [
+        {
+          "value": "640",
+          "unit": "г",
+          "as_in_title": "640 гр."
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/bcc/2s442yqxi40i5cc9ekocbwbxjzlmyb8f.png",
+      "sku_as_listed": "Poly Art 0.64",
+      "model_as_named": "Poly Art",
+      "source_description_excerpt": "Его выбирают для работ, где важно передать мелкий рельеф: надписи на сувенирах, фактуру декоративных накладок или небольшие детали прототипа.",
+      "family_id": "casting-plastics-004",
+      "family_name": "Poly Art"
+    },
+    {
+      "title": "Жидкий пластик Poly Art 1,6 кг в наборе",
+      "source_url": "https://polymax10.ru/catalog/zhidkij-plastik/726/",
+      "category": "Жидкий пластик",
+      "category_path": [
+        "Жидкий пластик",
+        "Жидкий пластик Poly Art"
+      ],
+      "description": "Poly Art — литьевой пластик общего назначения.",
+      "package_or_size_as_named": [
+        {
+          "value": "1.6",
+          "unit": "кг",
+          "as_in_title": "1,6 кг"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/2ee/2ee43ce1648dfd9942440ea177ff95c3.png",
+      "sku_as_listed": "Poly Art 1,6 кг в наборе",
+      "source_description_excerpt": "Poly Art – двухкомпонентный жидкий пластик для литья"
+    },
+    {
+      "title": "Жидкий пластик серии Poly Art Fast 8 кг",
+      "source_url": "https://polymax10.ru/catalog/zhidkij-plastik/731/",
+      "category": "Жидкий пластик",
+      "category_path": [
+        "Жидкий пластик",
+        "Жидкий пластик Poly Art Fast"
+      ],
+      "description": "Poly Art Fast — жидкий пластик для быстрого цикла литья.",
+      "package_or_size_as_named": [
+        {
+          "value": "8",
+          "unit": "кг",
+          "as_in_title": "8 кг"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/f90/s51hsdnfh2sh7m6seog6aebpd6k0mkxr.png",
+      "sku_as_listed": "PAF 8",
+      "model_as_named": "Poly Art Fast",
+      "source_description_excerpt": "Подходит для небольших серий, если сухая форма и инструменты готовы до смешивания.",
+      "family_id": "casting-plastics-005",
+      "family_name": "Poly Art Fast"
+    },
+    {
+      "title": "Жидкий пластик серии Poly Art Fast 1,6 кг",
+      "source_url": "https://polymax10.ru/catalog/zhidkij-plastik/zhidkij-plastik-uluchshennyh-harakteristik/771/",
+      "category": "Жидкий пластик",
+      "category_path": [
+        "Жидкий пластик",
+        "Жидкий пластик Poly Art Fast"
+      ],
+      "description": "Poly Art Fast — жидкий пластик для быстрого цикла литья.",
+      "package_or_size_as_named": [
+        {
+          "value": "1.6",
+          "unit": "кг",
+          "as_in_title": "1,6 кг"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/554/zux6huce21jao23lwa6tfa2x8h70g6wv.png",
+      "sku_as_listed": "PAF 1.6",
+      "model_as_named": "Poly Art Fast",
+      "source_description_excerpt": "Подходит для небольших серий, если сухая форма и инструменты готовы до смешивания.",
+      "family_id": "casting-plastics-005",
+      "family_name": "Poly Art Fast"
+    },
+    {
+      "title": "жидкий пластик Poly Art 3,2 кг.",
+      "source_url": "https://polymax10.ru/catalog/zhidkij-plastik/zhidkij-plastik-obshhego-naznacheniya-poly-art/778/",
+      "category": "Жидкий пластик",
+      "category_path": [
+        "Жидкий пластик",
+        "Жидкий пластик Poly Art"
+      ],
+      "description": "Poly Art — литьевой пластик общего назначения.",
+      "package_or_size_as_named": [
+        {
+          "value": "3.2",
+          "unit": "кг",
+          "as_in_title": "3,2 кг"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/0a1/8dwjwrd3rxtycbzyl7jgm1ru1x0cvm9l.png",
+      "sku_as_listed": "Poly Art 3.2",
+      "model_as_named": "Poly Art",
+      "source_description_excerpt": "Его выбирают для работ, где важно передать мелкий рельеф: надписи на сувенирах, фактуру декоративных накладок или небольшие детали прототипа.",
+      "family_id": "casting-plastics-004",
+      "family_name": "Poly Art"
+    },
+    {
+      "title": "Жидкий пластик серии Poly Art Fast 3,2 кг",
+      "source_url": "https://polymax10.ru/catalog/zhidkij-plastik/zhidkij-plastik-uluchshennyh-harakteristik/792/",
+      "category": "Жидкий пластик",
+      "category_path": [
+        "Жидкий пластик",
+        "Жидкий пластик Poly Art Fast"
+      ],
+      "description": "Poly Art Fast — жидкий пластик для быстрого цикла литья.",
+      "package_or_size_as_named": [
+        {
+          "value": "3.2",
+          "unit": "кг",
+          "as_in_title": "3,2 кг"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/8cf/w99u4lywfx343e2xj866f9aj2nu7qip0.png",
+      "model_as_named": "Poly Art Fast",
+      "source_description_excerpt": "Подходит для небольших серий, если сухая форма и инструменты готовы до смешивания.",
+      "family_id": "casting-plastics-005",
+      "family_name": "Poly Art Fast"
+    },
+    {
+      "title": "жидкий пластик Poly Art 1,6 кг.",
+      "source_url": "https://polymax10.ru/catalog/zhidkij-plastik/zhidkij-plastik-obshhego-naznacheniya-poly-art/804/",
+      "category": "Жидкий пластик",
+      "category_path": [
+        "Жидкий пластик",
+        "Жидкий пластик Poly Art"
+      ],
+      "description": "Poly Art — литьевой пластик общего назначения.",
+      "package_or_size_as_named": [
+        {
+          "value": "1.6",
+          "unit": "кг",
+          "as_in_title": "1,6 кг"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/01a/vrp0o8o7qgkn21coqdvu1eo07x38ftx7.png",
+      "sku_as_listed": "Poly Art 1,6 кг",
+      "model_as_named": "Poly Art",
+      "source_description_excerpt": "Его выбирают для работ, где важно передать мелкий рельеф: надписи на сувенирах, фактуру декоративных накладок или небольшие детали прототипа.",
+      "family_id": "casting-plastics-004",
+      "family_name": "Poly Art"
+    },
+    {
+      "title": "жидкий пластик Poly Art 8 кг.",
+      "source_url": "https://polymax10.ru/catalog/zhidkij-plastik/zhidkij-plastik-obshhego-naznacheniya-poly-art/822/",
+      "category": "Жидкий пластик",
+      "category_path": [
+        "Жидкий пластик",
+        "Жидкий пластик Poly Art"
+      ],
+      "description": "Poly Art — литьевой пластик общего назначения.",
+      "package_or_size_as_named": [
+        {
+          "value": "8",
+          "unit": "кг",
+          "as_in_title": "8 кг"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/d71/urptuaqshsh2j3lpotnl96rlru075i2e.png",
+      "sku_as_listed": "Poly Art 8",
+      "model_as_named": "Poly Art",
+      "source_description_excerpt": "Его выбирают для работ, где важно передать мелкий рельеф: надписи на сувенирах, фактуру декоративных накладок или небольшие детали прототипа.",
+      "family_id": "casting-plastics-004",
+      "family_name": "Poly Art"
+    },
+    {
+      "title": "Жидкий пластик серии Poly Art Fast 640 гр",
+      "source_url": "https://polymax10.ru/catalog/zhidkij-plastik/zhidkij-plastik-uluchshennyh-harakteristik/841/",
+      "category": "Жидкий пластик",
+      "category_path": [
+        "Жидкий пластик",
+        "Жидкий пластик Poly Art Fast"
+      ],
+      "description": "Poly Art Fast — жидкий пластик для быстрого цикла литья.",
+      "package_or_size_as_named": [
+        {
+          "value": "640",
+          "unit": "г",
+          "as_in_title": "640 гр"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/065/53h9cb3nrwnilvn2v35wyl5jzwzxq5sk.png",
+      "sku_as_listed": "PAF 640",
+      "model_as_named": "Poly Art Fast",
+      "source_description_excerpt": "Подходит для небольших серий, если сухая форма и инструменты готовы до смешивания.",
+      "family_id": "casting-plastics-005",
+      "family_name": "Poly Art Fast"
+    },
+    {
+      "title": "Жидкий ротационный пластик Poly Art Rotary 640 гр.",
+      "source_url": "https://polymax10.ru/catalog/zhidkij-plastik/rotacionnyi-plastik/998/",
+      "category": "Жидкий пластик",
+      "category_path": [
+        "Жидкий пластик"
+      ],
+      "description": "Poly Art Rotary — пластик для ротационного литья полых изделий.",
+      "package_or_size_as_named": [
+        {
+          "value": "640",
+          "unit": "г",
+          "as_in_title": "640 гр."
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/1d0/39tbvvju9mxe4h9pzrzf4gx9jeyz7tp0.png",
+      "sku_as_listed": "PAR 640",
+      "model_as_named": "Poly Art Rotary",
+      "source_description_excerpt": "Смесь распределяют по внутренним стенкам вращающейся формы.",
+      "family_id": "casting-plastics-006",
+      "family_name": "Poly Art Rotary"
+    },
+    {
+      "title": "Жидкий ротационный пластик Poly Art Rotary 1,6 кг.",
+      "source_url": "https://polymax10.ru/catalog/zhidkij-plastik/rotacionnyi-plastik/999/",
+      "category": "Жидкий пластик",
+      "category_path": [
+        "Жидкий пластик"
+      ],
+      "description": "Poly Art Rotary — пластик для ротационного литья полых изделий.",
+      "package_or_size_as_named": [
+        {
+          "value": "1.6",
+          "unit": "кг",
+          "as_in_title": "1,6 кг"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/72f/epk2hkx9shemvqj580t6c5gwtkztnd8a.png",
+      "sku_as_listed": "PAR 1.6",
+      "model_as_named": "Poly Art Rotary",
+      "source_description_excerpt": "Смесь распределяют по внутренним стенкам вращающейся формы.",
+      "family_id": "casting-plastics-006",
+      "family_name": "Poly Art Rotary"
+    },
+    {
+      "title": "Жидкий ротационный пластик Poly Art Rotary 3,2 кг.",
+      "source_url": "https://polymax10.ru/catalog/zhidkij-plastik/rotacionnyi-plastik/1000/",
+      "category": "Жидкий пластик",
+      "category_path": [
+        "Жидкий пластик"
+      ],
+      "description": "Poly Art Rotary — пластик для ротационного литья полых изделий.",
+      "package_or_size_as_named": [
+        {
+          "value": "3.2",
+          "unit": "кг",
+          "as_in_title": "3,2 кг"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/41b/qpk4d15npslwu4h72ebcyfihpy2lvt9d.png",
+      "sku_as_listed": "PAR 3.2",
+      "model_as_named": "Poly Art Rotary",
+      "source_description_excerpt": "Смесь распределяют по внутренним стенкам вращающейся формы.",
+      "family_id": "casting-plastics-006",
+      "family_name": "Poly Art Rotary"
+    },
+    {
+      "title": "Жидкий ротационный пластик Poly Art Rotary 8 кг.",
+      "source_url": "https://polymax10.ru/catalog/zhidkij-plastik/rotacionnyi-plastik/1001/",
+      "category": "Жидкий пластик",
+      "category_path": [
+        "Жидкий пластик"
+      ],
+      "description": "Poly Art Rotary — пластик для ротационного литья полых изделий.",
+      "package_or_size_as_named": [
+        {
+          "value": "8",
+          "unit": "кг",
+          "as_in_title": "8 кг"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/258/r6u25yxmgb880cdseb3fwqyeg62pu08d.png",
+      "sku_as_listed": "PAR 8",
+      "model_as_named": "Poly Art Rotary",
+      "source_description_excerpt": "Смесь распределяют по внутренним стенкам вращающейся формы.",
+      "family_id": "casting-plastics-006",
+      "family_name": "Poly Art Rotary"
+    },
+    {
+      "title": "Жидкий ротационный пластик Poly Art Rotary 16 кг.",
+      "source_url": "https://polymax10.ru/catalog/zhidkij-plastik/rotacionnyi-plastik/1002/",
+      "category": "Жидкий пластик",
+      "category_path": [
+        "Жидкий пластик"
+      ],
+      "description": "Poly Art Rotary — пластик для ротационного литья полых изделий.",
+      "package_or_size_as_named": [
+        {
+          "value": "16",
+          "unit": "кг",
+          "as_in_title": "16 кг"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/32f/38z433cqvv0wm1u5e7de47emuk46kkwg.png",
+      "sku_as_listed": "PAR 16",
+      "model_as_named": "Poly Art Rotary",
+      "source_description_excerpt": "Смесь распределяют по внутренним стенкам вращающейся формы.",
+      "family_id": "casting-plastics-006",
+      "family_name": "Poly Art Rotary"
+    },
+    {
+      "title": "Жидкий заливочной пластик MAX-CAST 1 кг",
+      "source_url": "https://polymax10.ru/catalog/zhidkij-plastik/3115/",
+      "category": "Жидкий пластик",
+      "category_path": [
+        "Жидкий пластик",
+        "Жидкий заливочный пластик MAX-CAST"
+      ],
+      "description": "MAX-CAST — заливочный пластик; условия работы уточняйте по документации.",
+      "package_or_size_as_named": [
+        {
+          "value": "1",
+          "unit": "кг",
+          "as_in_title": "1 кг"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/18c/18c58f74fffb52bab7a3d15ece409301.png",
+      "sku_as_listed": "MAX-CAST 1кг",
+      "model_as_named": "MAX-CAST",
+      "source_description_excerpt": "MAX-CAST Заливочный двухкомпонентный полиуретановый пластик комнатного отверждения.",
+      "family_id": "casting-plastics-003",
+      "family_name": "MAX-CAST"
+    },
+    {
+      "title": "Жидкий заливочной пластик MAX-CAST 2 кг",
+      "source_url": "https://polymax10.ru/catalog/zhidkij-plastik/3116/",
+      "category": "Жидкий пластик",
+      "category_path": [
+        "Жидкий пластик",
+        "Жидкий заливочный пластик MAX-CAST"
+      ],
+      "description": "MAX-CAST — заливочный пластик; условия работы уточняйте по документации.",
+      "package_or_size_as_named": [
+        {
+          "value": "2",
+          "unit": "кг",
+          "as_in_title": "2 кг"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/3be/3bed03173f88d53dff1fedfebdbd357e.png",
+      "sku_as_listed": "MAX-CAST 2кг",
+      "model_as_named": "MAX-CAST",
+      "source_description_excerpt": "MAX-CAST Заливочный двухкомпонентный полиуретановый пластик комнатного отверждения.",
+      "family_id": "casting-plastics-003",
+      "family_name": "MAX-CAST"
+    },
+    {
+      "title": "Жидкий заливочной пластик MAX-CAST 6 кг",
+      "source_url": "https://polymax10.ru/catalog/zhidkij-plastik/3117/",
+      "category": "Жидкий пластик",
+      "category_path": [
+        "Жидкий пластик",
+        "Жидкий заливочный пластик MAX-CAST"
+      ],
+      "description": "MAX-CAST — заливочный пластик; условия работы уточняйте по документации.",
+      "package_or_size_as_named": [
+        {
+          "value": "6",
+          "unit": "кг",
+          "as_in_title": "6 кг"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/c5f/c5f82c88bdcab645ca2996e202d18152.png",
+      "sku_as_listed": "MAX-CAST 6кг",
+      "model_as_named": "MAX-CAST",
+      "source_description_excerpt": "MAX-CAST Заливочный двухкомпонентный полиуретановый пластик комнатного отверждения.",
+      "family_id": "casting-plastics-003",
+      "family_name": "MAX-CAST"
+    },
+    {
+      "title": "Жидкий заливочной пластик MAX-CAST 10 кг",
+      "source_url": "https://polymax10.ru/catalog/zhidkij-plastik/zhidkiy_zalivochnyy_plastik_max_cast/3118/",
+      "category": "Жидкий пластик",
+      "category_path": [
+        "Жидкий пластик",
+        "Жидкий заливочный пластик MAX-CAST"
+      ],
+      "description": "MAX-CAST — заливочный пластик; условия работы уточняйте по документации.",
+      "package_or_size_as_named": [
+        {
+          "value": "10",
+          "unit": "кг",
+          "as_in_title": "10 кг"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/5f2/5f27af371694d9a254162ab8895d3bbe.png",
+      "sku_as_listed": "MAX-CAST 10кг",
+      "model_as_named": "MAX-CAST",
+      "source_description_excerpt": "MAX-CAST Заливочный двухкомпонентный полиуретановый пластик комнатного отверждения.",
+      "family_id": "casting-plastics-003",
+      "family_name": "MAX-CAST"
+    }
+  ]
+}

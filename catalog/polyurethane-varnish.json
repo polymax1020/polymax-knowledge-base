@@ -1,0 +1,78 @@
+{
+  "category": "Лак полиуретановый",
+  "date": "2026-12-21",
+  "count": 2,
+  "families": [
+    {
+      "id": "polyurethane-varnish-026",
+      "name": "полиуретановый лак super max",
+      "category": "Лак полиуретановый",
+      "variants": [
+        {
+          "title": "Полиуретановый лак Super Max 1 кг",
+          "source_url": "https://polymax10.ru/catalog/lak-dlya-zashhity-ot-carapin-i-uf/527/",
+          "package_or_size_as_named": [
+            {
+              "value": "1",
+              "unit": "кг",
+              "as_in_title": "1 кг"
+            }
+          ]
+        },
+        {
+          "title": "Полиуретановый лак Super Max 5 кг",
+          "source_url": "https://polymax10.ru/catalog/lak-dlya-zashhity-ot-carapin-i-uf/537/",
+          "package_or_size_as_named": [
+            {
+              "value": "5",
+              "unit": "кг",
+              "as_in_title": "5 кг"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "products": [
+    {
+      "title": "Полиуретановый лак Super Max 1 кг",
+      "source_url": "https://polymax10.ru/catalog/lak-dlya-zashhity-ot-carapin-i-uf/527/",
+      "category": "Лак полиуретановый",
+      "category_path": [
+        "Лак полиуретановый"
+      ],
+      "description": "Лак для отделки совместимых поверхностей. Условия применения определяет инструкция.",
+      "package_or_size_as_named": [
+        {
+          "value": "1",
+          "unit": "кг",
+          "as_in_title": "1 кг"
+        }
+      ],
+      "model_as_named": "Super Max",
+      "source_description_excerpt": "Представляет собой однокомпонентный полиуретановый состав.",
+      "family_id": "polyurethane-varnish-026",
+      "family_name": "полиуретановый лак super max"
+    },
+    {
+      "title": "Полиуретановый лак Super Max 5 кг",
+      "source_url": "https://polymax10.ru/catalog/lak-dlya-zashhity-ot-carapin-i-uf/537/",
+      "category": "Лак полиуретановый",
+      "category_path": [
+        "Лак полиуретановый"
+      ],
+      "description": "Лак для отделки совместимых поверхностей. Условия применения определяет инструкция.",
+      "package_or_size_as_named": [
+        {
+          "value": "5",
+          "unit": "кг",
+          "as_in_title": "5 кг"
+        }
+      ],
+      "model_as_named": "Super Max",
+      "source_description_excerpt": "Представляет собой однокомпонентный полиуретановый состав.",
+      "family_id": "polyurethane-varnish-026",
+      "family_name": "полиуретановый лак super max"
+    }
+  ]
+}

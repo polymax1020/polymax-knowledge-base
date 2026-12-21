@@ -1,0 +1,594 @@
+{
+  "category": "Отвердители",
+  "date": "2026-12-21",
+  "count": 17,
+  "families": [
+    {
+      "id": "hardeners-068",
+      "name": "отвердитель пэпа )",
+      "category": "Отвердители",
+      "variants": [
+        {
+          "title": "Отвердитель ПЭПА (50 гр)",
+          "source_url": "https://polymax10.ru/catalog/otverditeli/pepa/797/",
+          "package_or_size_as_named": [
+            {
+              "value": "50",
+              "unit": "г",
+              "as_in_title": "50 гр"
+            }
+          ]
+        },
+        {
+          "title": "Отвердитель ПЭПА (100 гр)",
+          "source_url": "https://polymax10.ru/catalog/otverditeli/pepa/641/",
+          "package_or_size_as_named": [
+            {
+              "value": "100",
+              "unit": "г",
+              "as_in_title": "100 гр"
+            }
+          ]
+        },
+        {
+          "title": "Отвердитель ПЭПА (250 гр)",
+          "source_url": "https://polymax10.ru/catalog/otverditeli/pepa/642/",
+          "package_or_size_as_named": [
+            {
+              "value": "250",
+              "unit": "г",
+              "as_in_title": "250 гр"
+            }
+          ]
+        },
+        {
+          "title": "Отвердитель ПЭПА (500 гр)",
+          "source_url": "https://polymax10.ru/catalog/otverditeli/pepa/622/",
+          "package_or_size_as_named": [
+            {
+              "value": "500",
+              "unit": "г",
+              "as_in_title": "500 гр"
+            }
+          ]
+        },
+        {
+          "title": "Отвердитель ПЭПА (1 кг)",
+          "source_url": "https://polymax10.ru/catalog/otverditeli/pepa/717/",
+          "package_or_size_as_named": [
+            {
+              "value": "1",
+              "unit": "кг",
+              "as_in_title": "1 кг"
+            }
+          ]
+        },
+        {
+          "title": "Отвердитель ПЭПА (5 кг)",
+          "source_url": "https://polymax10.ru/catalog/otverditeli/pepa/679/",
+          "package_or_size_as_named": [
+            {
+              "value": "5",
+              "unit": "кг",
+              "as_in_title": "5 кг"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hardeners-069",
+      "name": "отвердитель тэта )",
+      "category": "Отвердители",
+      "variants": [
+        {
+          "title": "Отвердитель ТЭТА (50 гр)",
+          "source_url": "https://polymax10.ru/catalog/otverditeli/teta-trietilentetramin/735/",
+          "package_or_size_as_named": [
+            {
+              "value": "50",
+              "unit": "г",
+              "as_in_title": "50 гр"
+            }
+          ]
+        },
+        {
+          "title": "Отвердитель ТЭТА (100 гр)",
+          "source_url": "https://polymax10.ru/catalog/otverditeli/teta-trietilentetramin/648/",
+          "package_or_size_as_named": [
+            {
+              "value": "100",
+              "unit": "г",
+              "as_in_title": "100 гр"
+            }
+          ]
+        },
+        {
+          "title": "Отвердитель ТЭТА (250 гр)",
+          "source_url": "https://polymax10.ru/catalog/otverditeli/teta-trietilentetramin/637/",
+          "package_or_size_as_named": [
+            {
+              "value": "250",
+              "unit": "г",
+              "as_in_title": "250 гр"
+            }
+          ]
+        },
+        {
+          "title": "Отвердитель ТЭТА (500 гр)",
+          "source_url": "https://polymax10.ru/catalog/otverditeli/teta-trietilentetramin/618/",
+          "package_or_size_as_named": [
+            {
+              "value": "500",
+              "unit": "г",
+              "as_in_title": "500 гр"
+            }
+          ]
+        },
+        {
+          "title": "Отвердитель ТЭТА (1 кг)",
+          "source_url": "https://polymax10.ru/catalog/otverditeli/teta-trietilentetramin/768/",
+          "package_or_size_as_named": [
+            {
+              "value": "1",
+              "unit": "кг",
+              "as_in_title": "1 кг"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hardeners-070",
+      "name": "отвердитель этал 45 )",
+      "category": "Отвердители",
+      "variants": [
+        {
+          "title": "Отвердитель Этал 45 (250 гр)",
+          "source_url": "https://polymax10.ru/catalog/otverditeli/otverditel-etal-45/667/",
+          "package_or_size_as_named": [
+            {
+              "value": "250",
+              "unit": "г",
+              "as_in_title": "250 гр"
+            }
+          ]
+        },
+        {
+          "title": "Отвердитель Этал 45 (500 гр)",
+          "source_url": "https://polymax10.ru/catalog/otverditeli/otverditel-etal-45/528/",
+          "package_or_size_as_named": [
+            {
+              "value": "500",
+              "unit": "г",
+              "as_in_title": "500 гр"
+            }
+          ]
+        },
+        {
+          "title": "Отвердитель Этал 45 (1 кг)",
+          "source_url": "https://polymax10.ru/catalog/otverditeli/otverditel-etal-45/535/",
+          "package_or_size_as_named": [
+            {
+              "value": "1",
+              "unit": "кг",
+              "as_in_title": "1 кг"
+            }
+          ]
+        },
+        {
+          "title": "Отвердитель Этал 45 (2,5 кг)",
+          "source_url": "https://polymax10.ru/catalog/otverditeli/otverditel-etal-45/539/",
+          "package_or_size_as_named": [
+            {
+              "value": "2.5",
+              "unit": "кг",
+              "as_in_title": "2,5 кг"
+            }
+          ]
+        },
+        {
+          "title": "Отвердитель Этал 45 (5 кг)",
+          "source_url": "https://polymax10.ru/catalog/otverditeli/otverditel-etal-45/538/",
+          "package_or_size_as_named": [
+            {
+              "value": "5",
+              "unit": "кг",
+              "as_in_title": "5 кг"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "products": [
+    {
+      "title": "Отвердитель Этал 45 (500 гр)",
+      "source_url": "https://polymax10.ru/catalog/otverditeli/otverditel-etal-45/528/",
+      "category": "Отвердители",
+      "category_path": [
+        "Отвердители",
+        "Отвердитель Этал 45"
+      ],
+      "description": "Выбор отвердителя зависит от совместимости с конкретной смолой и инструкции к системе.",
+      "package_or_size_as_named": [
+        {
+          "value": "500",
+          "unit": "г",
+          "as_in_title": "500 гр"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/69f/panoy0g00845lasie39bf7cv37bgim81.png",
+      "sku_as_listed": "ЭТАЛ 500",
+      "model_as_named": "Этал",
+      "source_description_excerpt": "Подходит для изготовления композитных материалов, защитных покрытий, стеклопластиков и технических заливок.",
+      "family_id": "hardeners-070",
+      "family_name": "отвердитель этал 45 )"
+    },
+    {
+      "title": "Отвердитель Этал 45 (1 кг)",
+      "source_url": "https://polymax10.ru/catalog/otverditeli/otverditel-etal-45/535/",
+      "category": "Отвердители",
+      "category_path": [
+        "Отвердители",
+        "Отвердитель Этал 45"
+      ],
+      "description": "Выбор отвердителя зависит от совместимости с конкретной смолой и инструкции к системе.",
+      "package_or_size_as_named": [
+        {
+          "value": "1",
+          "unit": "кг",
+          "as_in_title": "1 кг"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/650/vppo89iqek52jj4bnzi3yzkq2ulf0tm3.png",
+      "sku_as_listed": "ЭТАЛ 1 кг",
+      "model_as_named": "Этал",
+      "source_description_excerpt": "Подходит для изготовления композитных материалов, защитных покрытий, стеклопластиков и технических заливок.",
+      "family_id": "hardeners-070",
+      "family_name": "отвердитель этал 45 )"
+    },
+    {
+      "title": "Отвердитель Этал 45 (5 кг)",
+      "source_url": "https://polymax10.ru/catalog/otverditeli/otverditel-etal-45/538/",
+      "category": "Отвердители",
+      "category_path": [
+        "Отвердители",
+        "Отвердитель Этал 45"
+      ],
+      "description": "Выбор отвердителя зависит от совместимости с конкретной смолой и инструкции к системе.",
+      "package_or_size_as_named": [
+        {
+          "value": "5",
+          "unit": "кг",
+          "as_in_title": "5 кг"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/02e/s3o7ejtz634en6nn75v1j9a0w8l4fsos.png",
+      "sku_as_listed": "ЭТАЛ 5 кг",
+      "model_as_named": "Этал",
+      "source_description_excerpt": "Подходит для изготовления композитных материалов, защитных покрытий, стеклопластиков и технических заливок.",
+      "family_id": "hardeners-070",
+      "family_name": "отвердитель этал 45 )"
+    },
+    {
+      "title": "Отвердитель Этал 45 (2,5 кг)",
+      "source_url": "https://polymax10.ru/catalog/otverditeli/otverditel-etal-45/539/",
+      "category": "Отвердители",
+      "category_path": [
+        "Отвердители",
+        "Отвердитель Этал 45"
+      ],
+      "description": "Выбор отвердителя зависит от совместимости с конкретной смолой и инструкции к системе.",
+      "package_or_size_as_named": [
+        {
+          "value": "2.5",
+          "unit": "кг",
+          "as_in_title": "2,5 кг"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/2f8/w97iurybew9l8d4dhavwr60fnzog0oap.png",
+      "sku_as_listed": "ЭТАЛ 2.5 кг",
+      "model_as_named": "Этал",
+      "source_description_excerpt": "Подходит для изготовления композитных материалов, защитных покрытий, стеклопластиков и технических заливок.",
+      "family_id": "hardeners-070",
+      "family_name": "отвердитель этал 45 )"
+    },
+    {
+      "title": "Отвердитель ТЭТА (500 гр)",
+      "source_url": "https://polymax10.ru/catalog/otverditeli/teta-trietilentetramin/618/",
+      "category": "Отвердители",
+      "category_path": [
+        "Отвердители",
+        "Отвердитель ТЭТА"
+      ],
+      "description": "Выбор отвердителя зависит от совместимости с конкретной смолой и инструкции к системе.",
+      "package_or_size_as_named": [
+        {
+          "value": "500",
+          "unit": "г",
+          "as_in_title": "500 гр"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/751/7512d1b3f79ad31e7be9d9162731fea4.png",
+      "sku_as_listed": "ТЭТА 500",
+      "model_as_named": "ТЭТА",
+      "source_description_excerpt": "Популярен при склеивании прозрачных изделий, таких как стекло, оргстекло.",
+      "family_id": "hardeners-069",
+      "family_name": "отвердитель тэта )"
+    },
+    {
+      "title": "Отвердитель ПЭПА (500 гр)",
+      "source_url": "https://polymax10.ru/catalog/otverditeli/pepa/622/",
+      "category": "Отвердители",
+      "category_path": [
+        "Отвердители",
+        "Отвердитель ПЭПА"
+      ],
+      "description": "Выбор отвердителя зависит от совместимости с конкретной смолой и инструкции к системе.",
+      "package_or_size_as_named": [
+        {
+          "value": "500",
+          "unit": "г",
+          "as_in_title": "500 гр"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/303/3035f8cd06ac968a0132de02f3eeb4da.png",
+      "sku_as_listed": "ПЭПА 500",
+      "model_as_named": "пэпа",
+      "source_description_excerpt": "Представляет собой жидкость от светло-желтого до темно-бурого цвета без механических примесей.",
+      "family_id": "hardeners-068",
+      "family_name": "отвердитель пэпа )"
+    },
+    {
+      "title": "Отвердитель ТЭТА (250 гр)",
+      "source_url": "https://polymax10.ru/catalog/otverditeli/teta-trietilentetramin/637/",
+      "category": "Отвердители",
+      "category_path": [
+        "Отвердители",
+        "Отвердитель ТЭТА"
+      ],
+      "description": "Выбор отвердителя зависит от совместимости с конкретной смолой и инструкции к системе.",
+      "package_or_size_as_named": [
+        {
+          "value": "250",
+          "unit": "г",
+          "as_in_title": "250 гр"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/cfb/cfb8f57526973c0eefa1acdb1cf65c31.png",
+      "sku_as_listed": "ТЭТА 250",
+      "model_as_named": "ТЭТА",
+      "source_description_excerpt": "Популярен при склеивании прозрачных изделий, таких как стекло, оргстекло.",
+      "family_id": "hardeners-069",
+      "family_name": "отвердитель тэта )"
+    },
+    {
+      "title": "Отвердитель ПЭПА (100 гр)",
+      "source_url": "https://polymax10.ru/catalog/otverditeli/pepa/641/",
+      "category": "Отвердители",
+      "category_path": [
+        "Отвердители",
+        "Отвердитель ПЭПА"
+      ],
+      "description": "Выбор отвердителя зависит от совместимости с конкретной смолой и инструкции к системе.",
+      "package_or_size_as_named": [
+        {
+          "value": "100",
+          "unit": "г",
+          "as_in_title": "100 гр"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/852/852ea6721b6874f48cf4ee520d45f895.png",
+      "sku_as_listed": "ПЭПА 100",
+      "model_as_named": "пэпа",
+      "source_description_excerpt": "Представляет собой жидкость от светло-желтого до темно-бурого цвета без механических примесей.",
+      "family_id": "hardeners-068",
+      "family_name": "отвердитель пэпа )"
+    },
+    {
+      "title": "Отвердитель ПЭПА (250 гр)",
+      "source_url": "https://polymax10.ru/catalog/otverditeli/pepa/642/",
+      "category": "Отвердители",
+      "category_path": [
+        "Отвердители",
+        "Отвердитель ПЭПА"
+      ],
+      "description": "Выбор отвердителя зависит от совместимости с конкретной смолой и инструкции к системе.",
+      "package_or_size_as_named": [
+        {
+          "value": "250",
+          "unit": "г",
+          "as_in_title": "250 гр"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/2ba/2ba240ce532ce8949d900fb32258762e.png",
+      "sku_as_listed": "ПЭПА 250",
+      "model_as_named": "пэпа",
+      "source_description_excerpt": "Представляет собой жидкость от светло-желтого до темно-бурого цвета без механических примесей.",
+      "family_id": "hardeners-068",
+      "family_name": "отвердитель пэпа )"
+    },
+    {
+      "title": "Отвердитель ТЭТА (100 гр)",
+      "source_url": "https://polymax10.ru/catalog/otverditeli/teta-trietilentetramin/648/",
+      "category": "Отвердители",
+      "category_path": [
+        "Отвердители",
+        "Отвердитель ТЭТА"
+      ],
+      "description": "Выбор отвердителя зависит от совместимости с конкретной смолой и инструкции к системе.",
+      "package_or_size_as_named": [
+        {
+          "value": "100",
+          "unit": "г",
+          "as_in_title": "100 гр"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/b73/b73cfd15156ef326012bb19a685f3a6a.png",
+      "sku_as_listed": "ТЭТА 100",
+      "model_as_named": "ТЭТА",
+      "source_description_excerpt": "Популярен при склеивании прозрачных изделий, таких как стекло, оргстекло.",
+      "family_id": "hardeners-069",
+      "family_name": "отвердитель тэта )"
+    },
+    {
+      "title": "Отвердитель Этал 45 (250 гр)",
+      "source_url": "https://polymax10.ru/catalog/otverditeli/otverditel-etal-45/667/",
+      "category": "Отвердители",
+      "category_path": [
+        "Отвердители",
+        "Отвердитель Этал 45"
+      ],
+      "description": "Выбор отвердителя зависит от совместимости с конкретной смолой и инструкции к системе.",
+      "package_or_size_as_named": [
+        {
+          "value": "250",
+          "unit": "г",
+          "as_in_title": "250 гр"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/483/483eccd9507d5cde68c04690a7d0da6b.png",
+      "sku_as_listed": "ЭТАЛ 250",
+      "model_as_named": "Этал",
+      "source_description_excerpt": "Подходит для изготовления композитных материалов, защитных покрытий, стеклопластиков и технических заливок.",
+      "family_id": "hardeners-070",
+      "family_name": "отвердитель этал 45 )"
+    },
+    {
+      "title": "Отвердитель ПЭПА (5 кг)",
+      "source_url": "https://polymax10.ru/catalog/otverditeli/pepa/679/",
+      "category": "Отвердители",
+      "category_path": [
+        "Отвердители",
+        "Отвердитель ПЭПА"
+      ],
+      "description": "Выбор отвердителя зависит от совместимости с конкретной смолой и инструкции к системе.",
+      "package_or_size_as_named": [
+        {
+          "value": "5",
+          "unit": "кг",
+          "as_in_title": "5 кг"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/dfc/dfc5e60c6b8d1792ce7b9043584fe465.png",
+      "model_as_named": "пэпа",
+      "source_description_excerpt": "Представляет собой жидкость от светло-желтого до темно-бурого цвета без механических примесей.",
+      "family_id": "hardeners-068",
+      "family_name": "отвердитель пэпа )"
+    },
+    {
+      "title": "Отвердитель ПЭПА (1 кг)",
+      "source_url": "https://polymax10.ru/catalog/otverditeli/pepa/717/",
+      "category": "Отвердители",
+      "category_path": [
+        "Отвердители",
+        "Отвердитель ПЭПА"
+      ],
+      "description": "Выбор отвердителя зависит от совместимости с конкретной смолой и инструкции к системе.",
+      "package_or_size_as_named": [
+        {
+          "value": "1",
+          "unit": "кг",
+          "as_in_title": "1 кг"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/9f2/9f28e5433a39f34635ecf6c757792f2c.png",
+      "sku_as_listed": "ПЭПА 1 кг",
+      "model_as_named": "пэпа",
+      "source_description_excerpt": "Представляет собой жидкость от светло-желтого до темно-бурого цвета без механических примесей.",
+      "family_id": "hardeners-068",
+      "family_name": "отвердитель пэпа )"
+    },
+    {
+      "title": "Отвердитель ТЭТА (50 гр)",
+      "source_url": "https://polymax10.ru/catalog/otverditeli/teta-trietilentetramin/735/",
+      "category": "Отвердители",
+      "category_path": [
+        "Отвердители",
+        "Отвердитель ТЭТА"
+      ],
+      "description": "Выбор отвердителя зависит от совместимости с конкретной смолой и инструкции к системе.",
+      "package_or_size_as_named": [
+        {
+          "value": "50",
+          "unit": "г",
+          "as_in_title": "50 гр"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/044/044057e61676399f80c3f03478e4049a.png",
+      "sku_as_listed": "ТЭТА 50",
+      "model_as_named": "ТЭТА",
+      "source_description_excerpt": "ТЭТА (триэтилентетрамин) — прозрачный аминный отвердитель для эпоксидных смол холодного отверждения.",
+      "family_id": "hardeners-069",
+      "family_name": "отвердитель тэта )"
+    },
+    {
+      "title": "Отвердитель ТЭТА (1 кг)",
+      "source_url": "https://polymax10.ru/catalog/otverditeli/teta-trietilentetramin/768/",
+      "category": "Отвердители",
+      "category_path": [
+        "Отвердители",
+        "Отвердитель ТЭТА"
+      ],
+      "description": "Выбор отвердителя зависит от совместимости с конкретной смолой и инструкции к системе.",
+      "package_or_size_as_named": [
+        {
+          "value": "1",
+          "unit": "кг",
+          "as_in_title": "1 кг"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/431/431b47a81b52ea4122293db9435e97a6.png",
+      "sku_as_listed": "ТЭТА 1 кг",
+      "model_as_named": "ТЭТА",
+      "source_description_excerpt": "Популярен при склеивании прозрачных изделий, таких как стекло, оргстекло.",
+      "family_id": "hardeners-069",
+      "family_name": "отвердитель тэта )"
+    },
+    {
+      "title": "Отвердитель ТЭТА 5 кг",
+      "source_url": "https://polymax10.ru/catalog/otverditeli/teta-trietilentetramin/774/",
+      "category": "Отвердители",
+      "category_path": [
+        "Отвердители",
+        "Отвердитель ТЭТА"
+      ],
+      "description": "Выбор отвердителя зависит от совместимости с конкретной смолой и инструкции к системе.",
+      "package_or_size_as_named": [
+        {
+          "value": "5",
+          "unit": "кг",
+          "as_in_title": "5 кг"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/e66/e66344efe72dfcd4348dfe8ca9c5b0de.png",
+      "sku_as_listed": "ТЭТА 5 кг",
+      "model_as_named": "ТЭТА",
+      "source_description_excerpt": "Популярен при склеивании прозрачных изделий, таких как стекло, оргстекло."
+    },
+    {
+      "title": "Отвердитель ПЭПА (50 гр)",
+      "source_url": "https://polymax10.ru/catalog/otverditeli/pepa/797/",
+      "category": "Отвердители",
+      "category_path": [
+        "Отвердители",
+        "Отвердитель ПЭПА"
+      ],
+      "description": "Выбор отвердителя зависит от совместимости с конкретной смолой и инструкции к системе.",
+      "package_or_size_as_named": [
+        {
+          "value": "50",
+          "unit": "г",
+          "as_in_title": "50 гр"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/6f2/6f202a90f82a94c43a30fa8f24342e71.png",
+      "sku_as_listed": "ПЭПА 50",
+      "model_as_named": "пэпа",
+      "source_description_excerpt": "Представляет собой жидкость от светло-желтого до темно-бурого цвета без механических примесей.",
+      "family_id": "hardeners-068",
+      "family_name": "отвердитель пэпа )"
+    }
+  ]
+}

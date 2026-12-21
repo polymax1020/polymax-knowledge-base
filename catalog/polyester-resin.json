@@ -1,0 +1,209 @@
+{
+  "category": "Полиэфирная смола",
+  "date": "2026-12-21",
+  "count": 6,
+  "families": [
+    {
+      "id": "polyester-resin-079",
+      "name": "полиэфирная смола norsodyne 12335 (для литья)",
+      "category": "Полиэфирная смола",
+      "variants": [
+        {
+          "title": "Полиэфирная смола Norsodyne 12335 - 5 кг (для литья)",
+          "source_url": "https://polymax10.ru/catalog/poliefirnaya-smola/prozrachnaya-poliefirnaya-smola/837/",
+          "package_or_size_as_named": [
+            {
+              "value": "5",
+              "unit": "кг",
+              "as_in_title": "5 кг"
+            }
+          ]
+        },
+        {
+          "title": "Полиэфирная смола Norsodyne 12335 - 10 кг (для литья)",
+          "source_url": "https://polymax10.ru/catalog/poliefirnaya-smola/prozrachnaya-poliefirnaya-smola/665/",
+          "package_or_size_as_named": [
+            {
+              "value": "10",
+              "unit": "кг",
+              "as_in_title": "10 кг"
+            }
+          ]
+        },
+        {
+          "title": "Полиэфирная смола Norsodyne 12335 - 20 кг (для литья)",
+          "source_url": "https://polymax10.ru/catalog/poliefirnaya-smola/prozrachnaya-poliefirnaya-smola/783/",
+          "package_or_size_as_named": [
+            {
+              "value": "20",
+              "unit": "кг",
+              "as_in_title": "20 кг"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "polyester-resin-080",
+      "name": "полиэфирная смола norsodyne 13380 (автотюнинг)",
+      "category": "Полиэфирная смола",
+      "variants": [
+        {
+          "title": "Полиэфирная смола NORSODYNE 13380 -5 кг (автотюнинг)",
+          "source_url": "https://polymax10.ru/catalog/poliefirnaya-smola/poliefirnaya-smola-obshhego-naznacheniya/687/",
+          "package_or_size_as_named": [
+            {
+              "value": "5",
+              "unit": "кг",
+              "as_in_title": "5 кг"
+            }
+          ]
+        },
+        {
+          "title": "Полиэфирная смола NORSODYNE 13380 -10 кг (автотюнинг)",
+          "source_url": "https://polymax10.ru/catalog/poliefirnaya-smola/poliefirnaya-smola-obshhego-naznacheniya/876/",
+          "package_or_size_as_named": [
+            {
+              "value": "10",
+              "unit": "кг",
+              "as_in_title": "10 кг"
+            }
+          ]
+        },
+        {
+          "title": "Полиэфирная смола NORSODYNE 13380 -20 кг (автотюнинг)",
+          "source_url": "https://polymax10.ru/catalog/poliefirnaya-smola/poliefirnaya-smola-obshhego-naznacheniya/838/",
+          "package_or_size_as_named": [
+            {
+              "value": "20",
+              "unit": "кг",
+              "as_in_title": "20 кг"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "products": [
+    {
+      "title": "Полиэфирная смола Norsodyne 12335 - 10 кг (для литья)",
+      "source_url": "https://polymax10.ru/catalog/poliefirnaya-smola/prozrachnaya-poliefirnaya-smola/665/",
+      "category": "Полиэфирная смола",
+      "category_path": [
+        "Полиэфирная смола",
+        "Полиэфирная смола для литья"
+      ],
+      "description": "Полиэфирные связующие для указанных производителем видов работ.",
+      "package_or_size_as_named": [
+        {
+          "value": "10",
+          "unit": "кг",
+          "as_in_title": "10 кг"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/47b/47bbf9441b790a3be24741dd61d5b6f7.jpg",
+      "source_description_excerpt": "Полиэфирная смола предназначена для создания декоративных изделий (магнитов, брелков, искусственного камня и тд.) путем заливки различных форм произведенных из силикона или полиуретана.",
+      "family_id": "polyester-resin-079",
+      "family_name": "полиэфирная смола norsodyne 12335 (для литья)"
+    },
+    {
+      "title": "Полиэфирная смола NORSODYNE 13380 -5 кг (автотюнинг)",
+      "source_url": "https://polymax10.ru/catalog/poliefirnaya-smola/poliefirnaya-smola-obshhego-naznacheniya/687/",
+      "category": "Полиэфирная смола",
+      "category_path": [
+        "Полиэфирная смола",
+        "Смола общего назначения"
+      ],
+      "description": "Полиэфирные связующие для указанных производителем видов работ.",
+      "package_or_size_as_named": [
+        {
+          "value": "5",
+          "unit": "кг",
+          "as_in_title": "5 кг"
+        }
+      ],
+      "family_id": "polyester-resin-080",
+      "family_name": "полиэфирная смола norsodyne 13380 (автотюнинг)"
+    },
+    {
+      "title": "Полиэфирная смола Norsodyne 12335 - 20 кг (для литья)",
+      "source_url": "https://polymax10.ru/catalog/poliefirnaya-smola/prozrachnaya-poliefirnaya-smola/783/",
+      "category": "Полиэфирная смола",
+      "category_path": [
+        "Полиэфирная смола",
+        "Полиэфирная смола для литья"
+      ],
+      "description": "Полиэфирные связующие для указанных производителем видов работ.",
+      "package_or_size_as_named": [
+        {
+          "value": "20",
+          "unit": "кг",
+          "as_in_title": "20 кг"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/47b/47bbf9441b790a3be24741dd61d5b6f7.jpg",
+      "source_description_excerpt": "Полиэфирная смола предназначена для создания декоративных изделий (магнитов, брелков, искусственного камня и тд.) путем заливки различных форм произведенных из силикона или полиуретана.",
+      "family_id": "polyester-resin-079",
+      "family_name": "полиэфирная смола norsodyne 12335 (для литья)"
+    },
+    {
+      "title": "Полиэфирная смола Norsodyne 12335 - 5 кг (для литья)",
+      "source_url": "https://polymax10.ru/catalog/poliefirnaya-smola/prozrachnaya-poliefirnaya-smola/837/",
+      "category": "Полиэфирная смола",
+      "category_path": [
+        "Полиэфирная смола",
+        "Полиэфирная смола для литья"
+      ],
+      "description": "Полиэфирные связующие для указанных производителем видов работ.",
+      "package_or_size_as_named": [
+        {
+          "value": "5",
+          "unit": "кг",
+          "as_in_title": "5 кг"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/47b/47bbf9441b790a3be24741dd61d5b6f7.jpg",
+      "source_description_excerpt": "Полиэфирная смола предназначена для создания декоративных изделий (магнитов, брелков, искусственного камня и тд.) путем заливки различных форм произведенных из силикона или полиуретана.",
+      "family_id": "polyester-resin-079",
+      "family_name": "полиэфирная смола norsodyne 12335 (для литья)"
+    },
+    {
+      "title": "Полиэфирная смола NORSODYNE 13380 -20 кг (автотюнинг)",
+      "source_url": "https://polymax10.ru/catalog/poliefirnaya-smola/poliefirnaya-smola-obshhego-naznacheniya/838/",
+      "category": "Полиэфирная смола",
+      "category_path": [
+        "Полиэфирная смола",
+        "Смола общего назначения"
+      ],
+      "description": "Полиэфирные связующие для указанных производителем видов работ.",
+      "package_or_size_as_named": [
+        {
+          "value": "20",
+          "unit": "кг",
+          "as_in_title": "20 кг"
+        }
+      ],
+      "family_id": "polyester-resin-080",
+      "family_name": "полиэфирная смола norsodyne 13380 (автотюнинг)"
+    },
+    {
+      "title": "Полиэфирная смола NORSODYNE 13380 -10 кг (автотюнинг)",
+      "source_url": "https://polymax10.ru/catalog/poliefirnaya-smola/poliefirnaya-smola-obshhego-naznacheniya/876/",
+      "category": "Полиэфирная смола",
+      "category_path": [
+        "Полиэфирная смола",
+        "Смола общего назначения"
+      ],
+      "description": "Полиэфирные связующие для указанных производителем видов работ.",
+      "package_or_size_as_named": [
+        {
+          "value": "10",
+          "unit": "кг",
+          "as_in_title": "10 кг"
+        }
+      ],
+      "family_id": "polyester-resin-080",
+      "family_name": "полиэфирная смола norsodyne 13380 (автотюнинг)"
+    }
+  ]
+}

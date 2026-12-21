@@ -1,0 +1,25 @@
+{
+  "category": "Грунт",
+  "date": "2026-12-21",
+  "count": 1,
+  "families": [],
+  "products": [
+    {
+      "title": "Полиуретановый грунт 1 кг",
+      "source_url": "https://polymax10.ru/catalog/grunt/830/",
+      "category": "Грунт",
+      "category_path": [
+        "Грунт"
+      ],
+      "description": "Грунтовочный материал для подготовки основания согласно инструкции к системе.",
+      "package_or_size_as_named": [
+        {
+          "value": "1",
+          "unit": "кг",
+          "as_in_title": "1 кг"
+        }
+      ],
+      "source_description_excerpt": "Представляет собой низковязкий полиуретановый состав, отверждающийся влагой воздуха."
+    }
+  ]
+}

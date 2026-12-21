@@ -1,0 +1,26 @@
+{
+  "category": "Клей",
+  "date": "2026-12-21",
+  "count": 1,
+  "families": [],
+  "products": [
+    {
+      "title": "Клей-контур для фольги и потали Deco 3D 20 мл",
+      "source_url": "https://polymax10.ru/catalog/klej/1103/",
+      "category": "Клей",
+      "category_path": [
+        "Клей"
+      ],
+      "description": "Клеевой материал; пригодность определяется типом основания и условиями эксплуатации.",
+      "package_or_size_as_named": [
+        {
+          "value": "20",
+          "unit": "мл",
+          "as_in_title": "20 мл"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/3c6/3c62b1bca79b49a4a1a4ef6c70b61407.png",
+      "source_description_excerpt": "Готовый к использованию контур-клей для золочения поталью в листах и в хлопьях."
+    }
+  ]
+}

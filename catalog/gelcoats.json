@@ -1,0 +1,139 @@
+{
+  "category": "Гелькоуты",
+  "date": "2026-12-21",
+  "count": 4,
+  "families": [
+    {
+      "id": "gelcoats-001",
+      "name": "матричный гелькоут maxi gum",
+      "category": "Гелькоуты",
+      "variants": [
+        {
+          "title": "Матричный гелькоут Maxi Gum 1 кг.",
+          "source_url": "https://polymax10.ru/catalog/gelkouty/794/",
+          "package_or_size_as_named": [
+            {
+              "value": "1",
+              "unit": "кг",
+              "as_in_title": "1 кг"
+            }
+          ]
+        },
+        {
+          "title": "Матричный гелькоут Maxi Gum 3,06 кг.",
+          "source_url": "https://polymax10.ru/catalog/gelkouty/853/",
+          "package_or_size_as_named": [
+            {
+              "value": "3.06",
+              "unit": "кг",
+              "as_in_title": "3,06 кг"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gelcoats-002",
+      "name": "прозрачный гелькоут maxi gum neo",
+      "category": "Гелькоуты",
+      "variants": [
+        {
+          "title": "Прозрачный гелькоут Maxi Gum Neo 1 кг",
+          "source_url": "https://polymax10.ru/catalog/gelkouty/806/",
+          "package_or_size_as_named": [
+            {
+              "value": "1",
+              "unit": "кг",
+              "as_in_title": "1 кг"
+            }
+          ]
+        },
+        {
+          "title": "Прозрачный гелькоут Maxi Gum Neo 4,08 кг",
+          "source_url": "https://polymax10.ru/catalog/gelkouty/690/",
+          "package_or_size_as_named": [
+            {
+              "value": "4.08",
+              "unit": "кг",
+              "as_in_title": "4,08 кг"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "products": [
+    {
+      "title": "Прозрачный гелькоут Maxi Gum Neo 4,08 кг",
+      "source_url": "https://polymax10.ru/catalog/gelkouty/690/",
+      "category": "Гелькоуты",
+      "category_path": [
+        "Гелькоуты"
+      ],
+      "description": "Материалы для формирования и отделки поверхностного слоя; совместимость зависит от системы.",
+      "package_or_size_as_named": [
+        {
+          "value": "4.08",
+          "unit": "кг",
+          "as_in_title": "4,08 кг"
+        }
+      ],
+      "family_id": "gelcoats-002",
+      "family_name": "прозрачный гелькоут maxi gum neo"
+    },
+    {
+      "title": "Матричный гелькоут Maxi Gum 1 кг.",
+      "source_url": "https://polymax10.ru/catalog/gelkouty/794/",
+      "category": "Гелькоуты",
+      "category_path": [
+        "Гелькоуты"
+      ],
+      "description": "Материалы для формирования и отделки поверхностного слоя; совместимость зависит от системы.",
+      "package_or_size_as_named": [
+        {
+          "value": "1",
+          "unit": "кг",
+          "as_in_title": "1 кг"
+        }
+      ],
+      "family_id": "gelcoats-001",
+      "family_name": "матричный гелькоут maxi gum"
+    },
+    {
+      "title": "Прозрачный гелькоут Maxi Gum Neo 1 кг",
+      "source_url": "https://polymax10.ru/catalog/gelkouty/806/",
+      "category": "Гелькоуты",
+      "category_path": [
+        "Гелькоуты"
+      ],
+      "description": "Материалы для формирования и отделки поверхностного слоя; совместимость зависит от системы.",
+      "package_or_size_as_named": [
+        {
+          "value": "1",
+          "unit": "кг",
+          "as_in_title": "1 кг"
+        }
+      ],
+      "family_id": "gelcoats-002",
+      "family_name": "прозрачный гелькоут maxi gum neo"
+    },
+    {
+      "title": "Матричный гелькоут Maxi Gum 3,06 кг.",
+      "source_url": "https://polymax10.ru/catalog/gelkouty/853/",
+      "category": "Гелькоуты",
+      "category_path": [
+        "Гелькоуты"
+      ],
+      "description": "Материалы для формирования и отделки поверхностного слоя; совместимость зависит от системы.",
+      "package_or_size_as_named": [
+        {
+          "value": "3.06",
+          "unit": "кг",
+          "as_in_title": "3,06 кг"
+        }
+      ],
+      "family_id": "gelcoats-001",
+      "family_name": "матричный гелькоут maxi gum"
+    }
+  ]
+}

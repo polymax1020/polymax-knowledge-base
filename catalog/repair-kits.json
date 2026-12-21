@@ -1,0 +1,411 @@
+{
+  "category": "Ремкомплекты",
+  "date": "2026-12-21",
+  "count": 14,
+  "families": [],
+  "products": [
+    {
+      "title": "Ремкомплект № 1 (эпоксидная смола эд-20 (1 кг) + отвердитель ПЭПА (100 г) + стеклоткань Т-11 (2 п.м.))",
+      "source_url": "https://polymax10.ru/catalog/remkomplekty/624/",
+      "category": "Ремкомплекты",
+      "category_path": [
+        "Ремкомплекты",
+        "Ремкомлект (смола + стеклоткань)"
+      ],
+      "description": "Комплекты для ремонта и изготовления композитов. Компоненты и фасовки смотрите в названии и карточке.",
+      "package_or_size_as_named": [
+        {
+          "value": "1",
+          "unit": "кг",
+          "as_in_title": "1 кг"
+        },
+        {
+          "value": "100",
+          "unit": "г",
+          "as_in_title": "100 г"
+        },
+        {
+          "value": "2",
+          "unit": "п.м.",
+          "as_in_title": "2 п.м."
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/670/h3tms6jjrt8tct6pvqw1iorq924udqjj.png",
+      "sku_as_listed": "рем.комплект № 1",
+      "technical_data_note": "Параметры и состав комплекта требуется сверить по актуальным техническим документам. Противоречивые поля выгрузки исключены."
+    },
+    {
+      "title": "Ремкомплект № 3 (эпоксидная смола ЭД-20 (5 кг) + отвердитель ПЭПА (500 г) + стеклоткань Т-11(5 п.м.))",
+      "source_url": "https://polymax10.ru/catalog/remkomplekty/636/",
+      "category": "Ремкомплекты",
+      "category_path": [
+        "Ремкомплекты",
+        "Ремкомлект (смола + стеклоткань)"
+      ],
+      "description": "Комплекты для ремонта и изготовления композитов. Компоненты и фасовки смотрите в названии и карточке.",
+      "package_or_size_as_named": [
+        {
+          "value": "5",
+          "unit": "кг",
+          "as_in_title": "5 кг"
+        },
+        {
+          "value": "500",
+          "unit": "г",
+          "as_in_title": "500 г"
+        },
+        {
+          "value": "5",
+          "unit": "п.м.",
+          "as_in_title": "5 п.м."
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/7cb/v1lnddld6iws423q6f9fpk5452se26u7.png",
+      "sku_as_listed": "рем.комплект № 3",
+      "technical_data_note": "Параметры и состав комплекта требуется сверить по актуальным техническим документам. Противоречивые поля выгрузки исключены."
+    },
+    {
+      "title": "Ремкомплект № 4 (эпоксидная смола ЭД-20 (10 кг) + отвердитель ПЭПА (1 кг) + стеклоткань Т-11 (10 п.м.))",
+      "source_url": "https://polymax10.ru/catalog/remkomplekty/640/",
+      "category": "Ремкомплекты",
+      "category_path": [
+        "Ремкомплекты",
+        "Ремкомлект (смола + стеклоткань)"
+      ],
+      "description": "Комплекты для ремонта и изготовления композитов. Компоненты и фасовки смотрите в названии и карточке.",
+      "package_or_size_as_named": [
+        {
+          "value": "10",
+          "unit": "кг",
+          "as_in_title": "10 кг"
+        },
+        {
+          "value": "1",
+          "unit": "кг",
+          "as_in_title": "1 кг"
+        },
+        {
+          "value": "10",
+          "unit": "п.м.",
+          "as_in_title": "10 п.м."
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/083/65zyod1iohjvmnq05dg48e2dlk5us9ji.png",
+      "sku_as_listed": "рем.комплект № 4",
+      "technical_data_note": "Параметры и состав комплекта требуется сверить по актуальным техническим документам. Противоречивые поля выгрузки исключены."
+    },
+    {
+      "title": "Ремкомплект № 2 (эпоксидная смола ЭД-20 (2,5 кг) + отвердитель ПЭПА (250 г) + стеклоткань Т-11(3 п.м.))",
+      "source_url": "https://polymax10.ru/catalog/remkomplekty/653/",
+      "category": "Ремкомплекты",
+      "category_path": [
+        "Ремкомплекты",
+        "Ремкомлект (смола + стеклоткань)"
+      ],
+      "description": "Комплекты для ремонта и изготовления композитов. Компоненты и фасовки смотрите в названии и карточке.",
+      "package_or_size_as_named": [
+        {
+          "value": "2.5",
+          "unit": "кг",
+          "as_in_title": "2,5 кг"
+        },
+        {
+          "value": "250",
+          "unit": "г",
+          "as_in_title": "250 г"
+        },
+        {
+          "value": "3",
+          "unit": "п.м.",
+          "as_in_title": "3 п.м."
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/db4/08ztbuiko0vnmw8nuoma9rqq2st07lt6.png",
+      "sku_as_listed": "рем.комплект № 2",
+      "technical_data_note": "Параметры и состав комплекта требуется сверить по актуальным техническим документам. Противоречивые поля выгрузки исключены."
+    },
+    {
+      "title": "Ремкомплект № 5 (эпоксидная смола ЭД-20 (500г) + отвердитель ПЭПА (50 г) + стеклоткань Т-11 (1п.м.))",
+      "source_url": "https://polymax10.ru/catalog/remkomplekty/3057/",
+      "category": "Ремкомплекты",
+      "category_path": [
+        "Ремкомплекты",
+        "Ремкомлект (смола + стеклоткань)"
+      ],
+      "description": "Комплекты для ремонта и изготовления композитов. Компоненты и фасовки смотрите в названии и карточке.",
+      "package_or_size_as_named": [
+        {
+          "value": "500",
+          "unit": "г",
+          "as_in_title": "500г"
+        },
+        {
+          "value": "50",
+          "unit": "г",
+          "as_in_title": "50 г"
+        },
+        {
+          "value": "1",
+          "unit": "п.м.",
+          "as_in_title": "1п.м."
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/52b/52bc0974afbb2acb79616c8f99f545e1.png",
+      "sku_as_listed": "рем.комплект № 5",
+      "technical_data_note": "Параметры и состав комплекта требуется сверить по актуальным техническим документам. Противоречивые поля выгрузки исключены."
+    },
+    {
+      "title": "Ремонтный комплект № 6 (смола YD-128 (500 г) + отвердитель ТЭТА (50 г) + Т-11 (1п.м.))",
+      "source_url": "https://polymax10.ru/catalog/remkomplekty/3058/",
+      "category": "Ремкомплекты",
+      "category_path": [
+        "Ремкомплекты",
+        "Ремкомлект (смола + стеклоткань)"
+      ],
+      "description": "Комплекты для ремонта и изготовления композитов. Компоненты и фасовки смотрите в названии и карточке.",
+      "package_or_size_as_named": [
+        {
+          "value": "500",
+          "unit": "г",
+          "as_in_title": "500 г"
+        },
+        {
+          "value": "50",
+          "unit": "г",
+          "as_in_title": "50 г"
+        },
+        {
+          "value": "1",
+          "unit": "п.м.",
+          "as_in_title": "1п.м."
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/519/93q4tnruprk8d0i6jsw37hst7qkdwxql.jpg",
+      "sku_as_listed": "рем.комплект № 6",
+      "source_description_excerpt": "До замеса подготовьте поверхность и раскроите ткань."
+    },
+    {
+      "title": "Ремонтный комплект № 7 (смола YD-128 (1 кг) + отвердитель ТЭТА (100 г) + Т-11 (2 п.м.))",
+      "source_url": "https://polymax10.ru/catalog/remkomplekty/3059/",
+      "category": "Ремкомплекты",
+      "category_path": [
+        "Ремкомплекты",
+        "Ремкомлект (смола + стеклоткань)"
+      ],
+      "description": "Комплекты для ремонта и изготовления композитов. Компоненты и фасовки смотрите в названии и карточке.",
+      "package_or_size_as_named": [
+        {
+          "value": "1",
+          "unit": "кг",
+          "as_in_title": "1 кг"
+        },
+        {
+          "value": "100",
+          "unit": "г",
+          "as_in_title": "100 г"
+        },
+        {
+          "value": "2",
+          "unit": "п.м.",
+          "as_in_title": "2 п.м."
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/e63/v36f7iathhd56xata1264zawsv5goeyk.jpg",
+      "sku_as_listed": "рем.комплект № 7",
+      "technical_data_note": "Параметры и состав комплекта требуется сверить по актуальным техническим документам. Противоречивые поля выгрузки исключены."
+    },
+    {
+      "title": "Ремонтный комплект № 8 (смола YD-128 (3 кг) + отвердитель ТЭТА (300 г) + Т-11 (3 п.м.))",
+      "source_url": "https://polymax10.ru/catalog/remkomplekty/3060/",
+      "category": "Ремкомплекты",
+      "category_path": [
+        "Ремкомплекты",
+        "Ремкомлект (смола + стеклоткань)"
+      ],
+      "description": "Комплекты для ремонта и изготовления композитов. Компоненты и фасовки смотрите в названии и карточке.",
+      "package_or_size_as_named": [
+        {
+          "value": "3",
+          "unit": "кг",
+          "as_in_title": "3 кг"
+        },
+        {
+          "value": "300",
+          "unit": "г",
+          "as_in_title": "300 г"
+        },
+        {
+          "value": "3",
+          "unit": "п.м.",
+          "as_in_title": "3 п.м."
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/5ee/jqtc4rzji7qd6kq42rjknsbhgbamuzsj.jpg",
+      "sku_as_listed": "рем.комплект № 8",
+      "technical_data_note": "Параметры и состав комплекта требуется сверить по актуальным техническим документам. Противоречивые поля выгрузки исключены."
+    },
+    {
+      "title": "Ремонтный комплект № 9 (смола YD-128 (5 кг) + отвердитель ТЭТА (500 г) + Т-11 (5 п.м.))",
+      "source_url": "https://polymax10.ru/catalog/remkomplekty/3061/",
+      "category": "Ремкомплекты",
+      "category_path": [
+        "Ремкомплекты",
+        "Ремкомлект (смола + стеклоткань)"
+      ],
+      "description": "Комплекты для ремонта и изготовления композитов. Компоненты и фасовки смотрите в названии и карточке.",
+      "package_or_size_as_named": [
+        {
+          "value": "5",
+          "unit": "кг",
+          "as_in_title": "5 кг"
+        },
+        {
+          "value": "500",
+          "unit": "г",
+          "as_in_title": "500 г"
+        },
+        {
+          "value": "5",
+          "unit": "п.м.",
+          "as_in_title": "5 п.м."
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/8a1/41p5sn2bpo7wgi4ma1e9mv76e6o6vxcb.jpg",
+      "sku_as_listed": "рем.комплект № 9",
+      "source_description_excerpt": "До замеса подготовьте поверхность и раскроите ткань."
+    },
+    {
+      "title": "Ремонтный комплект № 10 (смола YD-128 (10 кг) + отвердитель ТЭТА (1 кг) + Т-11 (10 п.м.))",
+      "source_url": "https://polymax10.ru/catalog/remkomplekty/3062/",
+      "category": "Ремкомплекты",
+      "category_path": [
+        "Ремкомплекты",
+        "Ремкомлект (смола + стеклоткань)"
+      ],
+      "description": "Комплекты для ремонта и изготовления композитов. Компоненты и фасовки смотрите в названии и карточке.",
+      "package_or_size_as_named": [
+        {
+          "value": "10",
+          "unit": "кг",
+          "as_in_title": "10 кг"
+        },
+        {
+          "value": "1",
+          "unit": "кг",
+          "as_in_title": "1 кг"
+        },
+        {
+          "value": "10",
+          "unit": "п.м.",
+          "as_in_title": "10 п.м."
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/97d/y28zqhoh4q6cmtb1nsale9omskkf9ciq.jpg",
+      "source_description_excerpt": "До замеса подготовьте поверхность и раскроите ткань."
+    },
+    {
+      "title": "Ремкомплект № 11 (эпоксидная смола ЭД-20 (500 г) + отвердитель ПЭПА (50 г) + стекломат ЕМС 300 (1п.м.))",
+      "source_url": "https://polymax10.ru/catalog/remkomplekty/remkomplekt_smola_steklomat/3092/",
+      "category": "Ремкомплекты",
+      "category_path": [
+        "Ремкомплекты",
+        "Ремкомплект (смола + стекломат)"
+      ],
+      "description": "Комплекты для ремонта и изготовления композитов. Компоненты и фасовки смотрите в названии и карточке.",
+      "package_or_size_as_named": [
+        {
+          "value": "500",
+          "unit": "г",
+          "as_in_title": "500 г"
+        },
+        {
+          "value": "50",
+          "unit": "г",
+          "as_in_title": "50 г"
+        },
+        {
+          "value": "1",
+          "unit": "п.м.",
+          "as_in_title": "1п.м."
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/5af/318bkyutcb4wmlr1rhwif0b2hna1fose.jpg",
+      "sku_as_listed": "рем.комплект № 11",
+      "technical_data_note": "Параметры и состав комплекта требуется сверить по актуальным техническим документам. Противоречивые поля выгрузки исключены."
+    },
+    {
+      "title": "Ремкомплект № 12 (эпоксидная смола ЭД-20 (1 кг) + отвердитель ПЭПА (100 г) + стекломат ЕМС 300 (2 п.м.))",
+      "source_url": "https://polymax10.ru/catalog/remkomplekty/remkomplekt_smola_steklomat/3093/",
+      "category": "Ремкомплекты",
+      "category_path": [
+        "Ремкомплекты",
+        "Ремкомплект (смола + стекломат)"
+      ],
+      "description": "Комплекты для ремонта и изготовления композитов. Компоненты и фасовки смотрите в названии и карточке.",
+      "package_or_size_as_named": [
+        {
+          "value": "1",
+          "unit": "кг",
+          "as_in_title": "1 кг"
+        },
+        {
+          "value": "100",
+          "unit": "г",
+          "as_in_title": "100 г"
+        },
+        {
+          "value": "2",
+          "unit": "п.м.",
+          "as_in_title": "2 п.м."
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/1e5/d5rncmbqbxqbawn8g11zwcdog2b7nb7t.jpg",
+      "sku_as_listed": "рем.комплект № 12",
+      "technical_data_note": "Параметры и состав комплекта требуется сверить по актуальным техническим документам. Противоречивые поля выгрузки исключены."
+    },
+    {
+      "title": "Ремкомплект № 13 (эпоксидная смола + отвердитель + стеклолента)",
+      "source_url": "https://polymax10.ru/catalog/remkomplekty/3163/",
+      "category": "Ремкомплекты",
+      "category_path": [
+        "Ремкомплекты",
+        "Ремкомлект (смола + стеклоткань)"
+      ],
+      "description": "Комплекты для ремонта и изготовления композитов. Компоненты и фасовки смотрите в названии и карточке.",
+      "package_or_size_as_named": [],
+      "image_url": "https://polymax10.ru/upload/iblock/867/u03ksq6t3jk3iucd4yyzdx1fpwyram9f.jpg",
+      "sku_as_listed": "рем.комплект № 13",
+      "source_description_excerpt": "Расход зависит от площади, числа слоёв и того, сколько состава впитывает основание."
+    },
+    {
+      "title": "Ремкомплект № 14 (эпоксидная смола ЭД-20 (500 г) + отвердитель ЭТАЛ-45 (250 г) + стеклоткань Т-11 (1п.м.))",
+      "source_url": "https://polymax10.ru/catalog/remkomplekty/3166/",
+      "category": "Ремкомплекты",
+      "category_path": [
+        "Ремкомплекты",
+        "Зимний Ремкомлект (смола + стеклоткань)"
+      ],
+      "description": "Комплекты для ремонта и изготовления композитов. Компоненты и фасовки смотрите в названии и карточке.",
+      "package_or_size_as_named": [
+        {
+          "value": "500",
+          "unit": "г",
+          "as_in_title": "500 г"
+        },
+        {
+          "value": "250",
+          "unit": "г",
+          "as_in_title": "250 г"
+        },
+        {
+          "value": "1",
+          "unit": "п.м.",
+          "as_in_title": "1п.м."
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/f86/u3y1kcibqn86x4ow50weqsh1i5c0byzq.jpg",
+      "sku_as_listed": "рем.комплект № 14",
+      "technical_data_note": "Параметры и состав комплекта требуется сверить по актуальным техническим документам. Противоречивые поля выгрузки исключены."
+    }
+  ]
+}

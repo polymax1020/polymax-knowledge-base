@@ -1,0 +1,115 @@
+{
+  "category": "Пенополиуретан",
+  "date": "2026-12-21",
+  "count": 3,
+  "families": [
+    {
+      "id": "polyurethane-foam-071",
+      "name": "пенополиуретан maxpol",
+      "category": "Пенополиуретан",
+      "variants": [
+        {
+          "title": "Пенополиуретан MAXPOL 2 кг",
+          "source_url": "https://polymax10.ru/catalog/penopoliuretan/589/",
+          "package_or_size_as_named": [
+            {
+              "value": "2",
+              "unit": "кг",
+              "as_in_title": "2 кг"
+            }
+          ]
+        },
+        {
+          "title": "Пенополиуретан MAXPOL 4 кг",
+          "source_url": "https://polymax10.ru/catalog/penopoliuretan/606/",
+          "package_or_size_as_named": [
+            {
+              "value": "4",
+              "unit": "кг",
+              "as_in_title": "4 кг"
+            }
+          ]
+        },
+        {
+          "title": "Пенополиуретан MAXPOL 10 кг",
+          "source_url": "https://polymax10.ru/catalog/penopoliuretan/598/",
+          "package_or_size_as_named": [
+            {
+              "value": "10",
+              "unit": "кг",
+              "as_in_title": "10 кг"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "products": [
+    {
+      "title": "Пенополиуретан MAXPOL 2 кг",
+      "source_url": "https://polymax10.ru/catalog/penopoliuretan/589/",
+      "category": "Пенополиуретан",
+      "category_path": [
+        "Пенополиуретан"
+      ],
+      "description": "Вспенивающиеся полиуретановые составы. Размер замеса и свободный объём формы зависят от инструкции.",
+      "package_or_size_as_named": [
+        {
+          "value": "2",
+          "unit": "кг",
+          "as_in_title": "2 кг"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/e01/tlxonakgaxhzuvq494q893tuyqtxk185.jpg",
+      "sku_as_listed": "MAXPOL 2",
+      "model_as_named": "MAXPOL",
+      "source_description_excerpt": "MAXPOL — это готовая к применению двухкомпонентная полиуретановая пена, предназначенная для ручного смешивания и комнатного отверждения.",
+      "family_id": "polyurethane-foam-071",
+      "family_name": "пенополиуретан maxpol"
+    },
+    {
+      "title": "Пенополиуретан MAXPOL 10 кг",
+      "source_url": "https://polymax10.ru/catalog/penopoliuretan/598/",
+      "category": "Пенополиуретан",
+      "category_path": [
+        "Пенополиуретан"
+      ],
+      "description": "Вспенивающиеся полиуретановые составы. Размер замеса и свободный объём формы зависят от инструкции.",
+      "package_or_size_as_named": [
+        {
+          "value": "10",
+          "unit": "кг",
+          "as_in_title": "10 кг"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/631/frqfkhpt05rozqvbsxmo3txfv3uq5w6a.jpg",
+      "sku_as_listed": "MAXPOL 10",
+      "model_as_named": "MAXPOL",
+      "source_description_excerpt": "MAXPOL — это готовая к применению двухкомпонентная полиуретановая пена, предназначенная для ручного смешивания и комнатного отверждения.",
+      "family_id": "polyurethane-foam-071",
+      "family_name": "пенополиуретан maxpol"
+    },
+    {
+      "title": "Пенополиуретан MAXPOL 4 кг",
+      "source_url": "https://polymax10.ru/catalog/penopoliuretan/606/",
+      "category": "Пенополиуретан",
+      "category_path": [
+        "Пенополиуретан"
+      ],
+      "description": "Вспенивающиеся полиуретановые составы. Размер замеса и свободный объём формы зависят от инструкции.",
+      "package_or_size_as_named": [
+        {
+          "value": "4",
+          "unit": "кг",
+          "as_in_title": "4 кг"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/804/a1eznmdqf32sdjdipv0537452cx5ss0o.jpg",
+      "sku_as_listed": "MAXPOL 4",
+      "model_as_named": "MAXPOL",
+      "source_description_excerpt": "MAXPOL — это готовая к применению двухкомпонентная полиуретановая пена, предназначенная для ручного смешивания и комнатного отверждения.",
+      "family_id": "polyurethane-foam-071",
+      "family_name": "пенополиуретан maxpol"
+    }
+  ]
+}

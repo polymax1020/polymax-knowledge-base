@@ -1,0 +1,364 @@
+{
+  "category": "Полиуретан для форм",
+  "date": "2026-12-21",
+  "count": 10,
+  "families": [
+    {
+      "id": "polyurethane-076",
+      "name": "Poly Magic 40",
+      "category": "Полиуретан для форм",
+      "variants": [
+        {
+          "title": "Poly Magic (40 ед) 2 кг полиуретан для заливки форм",
+          "source_url": "https://polymax10.ru/catalog/poliuretan/793/",
+          "package_or_size_as_named": [
+            {
+              "value": "2",
+              "unit": "кг",
+              "as_in_title": "2 кг"
+            }
+          ]
+        },
+        {
+          "title": "Poly Magic (40 ед) 4 кг полиуретан для заливки форм",
+          "source_url": "https://polymax10.ru/catalog/poliuretan/834/",
+          "package_or_size_as_named": [
+            {
+              "value": "4",
+              "unit": "кг",
+              "as_in_title": "4 кг"
+            }
+          ]
+        },
+        {
+          "title": "Poly Magic (40 ед) 10 кг полиуретан для заливки форм",
+          "source_url": "https://polymax10.ru/catalog/poliuretan/779/",
+          "package_or_size_as_named": [
+            {
+              "value": "10",
+              "unit": "кг",
+              "as_in_title": "10 кг"
+            }
+          ]
+        },
+        {
+          "title": "Poly Magic (40 ед) 20 кг полиуретан для заливки форм",
+          "source_url": "https://polymax10.ru/catalog/poliuretan/798/",
+          "package_or_size_as_named": [
+            {
+              "value": "20",
+              "unit": "кг",
+              "as_in_title": "20 кг"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "polyurethane-077",
+      "name": "Poly Magic 60",
+      "category": "Полиуретан для форм",
+      "variants": [
+        {
+          "title": "Poly Magic (60 ед) 2 кг полиуретан для заливки форм",
+          "source_url": "https://polymax10.ru/catalog/poliuretan/697/",
+          "package_or_size_as_named": [
+            {
+              "value": "2",
+              "unit": "кг",
+              "as_in_title": "2 кг"
+            }
+          ]
+        },
+        {
+          "title": "Poly Magic (60 ед) 4 кг полиуретан для заливки форм",
+          "source_url": "https://polymax10.ru/catalog/poliuretan/964/",
+          "package_or_size_as_named": [
+            {
+              "value": "4",
+              "unit": "кг",
+              "as_in_title": "4 кг"
+            }
+          ]
+        },
+        {
+          "title": "Poly Magic (60 ед) 10 кг полиуретан для заливки форм",
+          "source_url": "https://polymax10.ru/catalog/poliuretan/948/",
+          "package_or_size_as_named": [
+            {
+              "value": "10",
+              "unit": "кг",
+              "as_in_title": "10 кг"
+            }
+          ]
+        },
+        {
+          "title": "Poly Magic (60 ед) 20 кг полиуретан для заливки форм",
+          "source_url": "https://polymax10.ru/catalog/poliuretan/747/",
+          "package_or_size_as_named": [
+            {
+              "value": "20",
+              "unit": "кг",
+              "as_in_title": "20 кг"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "polyurethane-078",
+      "name": "Poly Magic 80",
+      "category": "Полиуретан для форм",
+      "variants": [
+        {
+          "title": "Полиуретан Poly Magic (80 ед) - 3,5 кг",
+          "source_url": "https://polymax10.ru/catalog/poliuretan/971/",
+          "package_or_size_as_named": [
+            {
+              "value": "3.5",
+              "unit": "кг",
+              "as_in_title": "3,5 кг"
+            }
+          ]
+        },
+        {
+          "title": "Полиуретан Poly Magic (80 ед) - 7 кг",
+          "source_url": "https://polymax10.ru/catalog/poliuretan/3129/",
+          "package_or_size_as_named": [
+            {
+              "value": "7",
+              "unit": "кг",
+              "as_in_title": "7 кг"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "products": [
+    {
+      "title": "Poly Magic (60 ед) 2 кг полиуретан для заливки форм",
+      "source_url": "https://polymax10.ru/catalog/poliuretan/697/",
+      "category": "Полиуретан для форм",
+      "category_path": [
+        "Полиуретан для форм",
+        "Двухкомпонентный полиуретан"
+      ],
+      "description": "Poly Magic — двухкомпонентный полиуретан для эластичных форм и штампов. Жёсткость определяется маркой.",
+      "package_or_size_as_named": [
+        {
+          "value": "2",
+          "unit": "кг",
+          "as_in_title": "2 кг"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/116/k47oxfcd9lbpeplk1mt0bi3uelg3cxrr.jpg",
+      "sku_as_listed": "PM-60(2 кг)",
+      "model_as_named": "Poly Magic 60",
+      "source_description_excerpt": "Важно для форм, которые используют многократно.",
+      "family_id": "polyurethane-077",
+      "family_name": "Poly Magic 60"
+    },
+    {
+      "title": "Poly Magic (60 ед) 20 кг полиуретан для заливки форм",
+      "source_url": "https://polymax10.ru/catalog/poliuretan/747/",
+      "category": "Полиуретан для форм",
+      "category_path": [
+        "Полиуретан для форм",
+        "Двухкомпонентный полиуретан"
+      ],
+      "description": "Poly Magic — двухкомпонентный полиуретан для эластичных форм и штампов. Жёсткость определяется маркой.",
+      "package_or_size_as_named": [
+        {
+          "value": "20",
+          "unit": "кг",
+          "as_in_title": "20 кг"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/a5c/ksf9371kdbxshb6iusrsr4rb815yw121.jpg",
+      "sku_as_listed": "PM-60(20 кг)",
+      "model_as_named": "Poly Magic 60",
+      "source_description_excerpt": "Важно для форм, которые используют многократно.",
+      "family_id": "polyurethane-077",
+      "family_name": "Poly Magic 60"
+    },
+    {
+      "title": "Poly Magic (40 ед) 10 кг полиуретан для заливки форм",
+      "source_url": "https://polymax10.ru/catalog/poliuretan/779/",
+      "category": "Полиуретан для форм",
+      "category_path": [
+        "Полиуретан для форм",
+        "Двухкомпонентный полиуретан"
+      ],
+      "description": "Poly Magic — двухкомпонентный полиуретан для эластичных форм и штампов. Жёсткость определяется маркой.",
+      "package_or_size_as_named": [
+        {
+          "value": "10",
+          "unit": "кг",
+          "as_in_title": "10 кг"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/c71/tz5mp7vhi5kyiks4pba43zb7b49tylfz.jpg",
+      "sku_as_listed": "PM-40(10 кг)",
+      "model_as_named": "Poly Magic 40",
+      "source_description_excerpt": "Материал выбирают, когда нужно передать мелкую фактуру и сохранить гибкость готовой формы.",
+      "family_id": "polyurethane-076",
+      "family_name": "Poly Magic 40"
+    },
+    {
+      "title": "Poly Magic (40 ед) 2 кг полиуретан для заливки форм",
+      "source_url": "https://polymax10.ru/catalog/poliuretan/793/",
+      "category": "Полиуретан для форм",
+      "category_path": [
+        "Полиуретан для форм",
+        "Двухкомпонентный полиуретан"
+      ],
+      "description": "Poly Magic — двухкомпонентный полиуретан для эластичных форм и штампов. Жёсткость определяется маркой.",
+      "package_or_size_as_named": [
+        {
+          "value": "2",
+          "unit": "кг",
+          "as_in_title": "2 кг"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/da3/3h2cexzsf2i3xm3kgg3jrvnmjp0tuhb1.jpg",
+      "sku_as_listed": "PM-40(2 кг)",
+      "model_as_named": "Poly Magic 40",
+      "source_description_excerpt": "Материал выбирают, когда нужно передать мелкую фактуру и сохранить гибкость готовой формы.",
+      "family_id": "polyurethane-076",
+      "family_name": "Poly Magic 40"
+    },
+    {
+      "title": "Poly Magic (40 ед) 20 кг полиуретан для заливки форм",
+      "source_url": "https://polymax10.ru/catalog/poliuretan/798/",
+      "category": "Полиуретан для форм",
+      "category_path": [
+        "Полиуретан для форм",
+        "Двухкомпонентный полиуретан"
+      ],
+      "description": "Poly Magic — двухкомпонентный полиуретан для эластичных форм и штампов. Жёсткость определяется маркой.",
+      "package_or_size_as_named": [
+        {
+          "value": "20",
+          "unit": "кг",
+          "as_in_title": "20 кг"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/66a/n5gixd8p60v7lm1dwi2ttuu3vopb2lm3.jpg",
+      "sku_as_listed": "PM-40(20 кг)",
+      "model_as_named": "Poly Magic 40",
+      "source_description_excerpt": "Материал выбирают, когда нужно передать мелкую фактуру и сохранить гибкость готовой формы.",
+      "family_id": "polyurethane-076",
+      "family_name": "Poly Magic 40"
+    },
+    {
+      "title": "Poly Magic (40 ед) 4 кг полиуретан для заливки форм",
+      "source_url": "https://polymax10.ru/catalog/poliuretan/834/",
+      "category": "Полиуретан для форм",
+      "category_path": [
+        "Полиуретан для форм",
+        "Двухкомпонентный полиуретан"
+      ],
+      "description": "Poly Magic — двухкомпонентный полиуретан для эластичных форм и штампов. Жёсткость определяется маркой.",
+      "package_or_size_as_named": [
+        {
+          "value": "4",
+          "unit": "кг",
+          "as_in_title": "4 кг"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/3d3/mx26fylsim8volak79gkmf8xbvs6ct3w.jpg",
+      "sku_as_listed": "PM-40(4 кг)",
+      "model_as_named": "Poly Magic 40",
+      "source_description_excerpt": "Материал выбирают, когда нужно передать мелкую фактуру и сохранить гибкость готовой формы.",
+      "family_id": "polyurethane-076",
+      "family_name": "Poly Magic 40"
+    },
+    {
+      "title": "Poly Magic (60 ед) 10 кг полиуретан для заливки форм",
+      "source_url": "https://polymax10.ru/catalog/poliuretan/948/",
+      "category": "Полиуретан для форм",
+      "category_path": [
+        "Полиуретан для форм",
+        "Двухкомпонентный полиуретан"
+      ],
+      "description": "Poly Magic — двухкомпонентный полиуретан для эластичных форм и штампов. Жёсткость определяется маркой.",
+      "package_or_size_as_named": [
+        {
+          "value": "10",
+          "unit": "кг",
+          "as_in_title": "10 кг"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/80e/22ynfu8t1smajgdd1fczscv64ynkpoff.jpg",
+      "sku_as_listed": "PM-60(10 кг)",
+      "model_as_named": "Poly Magic 60",
+      "source_description_excerpt": "Важно для форм, которые используют многократно.",
+      "family_id": "polyurethane-077",
+      "family_name": "Poly Magic 60"
+    },
+    {
+      "title": "Poly Magic (60 ед) 4 кг полиуретан для заливки форм",
+      "source_url": "https://polymax10.ru/catalog/poliuretan/964/",
+      "category": "Полиуретан для форм",
+      "category_path": [
+        "Полиуретан для форм",
+        "Двухкомпонентный полиуретан"
+      ],
+      "description": "Poly Magic — двухкомпонентный полиуретан для эластичных форм и штампов. Жёсткость определяется маркой.",
+      "package_or_size_as_named": [
+        {
+          "value": "4",
+          "unit": "кг",
+          "as_in_title": "4 кг"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/a19/zma89xb2l6xe0bn6eknex0efjlgdxrul.jpg",
+      "sku_as_listed": "PM-60(4 кг)",
+      "model_as_named": "Poly Magic 60",
+      "source_description_excerpt": "Для гипса и бетонаПодходит для форм под декоративный камень, плитку и другие литые изделия.",
+      "family_id": "polyurethane-077",
+      "family_name": "Poly Magic 60"
+    },
+    {
+      "title": "Полиуретан Poly Magic (80 ед) - 3,5 кг",
+      "source_url": "https://polymax10.ru/catalog/poliuretan/971/",
+      "category": "Полиуретан для форм",
+      "category_path": [
+        "Полиуретан для форм",
+        "Двухкомпонентный полиуретан"
+      ],
+      "description": "Poly Magic — двухкомпонентный полиуретан для эластичных форм и штампов. Жёсткость определяется маркой.",
+      "package_or_size_as_named": [
+        {
+          "value": "3.5",
+          "unit": "кг",
+          "as_in_title": "3,5 кг"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/1e2/mqj42jexanmqslivtrugckothhkjn5hm.jpg",
+      "family_id": "polyurethane-078",
+      "family_name": "Poly Magic 80"
+    },
+    {
+      "title": "Полиуретан Poly Magic (80 ед) - 7 кг",
+      "source_url": "https://polymax10.ru/catalog/poliuretan/3129/",
+      "category": "Полиуретан для форм",
+      "category_path": [
+        "Полиуретан для форм",
+        "Двухкомпонентный полиуретан"
+      ],
+      "description": "Poly Magic — двухкомпонентный полиуретан для эластичных форм и штампов. Жёсткость определяется маркой.",
+      "package_or_size_as_named": [
+        {
+          "value": "7",
+          "unit": "кг",
+          "as_in_title": "7 кг"
+        }
+      ],
+      "image_url": "https://polymax10.ru/upload/iblock/88a/sh55hsx66nx0wjebr767a40btw9xy9ms.jpg",
+      "family_id": "polyurethane-078",
+      "family_name": "Poly Magic 80"
+    }
+  ]
+}
